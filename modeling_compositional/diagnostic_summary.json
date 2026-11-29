@@ -1,0 +1,21 @@
+{
+  "selection_file":"modeling_compositional_selection.json",
+  "input_variants_sha256":"5ef091567f90fd5e7736cccbc2b90059b6314f0f90bdabb0b5d6218beabb92bc",
+  "controlled_variants":18,
+  "new_independent_originals":0,
+  "original_group_counts":{"challenge_train":12,"challenge_dev":6,"challenge_test":6},
+  "development_ids":[96,126,239,303,352,423],
+  "new_configuration_frozen_before_generation":true,
+  "student_model_prompt_and_budget_unchanged":true,
+  "teacher_settings_unchanged":true,
+  "student":{"samples":6,"semantic_equivalent":5,"strict_schema_valid":6,"truncated":0,"prompt_tokens":2306,"completion_tokens":2173,"generation_seconds_excluding_load":74.3524},
+  "teacher":{"samples":6,"semantic_equivalent":6,"strict_schema_valid":0,"format_convertible":6,"truncated":0,"prompt_tokens":2258,"completion_tokens":2488,"estimated_peak_price_upper_cny":"0.087498","reserved_peak_cost_bound_cny":"0.402264","actual_bill_verified":false},
+  "paired_student":{"direct_scenario_correct":4,"controlled_compositional_correct":5,"old_errors_now_correct":[239,303],"old_correct_now_error":[423]},
+  "hardness_increase_demonstrated":false,
+  "student_parameter_updates":0,
+  "new_training_teacher_examples_generated":0,
+  "frozen_test_predictions_generated":0,
+  "independent_human_gold":false,
+  "interpretation":"此组更明确的寄存器/角点别名没有降低学生总体语义通过数；空位到板数的互补转换仍出现可学习错误。不是蒸馏收益或显著的难度证据。",
+  "limitations":["同一原题变体不能当独立新样本。","难度设计在开发期反复讨论，不能用本组分数作正式统计证据。","教师仍有格式失败和额外推导，不等同可直接训练的金标。","原数据和预测保留，6道测试不改不跑，不因本轮成绩再次筛或修改变体。"]
+}

@@ -1,0 +1,48 @@
+{
+  "created_at_utc": "2026-11-29T07:20:12.667673+00:00",
+  "configuration": {
+    "schema_version": 1,
+    "run_name": "eval50_before_training_v1",
+    "condition": "student_unmodified",
+    "system_prompt": "You are a mathematical modeling assistant. Convert the scenario into an equivalent mathematical problem, not a solution. Return only one JSON object with exactly these four keys in this order: objects_and_variables, domains_and_ranges, relations_and_constraints, objective. Each value must be a nonempty array of short English strings. Define the objects and symbols; state their domains and ranges; state the relations and constraints; state precisely what must be found, counted, optimized, or characterized and its required answer form. Preserve numerical data, units, strict inequalities, quantifiers, time order, and uncertainty in the scenario. Do not add restrictions merely because a variable has a physical name. If you use a conventional interpretation, identify it explicitly. Do not calculate answers, simplify the task by solving it, derive optimality conditions, or give a proof. Use plain mathematical notation inside strings, without LaTeX backslash commands. Do not include Markdown fences, explanations outside the JSON object, or extra keys.",
+    "prompt_sha256": "2d206c57e65a1417f03a9391447dace864ca00aaa6b8f4bdb6015686c3cc6c9e",
+    "selection_sha256": "c0d0faf11510cdb5a3cdec4b5d76ce36491668af0f3524bd2636bf1c34210967",
+    "questions_sha256": "7ab416b1769a757767b2b6bb0d9bf3268a34bfa1a28a5439a4684285efa5a226",
+    "model_manifest_sha256": "4acdc6d098e42a77c182c092be42b56c3adcf4d4b98579c9ba35b1d705041987",
+    "student": {
+      "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+      "model_path": "/home/ubuntu/nlp-data/models/Qwen3-4B-Instruct-2507",
+      "task_specific_adapter": null,
+      "seed": 42,
+      "dtype": "bfloat16",
+      "decoding": "greedy",
+      "max_new_tokens": 1536,
+      "max_total_tokens": 4096
+    },
+    "software_versions": {
+      "torch": "2.6.0",
+      "transformers": "4.56.1",
+      "peft": "0.17.0",
+      "trl": "0.23.1",
+      "accelerate": "1.10.1",
+      "datasets": "3.6.0",
+      "pyarrow": "20.0.0",
+      "pandas": "2.2.3",
+      "huggingface-hub": "0.34.4",
+      "tokenizers": "0.22.0",
+      "safetensors": "0.6.2",
+      "numpy": "1.26.4",
+      "math-verify": "0.8.0"
+    },
+    "python": "3.12.8",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cuda": "12.4",
+    "attention_implementation": "sdpa",
+    "model_input_policy": "system_prompt_and_frozen_question_only",
+    "parameters_updated": false,
+    "optimizer_steps": 0,
+    "teacher_api_calls": 0,
+    "test_exposure_policy": "User-authorized pre-training baseline; do not select questions, prompts or training parameters from these outputs.",
+    "retry_policy": "Do not regenerate saved records or automatically retry failed or uncertain samples."
+  }
+}

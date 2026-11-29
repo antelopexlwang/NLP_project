@@ -1,0 +1,280 @@
+% !TeX program = xelatex
+% Presentation-oriented research record. Keep research decisions and verified results only.
+\documentclass[UTF8,a4paper,11pt,fontset=none]{ctexart}
+
+\usepackage[margin=2.1cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\setCJKmainfont{SimSun}[BoldFont=SimHei,ItalicFont=KaiTi]
+\setCJKsansfont{Microsoft YaHei}[BoldFont=Microsoft YaHei Bold]
+\setCJKmonofont{FangSong}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setmonofont{Consolas}
+
+\definecolor{reportblue}{HTML}{244761}
+\hypersetup{colorlinks=true,linkcolor=reportblue,urlcolor=reportblue,
+            pdftitle={小模型数学建模蒸馏：研究进展}}
+\urlstyle{same}
+\ctexset{section={format=\large\bfseries\sffamily\color{reportblue}},
+         subsection={format=\normalsize\bfseries\sffamily}}
+\setcounter{secnumdepth}{0}
+\setlist[itemize]{leftmargin=2em,itemsep=2pt,topsep=4pt}
+\setlist[enumerate]{leftmargin=2em,itemsep=3pt,topsep=4pt}
+\setlength{\parskip}{3pt}
+\renewcommand{\arraystretch}{1.16}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\title{\sffamily\bfseries 小模型数学建模能力的蒸馏\\[4pt]
+       \large NLP 项目研究进展：展示用内容}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\vspace{-1.6em}
+
+\begin{quote}
+\small
+\textbf{当前进展：}已完成 44 条监督的固定预算 LoRA 蒸馏、保存重载、同 50 题前后配对评测和大模型下游对照。\textbf{本轮未观察到总体建模或下游解题增益，负结果与全部原始记录保留。}
+\end{quote}
+
+\section{Step 01：研究出发点与核心问题}
+
+情景数学题的求解包含两个不同环节：从故事中提取数学结构，以及在该结构上进行推导。数学计算能力强，不代表能准确建立变量、关系与目标。
+
+ContextMATH \S5.2 已初步尝试“专门建模模型＋求解模型”，但其配对微调方案未改善端到端解题准确率。该结果不能推广为所有建模方法无效；最终答案准确率也不能直接等同于建模正确率。
+
+\textbf{本项目的问题：}能否通过教师输出蒸馏，让小模型在情景题到数学表示的转化上更准确、更具泛化能力？这种能力是否能为固定的大求解模型提供可靠输入？
+
+核心亮点是\textbf{小模型的任务专门化能力}，而不是首次提出两阶段求解，或仅使输出格式更整齐。
+
+\section{Step 02：教师蒸馏与大小模型分工}
+
+\subsection{离线训练阶段}
+设情景题为 $q_s$，参考抽象原题为 $q_o$。教师模型 $T$ 生成数学建模示范 $m_T$，经语义核对后，以配对 $(q_s,m_T)$ 通过 SFT／LoRA 训练学生模型 $S_\theta$。
+\[
+q_s \xrightarrow{T} m_T,
+\qquad
+(q_s,m_T)\longrightarrow S_\theta.
+\]
+$q_o$ 仅用于核对监督示范是否保留原题含义，不作为学生的推理输入；标签不包含最终答案或完整解法。
+
+\subsection{使用阶段}
+\[
+\text{情景题 }q_s
+\xrightarrow{\text{学生 }S_\theta}
+\text{数学表示 }m
+\xrightarrow{\text{固定大求解器 }B}
+\text{答案 }\widehat a.
+\]
+学生负责建模，大模型负责求解。本轮学生底座为 \path{Qwen/Qwen3-4B-Instruct-2507}，教师请求模型为 \path{deepseek-v4-pro}，使用非思考模式；两者采用相同建模提示，输出上限为 1536 tokens。教师通过 API 运行并记录请求时间与模型标识。下游求解器同样使用 \path{deepseek-v4-pro}，但角色和提示独立记录；固定非思考、温度 0 和 4096 tokens 输出上限，只读取情景或学生建模，不读取原题／标准答案。
+
+\subsection{中间表示：四部分结构化建模}
+\begin{enumerate}
+  \item \textbf{对象与变量：}数学对象、符号含义与必要单位；
+  \item \textbf{定义域与范围：}整数／实数、区间及取值限制；
+  \item \textbf{关系与约束：}方程、不等式、集合条件及量词；
+  \item \textbf{求解目标：}所求数量及答案形态。
+\end{enumerate}
+采用自然语言与 LaTeX，不等同于 Lean 等机器可验证形式化语言。四部分表示是监督设计；与抽象题面监督的比较可用于进一步区分“蒸馏收益”和“表示选择收益”。
+
+\section{Step 03：监督数据构建与质量控制}
+
+使用 ContextMATH 的 SG（Scenario Grounding）配对，先研究增加情景包装但原则上不增加额外推导的任务，不将 CS 混入主实验。
+
+主数据为 \path{ContextMATH/data/MATH-500/SG.jsonl}，包含 262 道情景题及对应原题。经初步语义审查，选出 40 道试训练题和 10 道独立开发检查题，覆盖六类数学主题及整数、分数、根式、区间、复数等答案形态。
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}l c Y@{}}
+\toprule
+已准备的数据 & 数量 & 用途与边界 \\
+\midrule
+试训练原题 & 40 & 小样本监督准备；固定进入训练池 \\
+开发检查原题 & 10 & 不参与训练；不用于宣称显著提升 \\
+结构化标签草稿 & 40 & 英文四部分表示，已完成助手复核 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{质量控制：}
+\begin{itemize}
+  \item 对照情景与原题的对象、范围、关系和目标；排除明显不等价、缺失必要图示或条件有歧义的配对。
+  \item 不把相同最终答案当作建模等价证据；不为填满四部分而添加假设或写入求解步骤。
+  \item 同一原题的变体保持同组；当前训练与开发原题无重叠，后续测试题必须独立。
+  \item 标签格式与来源 ID 检查通过；必要的常规约定单独标明。助手复核不等同于独立专家金标或形式化证明。
+\end{itemize}
+
+\textbf{监督规模：}初始 40 条教师原示范接受 37 条，新增 12 道复杂训练题的示范接受 7 条，合计 \textbf{44 条}。另 5 条新示范因运算顺序、错误几何／辅助坐标、根条件或递推符号而拒绝，不为凑数量改写教师原文。训练／开发／测试原题归属不变，50 道测试及其变体未参与训练。
+
+数据清单与草稿：\path{day1_selection.json}、\path{day1_train_structured.jsonl}；模型生成、审查及监督数据位于 \path{pilot_modeling/}。
+
+\section{Step 04：实验设计与评测标准}
+
+\subsection{主评测：小模型的建模能力}
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.3cm} Y@{}}
+\toprule
+条件 & 回答的问题 \\
+\midrule
+未蒸馏学生 $S_0$ & 同一底座原本具备多少建模能力？ \\
+蒸馏后学生 $S_\theta$ & 专门训练是否改善语义质量及留出题表现？ \\
+教师模型 $T$ & 学生保留了多少教师建模能力？教师本身是否可靠？ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+在相同的独立原题上比较，固定提示与采样设置。\textbf{主指标是数学语义正确率}：是否保留等价问题，允许变量重命名和等价表达。另报告格式遵循率，并区分条件遗漏、关系错误、额外假设和目标错误。训练 loss 或文字相似度不作为建模能力的替代指标。
+
+\subsection{下游验证：固定大模型能否利用建模输出}
+比较 $B(q_s)$ 与 $B(S_\theta(q_s))$：同一大模型直接解情景题，以及先由学生建模后求解。记录最终答案正确率、输入输出 token、耗时与总推理成本。
+
+建模正确但求解错误，与建模错误但答案碰巧正确，分别分析；不从最终答案反推建模质量。对最终答案匹配使用数学等价评分与异常复核，避免将解析故障当作模型错误。
+
+独立配对测试为\textbf{50 道原题}：原有 6 道留出题加 44 道新增原题，包含 20 道结构较复杂与 30 道常规任务，均用原始 SG 情景。测试题及其别名不进入训练、调参或 checkpoint 选择；前后用同一底座、提示、贪心生成与 1536 tokens 上限，原始输出另存。逐题记录错\(\rightarrow\)对、对\(\rightarrow\)错与净变化，不把重复采样当作独立样本。语义审核允许真正的等价消元、变量重命名和离散边界等价；争议理由明确保存。
+
+\section{Step 05：试点基线与教师质检结果}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}p{3.7cm} c Y@{}}
+\toprule
+对象 & 样本数 & 本轮观察 \\
+\midrule
+未蒸馏学生（开发题） & 10 & 格式合规 10／10；数学语义保持 8／10 \\
+教师示范（训练题） & 40 & 原始输出全部保存；保守筛选后接受 37／40 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{学生错误案例：}一题无依据枚举了错误的乘积取值集合；另一题混淆南／北坐标符号，并添加不存在的城市边界。两题都符合四部分格式，说明\textbf{格式正确不能替代数学语义正确}。
+
+\textbf{教师质量控制：}三条因未保留近似措辞、错误表述“素因子分解中 10 的指数”、或额外要求给出最大化点而排除。原始教师仅 1／40 完全遵守四数组协议，其余 39 条的目标字段为字符串；仅将该字符串原样包装为单元素数组，原始格式评分保留，不掩盖失败或改写教师内容。
+
+37 条接受的配对均通过来源、原始教师文本一致性与 token 对齐检查，最长 790 tokens，未截断，且与 10 道开发原题没有重叠。
+
+\textbf{结论边界：}以上是助手审查，不是独立人类金标或形式化证明。学生与教师使用的是不同题目，不能据此直接比较两模型强弱；10 道开发题也不能支持统计显著性或最终泛化结论。
+
+这些是训练前的开发诊断与首批监督质检，不用于代表正式测试效果。真实训练和 50 题配对结果见 Step 07；开发数据与历史记录全部保留。
+
+\section{Step 06：结构复杂度分层与同题诊断}
+
+此前 10 道开发题中，未蒸馏学生语义通过 8 道，说明已有底座能力较强，试点可能存在天花板效应。为更充分检验专门建模能力，新增任务按\textbf{数学结构而非模型错误}选取：多关系映射、量词与递推顺序、离散及严格边界、空间几何构造、组合或极值目标。不能仅靠长故事、大数或含糊语言提高难度。
+
+从未使用的 SG 原题中经语义核对选出 24 道，按结构分层与固定散列划分为\textbf{12 道训练、6 道开发、6 道冻结测试}。条件不充分的配对直接排除；旧试点及全部输出保留。选题与划分在新模型输出之前冻结，学生底座、建模提示和生成预算均未改变。
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}p{4.8cm} c Y@{}}
+\toprule
+同一组复杂开发题 & 数学语义保持 & 严格四数组格式 \\
+\midrule
+未蒸馏学生 & 4／6 & 6／6 \\
+教师模型 & 6／6 & 0／6，目标字段为字符串 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+学生的两类错误是：\textbf{自行加入错误的平行四边形面积公式}，以及\textbf{目标三角形的一处顶点重复}。教师保留了正确关系，显示这些结构上存在值得检验的学习空间；但教师格式与单位表述仍需质检，语义通过不能等同于完整监督金标。
+
+\textbf{结论边界：}原 6 道开发题的教师／学生差距不是蒸馏收益，也不能与另一组 10 题作配对比较。随后固定 44 条监督与训练预算，只保存最后一个 adapter；50 题评测完成后没有再次训练、换题或挑 checkpoint。
+
+\section{Step 07：固定预算 LoRA 蒸馏与同题配对结果}
+
+在 RTX 4090 上，用 44 条教师监督完成一次 SFT／LoRA：3 轮、学习率 $10^{-4}$、rank 8、seed 42、仅对完成文本计算 loss。33 次优化器更新后，adapter 权重摘要确实变化，基座权重不更新；最终训练 loss 为 0.409，峰值显存约 9.24 GiB。只保存最后的 adapter，并在独立进程重载验证生成。
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}p{4.1cm} c c Y@{}}
+\toprule
+50 题数学建模 & 蒸馏前 & 蒸馏后 & 观察 \\
+\midrule
+全部原题 & 38／50（76\%） & 37／50（74\%） & 修复 6 题，退步 7 题 \\
+常规题 & 25／30 & 21／30 & 退步 4 题 \\
+较复杂题 & 13／20 & 16／20 & 改善 3 题 \\
+严格格式 & 50／50 & 48／50 & 后者有 2 题重复截断 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{没有总体建模增益。}分子因子、gcd／lcm 和分支条件等错误得到部分修复，但产生了抽样条件、缩放关系、时间同步及重复生成的新错误。不能把 loss 下降或复杂题子集改善解释为总体能力提高。前后评分使用相同语义规则，匿名输出分组审核后复核争议；这仍是助手审查，不是独立人类金标。50 题目的性抽样、单 seed 和小监督规模不足以支持普遍规律。
+
+\section{Step 08：固定大模型下游对照}
+
+同一 \path{deepseek-v4-pro} 求解器、非思考／温度 0／4096 tokens 上限，对 50 题分别读取原情景与\textbf{仅学生建模输出}。共 100 次调用，不传原题或答案；原始响应全部保留。生成后隔离符号评分，并复核失配与非标量答案；一例仅因容量变量 $C/n$ 重命名而被自动误判，最终明确纠正。
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}p{5.5cm} c Y@{}}
+\toprule
+最终解题 & 正确数 & 结果 \\
+\midrule
+大模型直接解情景 & 44／50（88\%） & 作为固定求解器对照 \\
+学生先建模再由大模型解 & 42／50（84\%） & 4 题变对、6 题变错 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{没有下游准确率提升。}6 题虽建模有错仍答对，1 题建模正确却解错，再次说明最终答案不能替代建模语义指标。两种对照都未发生求解器截断；学生的 2 个截断输出也未修补或重新生成。
+
+仅按公布峰价、不计缓存优惠估算，直接解题 API 费用约 0.964 元，两阶段的求解器 API 约 0.919 元；\textbf{不是实际账单，也不是完整两阶段成本}。后者还需学生 GPU 推理，本次 50 题学生生成约 1163 秒，输出 17177 tokens；不能据这点 API 差额宣称更省或更快。
+
+\textbf{当前结论：}完成了一次可追溯的负结果实验。后续若扩展研究，应预设新的训练预算、扩大经过质检的独立训练覆盖，并使用新的留出评测；不能按已暴露的这 50 题错误反复调参直至提升。
+
+\clearpage
+\section{Step 09：失败原因的证据与替代方法}
+
+\textbf{先限定结论：}76\% 到 74\% 只是净少对 1 题，修复 6／退步 7，探索性配对检验 $p=1.0$；不能叫作已证实的总体能力显著下降或灾难性遗忘。两条循环截断和多个新错误则是应当解释的真实现象。
+
+\textbf{已有证据：}训练后输出中 ``Let'' 从 0 次变为 245 次；44 条监督的目标都为单条，训练后 48 个完整输出也都为单条。输出 token 总量从 13562 增至 17177，其中约 70\% 的增量来自两条循环。训练各轮平均 loss 为 0.611、0.322、0.293，梯度均有限，完成文本掩码逐题校验通过。因此没有证据指向未训练、数值发散、编码损坏或明显 mask 故障。
+
+\textbf{较可信的假设：}少量单一风格示范更容易教会表述模板，而不一定教会稳定的关系绑定；训练时使用正确前缀，生成时却接续自己的错误，可能放大多写、过度具体化与重复。44 条数据覆盖有限、未做开发集早停及输出分布漂移，都是候选解释；本轮没有相应干预实验，不能确定因果。未合并 adapter 的额外推理开销也可能使耗时增长，不能把变慢当作思考更深入或能力下降。
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.2cm} Y@{}}
+\toprule
+候选方法 & 为什么值得比较／限制 \\
+\midrule
+不更新权重的少样本提示 & 用训练池的少量正确示范建立对照，检验是否需要微调；不算蒸馏收益。 \\
+简洁监督＋扩充结构覆盖 & 去冗余、完整保留必要关系，补充不同任务结构；不能用更多措辞变体冒充独立原题。 \\
+底座 KL 正则＋保留回放 & 限制相对原学生的分布漂移，并保留常规建模行为；增加前向／回放成本，强度必须由开发集决定。 \\
+学生草稿纠错／偏好蒸馏 & 让教师审核训练题上的学生草稿，或构造语义偏好对做 DPO；黑箱文本可用，但偏好标签须可靠，不能只偏爱教师风格。 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+文献依据包括 \href{https://arxiv.org/abs/2606.16152}{数学蒸馏的风格兼容性}、\href{https://arxiv.org/abs/2512.22337}{KL＋近似回放}、\href{https://arxiv.org/abs/2305.18290}{DPO} 和\href{https://arxiv.org/abs/2306.13649}{在策略蒸馏}。它们没有直接验证本项目的 44 条／Qwen3-4B 建模组合，不提供万能数据量或 KL 阈值；原 GKD 不能直接从已有教师文本得到所需完整概率反馈。数学语义奖励尚不可靠，当前不优先做纯 GRPO。
+
+\textbf{建议的新实验：}先冻结简洁监督和新的留出原题，比较无微调少样本对照、保守 SFT、同数据加底座保持约束。只在开发集选择检查点，报告多个预设种子及全部结果，不挑最好一个；已曝光的 50 题不用于调参，也不据其错误构造训练偏好。此次仅做只读原因分析与文献核对，\textbf{没有新训练或推理}，原始负结果与 adapter 保持不变。
+
+\clearpage
+\section{Step 10：单因素保持约束与新留出验证}
+
+\textbf{行为诊断给出的启发：}同 50 题前后，7 道退步题全部变长，但 31 道一直正确的题也有 17 道变长；正常 48 题的输出长度中位数仅从 272 增至 279 tokens。退步对应的是新增错误条件／映射、错误关系或量词，以及一题关系错误并循环截断，不能把长度或教师写法当作已证实的原因。
+
+\subsection{本轮只改变一个因素}
+在新增监督、改提示、缩短输出或加入保持约束之间，先选择\textbf{同数据 SFT 加原底座 KL}，检验限制分布漂移是否改善保留能力。不按旧 50 题逐题打补丁，不同时改监督风格、结构覆盖或解码器。
+\[
+L=L_{\mathrm{SFT}}+0.01\,\operatorname{mean}_{t\in\mathrm{completion}}
+D_{\mathrm{KL}}\!\left(p_\theta(\cdot\mid q,y_{<t})\,\|\,p_0(\cdot\mid q,y_{<t})\right).
+\]
+\(p_0\) 是冻结的原学生底座，不是黑箱教师。参考前向禁用 adapter、关闭 dropout 且不求梯度；KL 与交叉熵使用同一完成文本掩码和归一化。系数 0.01 是测试输出生成前固定的研究选择，不声称为已验证最优值。
+
+\subsection{先封存新的测试原题}
+从 262 个 SG 来源 ID 中，排除旧训练／开发／测试、质检及已知别名共 140 个，先固定剩余 122 个候选的散列顺序。只按情景与原题等价、信息自足的规则审核，接受 91、拒绝 15、不确定 16；按冻结顺序取\textbf{80 个合格新留出原题}，不依据题目难度或模型错误补位。同题及别名不跨组，仍只用原 SG 情景，不恢复组合改写。
+
+这 80 题不进入训练、调参或检查点选择；公开 MATH-500 的模型预训练曝光未知。输入质量审核也是助手审查，不冒充独立人类金标。协议、质量决定和题目输入分别封存于 \path{student_training_v2/}。
+
+\subsection{固定预算执行与技术核验}
+沿用原 44 条教师监督、原建模提示、LoRA rank 8、学习率 \(10^{-4}\)、3 轮、seed 42 和 33 步预算，只保存最终 adapter；\textbf{没有重跑旧 SFT}。新 KL 训练已完成，约 77.5 秒、峰值显存 10.06 GiB，含 KL 的训练 loss 约 0.412，adapter 权重变化且基座不更新。该 loss 不能直接证明建模增益。
+
+本地与目标 GPU 环境的 88 项回归检查均通过；真实 GPU 的完成文本前向／反向检查通过且检查本身为 0 次优化器更新。实现、数据和旧产物有摘要锁定，全部旧输出、评分及原 adapter 保留。
+
+\subsection{新留出评测状态}
+对同一 80 题固定比较\textbf{原底座、旧 SFT 最终 adapter、新 KL 最终 adapter}，均用原提示、贪心生成与 1536 tokens 输出上限。三条件一次性输出正在生成，结果齐全后按已固定的同一语义量规匿名审查；格式、越界计算、重复截断单列，不由最终答案反推建模正确。
+
+\textbf{输入质量复核：}在未查看任何新模型输出的独立源题预审中，发现一题 SG 只写“随平方根增大而下降”，遗漏原题的反比条件。该冻结题不剔除、不补位，三条件统一列为不确定；总体仍列出 80 题，配对统计只用双方都可判定的题，避免把源题欠定当成某个模型的退步。
+
+\textbf{当前边界：}新训练与实现检查已完成，尚未得到新留出语义评分；不能提前宣称 KL 修复了退步。单 seed、助手审核和质量筛选后的 SG 覆盖限制仍需在完整结果中报告。
+
+\end{document}

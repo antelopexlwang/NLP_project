@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "condition": "student_unmodified",
+  "samples": 50,
+  "successful_generations": 50,
+  "strict_schema_valid": 50,
+  "truncated_outputs": 0,
+  "empty_outputs": 0,
+  "prompt_tokens": 18475,
+  "completion_tokens": 13562,
+  "generation_seconds_excluding_load": 466.1692,
+  "peak_allocated_gib": 7.6228,
+  "by_modeling_level": {
+    "standard": {
+      "samples": 30,
+      "strict_schema_valid": 30,
+      "truncated_outputs": 0
+    },
+    "complex": {
+      "samples": 20,
+      "strict_schema_valid": 20,
+      "truncated_outputs": 0
+    }
+  },
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "task_specific_adapter": null,
+  "parameters_updated": false,
+  "optimizer_steps": 0,
+  "teacher_api_calls": 0,
+  "semantic_accuracy": null,
+  "semantic_review_performed": false,
+  "before_configuration_sha256": "63b296c2cf5a342e8103e40b72fbf4073a868ce15c16961c2ac592395da20d91",
+  "raw_outputs_sha256": "b9dcc80d6c8ef130c82c03cd47ead79c0f2751846b96b3db253e0d99797be008",
+  "last_output_created_at_utc": "2026-11-29T07:28:06.788939+00:00",
+  "test_exposure_status": "Pre-training generation completed; outputs must not guide training or question selection.",
+  "frozen_manifest_status_is_historical": true
+}

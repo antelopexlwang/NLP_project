@@ -1,0 +1,33 @@
+{
+  "created_at_utc": "2026-11-29T09:03:18.575074+00:00",
+  "configuration": {
+    "schema_version": 1,
+    "model": "deepseek-v4-pro",
+    "official_version_reference": "DeepSeek-V4-Pro-0813",
+    "endpoint": "https://api.deepseek.com/chat/completions",
+    "system_prompt": "Solve the mathematical problem described in the provided text. The text may be a scenario or a four-part mathematical representation; use only the supplied information. Keep the explanation concise but sufficient to justify the result. Preserve the requested answer form, units, ordering, and distinction between a value and an optimizer. Put exactly one final answer in a LaTeX \\boxed{...} at the end. For an unordered collection use a set, for an ordered collection use a tuple, and for a function or equation give the complete requested expression. Do not use tools or external sources.",
+    "thinking": {
+      "type": "disabled"
+    },
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 4096,
+    "response_format": {
+      "type": "text"
+    },
+    "stream": false,
+    "budget_cny": "20.0",
+    "maximum_concurrency": 4,
+    "automatic_retries": 0,
+    "selection_sha256": "c0d0faf11510cdb5a3cdec4b5d76ce36491668af0f3524bd2636bf1c34210967",
+    "questions_sha256": "7ab416b1769a757767b2b6bb0d9bf3268a34bfa1a28a5439a4684285efa5a226",
+    "student_after_raw_sha256": "3bc143087433ac00e56bfe8b723845554489e5cdf10327b94952bfa5bbd3514d",
+    "final_adapter_result_sha256": "4e0000957be4725045f17b8ad6f63fca2c7c7246ba9fd9800549f8fced41b5b0",
+    "input_policy": "direct:question_only;two_stage:student_raw_modeling_only;never_ori_question_or_answer",
+    "price_reference_date": "2026-11-29",
+    "estimated_cost_policy": "peak_price_without_cache_discount_upper_estimate",
+    "peak_input_cny_per_million": "9.0",
+    "peak_output_cny_per_million": "27.0",
+    "scoring_policy": "isolated_symbolic_equivalence_then_review_extraction_failures_no_API_judge"
+  }
+}

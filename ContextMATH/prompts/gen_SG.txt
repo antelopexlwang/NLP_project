@@ -1,0 +1,56 @@
+Your Goal: Convert an abstract math problem into a concrete, real-world story. The new story must be mathematically identical to the original.
+You can draft the story first, then use the following steps to ensure accuracy and format your final output correctly.
+
+[Step 1] Map All Mathematical Components
+
+List every single mathematical element from the original problem: numbers, variables, shapes, and operations. For each, assign a specific real-world analogue. Do not omit any numbers or symbols.
+
+Bad Mapping (Vague): x => initial quantity
+Good Mapping (Specific): x => The initial number of barrels of oil
+
+Bad Mapping: sqrt(2) => a multiplier
+Good Mapping: sqrt(2) => A special efficiency boost calculated as the square root of 2
+
+Output Format for Step 1:
+
+[Step 1]
+[Mathematical Element] => [Specific Real-World Analogue]
+...
+
+---
+
+[Step 2] Define the Real-World Rules of Interaction
+
+Combine the analogues from Step 1 into a coherent narrative context (e.g., engineering, physics, logistics). Explicitly define how the mathematical operations translate into actions or rules within your story. This step bridges the gap between individual components and the final narrative.
+
+Example Math: f(x) = 2x + 3
+Example Rule: "The output of a machine for any given input is found by doubling the input value and then adding a fixed calibration offset of 3."
+
+Output Format for Step 2:
+
+[Step 2]
+[Mathematical Operations] => [Specific Real-World Rule]
+...
+
+---
+
+[Step 3] Write the Final Problem
+
+Combine the elements from the previous steps into a concise story.
+
+Strict Requirements:
+
+- Perfectly Equivalent: All numbers, relationships (like perpendicularity), and constraints from the original problem must be present and unambiguous in your story.
+- No Math Language: Avoid mathematical terms (triangle, variable, x, cos) and symbols. Use descriptive names (a triangular field, the initial investment, a cosine-wave).
+- Clear Question: The final question must ask for the same value as the original (with the same output format).
+
+Output Format for Step 3:
+
+[Step 3]
+Question: [The complete, final real-world problem in plain text.]
+
+---
+
+Now, apply this process to the following problem:
+
+{original_problem_placeholder}

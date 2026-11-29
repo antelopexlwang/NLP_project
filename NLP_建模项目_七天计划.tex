@@ -1,0 +1,227 @@
+% !TeX program = xelatex
+\documentclass[UTF8,a4paper,11pt,fontset=none]{ctexart}
+
+\usepackage[margin=2.15cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\setCJKmainfont{SimSun}[BoldFont=SimHei,ItalicFont=KaiTi]
+\setCJKsansfont{Microsoft YaHei}[BoldFont=Microsoft YaHei Bold]
+\setCJKmonofont{FangSong}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setmonofont{Consolas}
+
+\definecolor{planblue}{HTML}{244761}
+\hypersetup{colorlinks=true,linkcolor=planblue,urlcolor=planblue,citecolor=planblue}
+\urlstyle{same}
+\ctexset{section={format=\large\bfseries\sffamily\color{planblue}},
+         subsection={format=\normalsize\bfseries\sffamily}}
+\setlist[itemize]{leftmargin=2em,itemsep=2pt,topsep=4pt}
+\setlist[enumerate]{leftmargin=2em,itemsep=3pt,topsep=4pt}
+\setlength{\parskip}{3pt}
+\renewcommand{\arraystretch}{1.16}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\title{\textbf{面向情景数学题的结构化建模}\\[4pt]
+       \large NLP 课程项目：七天执行计划}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\vspace{-1.8em}
+
+\begin{quote}
+\small
+\textbf{约束：}单人完成，周期七天，总预算约 200--500 元，可租用 Linux GPU。\\
+\textbf{计划状态：}已完成数据与代码层面的初步核查；结构化标签、训练入口和真实 GPU 端到端验收尚未完成。本计划不保证微调一定提高准确率，也不保证费用未经试跑即可落在预算内。
+\end{quote}
+
+\section{项目出发点}
+
+ContextMATH 将抽象数学题改写成情景题，用于研究模型从自然语言叙述中提取数学结构的能力。其中，SG（Scenario Grounding）原则上保留原题数学含义，仅增加情景包装；CS（Complexity Scaling）还隐藏部分条件，要求额外推导。本项目只研究 SG，以便尽量分离建模与求解。
+
+论文 \S5.2 已初步尝试专门的建模模型：输入情景题，输出等价抽象题，再交给求解模型。该实验中，配对监督微调没有改善整个流程，反而降低了最终解题准确率\cite{contextmath}。\textbf{这一结果不等于所有专门建模方法无效；同时，最终答案准确率也不能直接代表建模正确率。}
+
+本项目把建模视为独立研究对象，检验另一种监督目标：不只模仿抽象题面的文字，而是明确列出对象、定义域、关系和目标。
+
+\textbf{核心研究问题：}在固定底座与求解器的条件下，结构化监督是否比恢复抽象题面更忠实地保留数学含义？这种改善能否转化为下游解题收益？
+
+这是对已有工作的受控延续，不把“两阶段求解”或“结构化表示”本身宣称为首次提出。
+
+\section{准备做什么}
+
+设情景题为 $q_s$，建模器为 $A_\theta$，中间表示为 $m$，冻结求解器为 $B$，则主流程为
+\[
+q_s \xrightarrow{A_\theta} m \xrightarrow{B} \widehat a.
+\]
+
+\subsection{建模器的输出协议}
+
+采用固定标题、自然语言与 LaTeX，包含四部分：
+\begin{enumerate}
+  \item \textbf{对象与变量：}研究对象、变量含义及必要的单位；
+  \item \textbf{定义域与范围：}整数性、正负性、区间及取值限制；
+  \item \textbf{数学关系：}方程、不等式、集合条件、计数规则或必要的数学文字关系；
+  \item \textbf{求解目标：}求哪个量，以及需要的答案形态。
+\end{enumerate}
+
+\textbf{不输出最终答案或完整解法。}第一版不是 Lean、SMT 或可执行程序；不要求所有题都写成方程，也不引入复杂 JSON 系统。
+
+例如，期刊题可以建模为：期号集合
+\[
+S=\{n\in\mathbb Z:100\leq n\leq200,\ 7\mid n\},
+\]
+每期期刊价格 $c_n=n$ 美元，目标为求 $\sum_{n\in S}c_n$。建模输出到此结束，不计算结果。
+
+\subsection{模型与范围}
+
+建议底座为 \texttt{Qwen/Qwen3-4B-Instruct-2507}。该 checkpoint 官方明确仅支持非 thinking 模式，可减少训练与推理模板不一致的问题\cite{qwen}。在同一底座上独立训练两个小规模 LoRA：
+\begin{itemize}
+  \item \textbf{抽象题面 LoRA：}$q_s\rightarrow q_o$，其中 $q_o$ 是原始抽象题面；
+  \item \textbf{结构化 LoRA：}$q_s\rightarrow m$，其中 $m$ 遵循四部分协议。
+\end{itemize}
+
+两个 LoRA 使用同一批输入与尽量一致的训练预算、参数和 checkpoint 选择规则；不得把第二个模型训练成第一个模型的继续微调。求解器始终使用未微调底座。
+
+七天内不做 CS、从零预训练、新架构、强化学习、形式化证明、大规模调参或多模型筛选。
+
+\section{数据安排与必要对照}
+
+\subsection{使用现有数据，先质检再划分}
+
+主数据来自 \path{ContextMATH/data/MATH-500/SG.jsonl}，共有 262 道配对题。按图示标记与引用初筛，27 道需要检查图示依赖，235 道是文本候选；\textbf{候选不代表已经通过数学语义核验。}
+
+为降低七天项目对外部题源、API 和情景生成质量的依赖，主线先使用现有 SG 配对，不要求临时合成数百道新情景。质检后暂定：
+
+\begin{center}
+\begin{tabularx}{0.93\linewidth}{@{}l c Y@{}}
+\toprule
+划分 & 原题数 & 用途 \\
+\midrule
+训练集 & 约 100 & 构造抽象题面及结构化监督标签 \\
+开发集 & 20 & 调整提示、检查生成、选择 checkpoint \\
+测试集 & 80 & 方案冻结后的最终比较 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+实际数量以质检结果为准。排除缺失必要图示、明显不等价或超出事先支持范围的题；筛选标准和划分在正式实验前确定，不能根据模型成绩删题。同一原题的所有变体必须留在同一划分；若合并不同数据集，不能只用可能重复的 \texttt{id} 作全局键。
+
+训练用的结构化标签只依据\textbf{训练集}原题制作，并逐条核对条件、关系和目标，不加入答案或解法。测试原题与答案仅用于评测，不能进入训练或主实验推理提示。
+
+本安排属于 ContextMATH 配对上的小规模留出实验，不是完整官方基准复现；数据划分也不能证明底座预训练时未见过这些公开题目。
+
+\subsection{四组必做实验}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2cm} Y Y@{}}
+\toprule
+条件 & 流程 & 目的 \\
+\midrule
+直接解题 & 未微调 $B(q_s)$ & 最终解题基线 \\
+仅提示建模 & 未微调模型输出结构，再交给 $B$ & 区分提示本身与微调的作用 \\
+抽象监督 & 抽象题面 LoRA 输出，再交给 $B$ & 配对微调的训练对照 \\
+结构监督 & 结构化 LoRA 输出，再交给 $B$ & 检验主方法 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+开发阶段可补充 $B(q_o)$，诊断去掉情景包装后的求解能力；这不是严格上界。每题先生成一份建模、一份解答，不复刻 16 次采样。固定求解提示和采样设置，记录输入输出 token、截断、耗时与成本，不能把额外计算的收益全部归因于建模方法。
+
+\section{完整链路与评测规则}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}p{2cm} Y Y@{}}
+\toprule
+阶段 & 工作与输出 & 必须检查 \\
+\midrule
+数据质检 & 检查原题与 SG，固定支持范围 & 数学含义、图示依赖、原题重复 \\
+划分与标注 & 固定训练／开发／测试；制作训练标签 & 变体不跨集；标签不含答案或解法 \\
+格式预检 & 套用同一 chat template，构造监督序列 & 目标非空；不截断；loss 只覆盖目标 \\
+微调与重载 & 分别训练、保存、重载两份 LoRA & 底座独立；adapter 可重新加载 \\
+建模推理 & 保存各组完整建模输出 & 不隐藏失败；不自动追加解法 \\
+冻结求解 & 重新加载原始底座，读取建模结果求解 & 主实验只传中间表示，不传金标 \\
+独立评分 & 建模语义评分与最终答案评分 & 不用最终答案反推建模正确性 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+训练与推理优先使用同一套 Transformers／PEFT 工具；先不引入 vLLM、DeepSpeed、FlashAttention 或额外量化链路。官方文档支持所需的 LoRA 与 completion-only 训练路径\cite{tools}，但版本组合、显存和速度仍需实际试跑，验证后锁定。
+
+\subsection{建模质量}
+
+预先固定约 30 道测试题，对三个建模条件的输出隐藏模型名称、随机排列后进行语义复核，约 90 份输出。判断是否保留等价数学问题，允许变量重命名和等价改写；区分条件遗漏、关系错误、额外假设和目标错误。争议样例保留复核说明，不能按某组成绩事后排除。
+
+格式遵循率与语义正确率分别报告。文字相似度、合法格式和相同最终答案都不能代替数学等价性。
+
+\subsection{最终答案}
+
+使用 Math-Verify 核验最终数学答案，先测试金标可解析性与正确／错误答案对；按官方约定使用 \texttt{verify(gold, prediction)}。只读取第二阶段解答，不把建模文本拼进最终答案抽取器。
+
+无答案、格式错误、截断等模型失败单列，不能从总题数中悄悄删除；解析异常、程序错误或判分超时需复核，不能静默记为模型答错。报告配对差值、胜负题数与不确定性。80 道测试题只支持初步结论，不保证能检出小幅提升。
+
+\section{第 1 天的启动验收}
+\label{sec:gate}
+
+\textbf{先验收，再扩大数据和训练。}使用约 20 条样本、少量训练步数和短时 GPU 实例，必须完成：
+\begin{enumerate}
+  \item 确认四部分表示可用，标签无答案或解法；检查训练目标非空、掩码正确、无目标截断。
+  \item 完成短时训练、adapter 保存和重新加载，重载后可以生成建模输出。
+  \item 确认两份 LoRA 的独立初始化和未微调求解器隔离；不把 adapter 合并进求解底座。
+  \item 跑通“情景输入 $\rightarrow$ 建模 $\rightarrow$ 冻结求解 $\rightarrow$ 落盘 $\rightarrow$ 评分”，核对样本 ID 和记录数。
+  \item 通过整数、分数、根式、多重 \texttt{boxed}、无答案和异常路径的正反例测试；明确单位及多答案判分规则。
+  \item 实测显存、训练速度、输出长度与平台费用，估算完整实验；预算预留至少三分之一给评测和必要重跑。
+\end{enumerate}
+
+\textbf{第 1 天结束前作出能否按主计划执行的决定。}未通过的前提当天解决或明确缩减路线，不把第一次运行或未解决问题推迟到第 4--5 天。训练 loss 下降只说明优化在运行，不证明建模质量提高。
+
+\section{七天每日计划}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{1.55cm} Y Y@{}}
+\toprule
+日期 & 主要工作 & 当天交付／门槛 \\
+\midrule
+第 1 天 & 少量真实标签、评分测试、短时 GPU 端到端验收 & 通过第\ref{sec:gate}节验收，锁定工具路线 \\
+第 2 天 & 完成数据质检、原题分组划分和两类训练标签 & 固定划分、标签与评分规范 \\
+第 3 天 & 训练两个 LoRA，保存重载并检查开发集生成 & 两份可用 adapter 和训练记录 \\
+第 4 天 & 完成开发集比较，选择 checkpoint & 冻结模型、提示、采样及评分规则 \\
+第 5 天 & 在固定测试集运行四组实验 & 完整预测、token、耗时与失败记录 \\
+第 6 天 & 语义盲评、判分异常复核、配对错误分析 & 两类结果表、错误分类、典型案例 \\
+第 7 天 & 写报告并整理复现材料 & 可提交报告、adapter、脚本与结果；不新增训练 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{交付边界与当前状态}
+
+\textbf{最小可交付：}任务与数据规范、固定划分、两份 adapter、训练与评测入口、建模与解题结果表、错误分析及课程报告。项目目标是完成可靠的小规模研究，不要求必须获得正向收益。
+
+若时间或预算确实只够一个训练模型，优先保留结构化 LoRA 和未微调结构化基线，但必须缩减结论，不再声称结构化监督优于抽象题面监督。标签质量和评测有效性不能作为压缩项。
+
+整理本计划时，已确认本地数据字段、样本 442 的改写不等价以及现有代码限制；最终答案抽取函数的六个边界测试通过。\textbf{符号等价评分、结构化标签质量、GPU 环境兼容性、训练保存重载及真实两阶段效果均尚未验收。}用户已有租卡平台但未租实例，后续需确认平台、候选 GPU 型号与显存；不需要提供密码或 API key。
+
+\begin{thebibliography}{9}
+\small
+\raggedright
+\bibitem{contextmath}
+Cao et al. \emph{From Abstract to Contextual: What LLMs Still Cannot Do in Mathematics}. arXiv:2601.23048v3, \S5.2.
+\url{https://arxiv.org/html/2601.23048v3}
+
+\bibitem{qwen}
+Qwen Team. \emph{Qwen3-4B-Instruct-2507：官方模型说明}.
+\url{https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507}
+
+\bibitem{tools}
+Hugging Face. \emph{TRL SFTTrainer、PEFT 与 Math-Verify 官方文档}.
+\url{https://huggingface.co/docs/trl/v0.23.1/en/sft_trainer};
+\url{https://huggingface.co/docs/peft/v0.17.0/en/package_reference/peft_model};
+\url{https://github.com/huggingface/Math-Verify}
+\end{thebibliography}
+
+\end{document}

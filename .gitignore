@@ -1,0 +1,32 @@
+# Local IDE metadata: keep on disk, do not publish.
+.codebuddy/
+.vscode/
+.idea/
+
+# Build and interpreter caches.
+.latex-check/
+__pycache__/
+*.py[cod]
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+.DS_Store
+Thumbs.db
+
+# Local authentication and secret files.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+student_training_v2/ssh_known_hosts
+
+# Temporary test workspaces.
+.base-kl-test-*/

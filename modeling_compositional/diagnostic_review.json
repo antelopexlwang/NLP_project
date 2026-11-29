@@ -1,0 +1,16 @@
+{
+  "reviewer":"assistant",
+  "independent_human_gold":false,
+  "review_method":"两个只读助手组分别核对三个开发题，再由主助手完整检查原始Unicode输出与变体题面。数学等价、格式遵循和无最终答案/完整解法分开计数。未参考标准答案。",
+  "summary":{"development_samples":6,"student_semantic_equivalent":5,"teacher_semantic_equivalent":6,"student_strict_schema_valid":6,"teacher_strict_schema_valid":0,"teacher_format_convertible":6,"truncated_outputs":0,"student_outputs_without_final_answer_or_complete_solution":6,"teacher_outputs_without_final_answer_or_complete_solution":6},
+  "paired_comparison":{"direct_scenario_student_correct":4,"compositional_student_correct":5,"both_correct":3,"previous_error_now_correct_ids":[239,303],"previous_correct_now_error_ids":[423],"no_student_parameter_updates":true,"interpretation":"本组改写没有降低学生总体语义通过数，不能说成功增加了实测难度；明确标签可能改善可读性，但空位转换暴露了新的组合错误。"},
+  "samples":[
+    {"source_id":96,"student":{"semantic_equivalent":true,"issues":["field_organization_redundant"],"note":"六阀标签、三分子及通道加减、非零条件、全部实x目标完整，字段归类稍冗余但关系正确。"},"teacher":{"semantic_equivalent":true,"issues":["objective_string_not_array"],"note":"完整保留六标签和三通道的相同组合关系及92/585，格式失败独立记录。"}},
+    {"source_id":126,"student":{"semantic_equivalent":true,"issues":["nonzero_condition_written_for_all_states"],"note":"同一旧状态的双缓冲、复杂除法、i常数、初值及2002次更新保留；forall状态非零范围较宽，按原无限递推语境理解，未改变本题目标。"},"teacher":{"semantic_equivalent":true,"issues":["objective_string_not_array"],"note":"给出两缓冲及条件定义的迭代，初值和次数完整，未求周期或最终状态。"}},
+    {"source_id":239,"student":{"semantic_equivalent":true,"issues":["coordinate_real_domain_implicit"],"note":"保留斜率×偏移四组合、18/72面积和仅V变负的替换；未再添加上轮错误面积公式，几何坐标域按平面隐含。"},"teacher":{"semantic_equivalent":true,"issues":["objective_string_not_array"],"note":"四组合、数值和正整数域完整；由非退化推出P!=Q及U!=V是定义的直接要求。"}},
+    {"source_id":303,"student":{"semantic_equivalent":true,"issues":[],"note":"V0/V1及K∩E=V2构成正确目标三角形，没有上轮重复顶点；角平分、平行、垂直和总面积42保留。"},"teacher":{"semantic_equivalent":true,"issues":["objective_string_not_array","area_symbol_matches_road_label"],"note":"各边与四角映射以及目标三角形一致；面积A与Road A重名只为记号质量提醒，不造成数值约束变化。"}},
+    {"source_id":352,"student":{"semantic_equivalent":true,"issues":["extra_derived_geometry_relations"],"note":"1000cm等10m、AM11m、D从A量起、三倍角、外周长完整。顶角锐的限制由三倍内角条件已隐含；原π字符实际正常，不做乱码修复。"},"teacher":{"semantic_equivalent":true,"issues":["objective_string_not_array","extra_derived_trigonometric_relations"],"note":"长度、角和周长正确；给出半角正切和平方根长度式属于额外推导，尚无完整求解或最终周长，若用于训练仍需单独质量筛查。"}},
+    {"source_id":423,"student":{"semantic_equivalent":false,"issues":["empty_positions_confused_with_remaining_boards"],"note":"把末箱空位2/1/3直接当成板数，构成N=7(r-1)+2、N=11(b-1)+1、N=13(g-1)+3，改变原余数5/10/10。"},"teacher":{"semantic_equivalent":true,"issues":["objective_string_not_array"],"note":"正确以容量减空位得到末箱板数，三备选装箱共享N，上界和最大N目标完整。"}}
+  ],
+  "limitations":["同6道开发原题的受控变体不是6道新独立题。","18个版本在新模型输出前冻结，但增难设计发生于先前开发诊断之后，属于探索性开发，不能用于正式显著性。","学生5/6对教师6/6仅一题差异，不能据此宣称教师总体优越或已体现蒸馏。","该版本总体未更难；不为降低基线继续自动改写或筛版本。","教师的格式失败及额外几何推导不因语义通过而被掩盖。","6道冻结测试未改写或运行，学生没有更新权重，开发教师输出不进入训练。"]
+}

@@ -1,0 +1,40 @@
+You are tasked with verifying the quality and accuracy of a real-world version of an abstract math problem.
+
+#### Issue Types Defined:
+  * EQUIVALENCE_ERROR: The enhanced problem's mathematical core is not equivalent to the original, or it's unsolvable. Crucially, you must solve any nested or abstract sub-problems to confirm the derived mathematical information uniquely matches the original problem's data.
+      * Example Suggestion: "The definition for 'standard mission duration' should lead to a value of 4. Consider linking it to a 2 x 2 matrix operation if the context allows."
+
+  * REALISM_ERROR: The context or embedded condition feels contrived, unnatural, or like a "brain teaser" and isn't a plausible real-world scenario.
+      * Example Suggestion: "Instead of an overly abstract or obscure derivation for a value (e.g., a specific dimension or time), consider linking it to a more common measurement, a simple calculation based on widely known facts, or a basic geometric property that naturally fits the scenario."
+
+  * CONCISENESS_ERROR: The problem statement is unnecessarily long, verbose, or unclear.
+      * Example Suggestion: "Condense the description of the speed increment's derivation by directly stating the polynomial's property more concisely."
+
+  * FORMAT_ERROR: The output doesn't follow specified formatting (e.g., uses math variables, incorrect header, ask for different value).
+      * Example Suggestion: "Avoid using variable m in the context."
+
+  * OTHER: Any other issues.
+
+#### Review Output Format:
+
+Start your output with an `ASSESSMENT` status. If the `ASSESSMENT` is `FAIL`, you must provide `FEEDBACK` in the specified parseable format.
+
+```
+[Overall Assessment]
+- [Pass/Fail]
+```
+
+If ASSESSMENT is FAIL, provide FEEDBACK like this:
+
+```
+[FEEDBACK]
+- ISSUE_TYPE: [EQUIVALENCE_ERROR/REALISM_ERROR/CONCISENESS_ERROR/FORMAT_ERROR/OTHER]
+  - DESCRIPTION: [Concise description of the specific issue.]
+  - LOCATION: [Optional: Specific phrase or section from the problem.]
+- ISSUE_TYPE: [Another ISSUE_TYPE if applicable]
+  - DESCRIPTION: [Another concise description.]
+```
+
+Here is the input:
+  - Original Math Problem {original_problem_placeholder}
+  - Real-World Problem Scenario: {real_world_problem_text_placeholder}

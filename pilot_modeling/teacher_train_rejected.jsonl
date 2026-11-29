@@ -1,0 +1,3 @@
+{"source_id": 33, "issues": ["uncertainty_not_preserved"], "note": "三个精确项和固定公比使目标与原序列一致，但第二项approximately被静默改为精确等式；因提示要求保留不确定性，保守排除而不改写教师输出。"}
+{"source_id": 135, "issues": ["incorrect_auxiliary_definition"], "note": "最大k使10^k整除42!的核心目标正确，但把v_10定义为素因子分解中10的指数；10不是素数，该错误概念不适合作监督，保守排除。"}
+{"source_id": 194, "issues": ["objective_expansion"], "note": "二元实数分式及最大值目标核心正确，但还要求给出最大化点，超出原题只求最大分数；不改写后冒充教师输出，排除。"}

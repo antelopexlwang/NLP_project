@@ -1,0 +1,572 @@
+{
+  "schema_version": 1,
+  "source_dataset": "ContextMATH/MATH-500/SG",
+  "protocol_sha256": "0f3ed8e110ebe0eb78244a2478255f135023fd3020c3a89b677044a9b58cc6f3",
+  "quality_review_sha256": "e647507656b0cea5931e38518ad55f13cd1dbb2c90e1673bc7402b1d69d2c971",
+  "source_sha256": "a50dee90fdb59d7ed2a6bb283cef6c358949818246c46ce8e127742c5bd27ab4",
+  "samples": [
+    {
+      "source_id": 498,
+      "source_line": 261,
+      "split": "fresh_holdout",
+      "question": "Consider an electrical circuit where the current flowing through a section at specific intervals is continuously adjusted based on a particular mechanism. At each interval, the current is modified according to the requirement that it should equal the inverse of one minus the current value measured in the previous interval. Engineers have observed that by the third interval, the current matches the level previously measured at the first interval, indicating a recurring pattern or cycle in the current adjustments every few intervals. Given this setup, determine the electrical intensity achieved due to these adjustments by the ninth interval, and compute the ninth power of this value as a measure of the power generated or utilized in the system.",
+      "question_sha256": "4b6e57b1a159e179a1ede9603bee04e7aba8900d5c1aff21cb94565d3072cdeb"
+    },
+    {
+      "source_id": 159,
+      "source_line": 77,
+      "split": "fresh_holdout",
+      "question": "A financial analyst is modeling the risk of a new investment. The risk is calculated based on an allocation factor using the following formula: the square of the allocation factor, plus 2.6 times the factor, plus a baseline of 3.6. For the firm's internal reports, this formula is automatically converted to a standard vertex form. This form shows the risk as the square of the sum of the allocation factor and a balance constant, added to a final risk floor value. A key performance metric for this model is the sum of the balance constant and the risk floor. What is this metric, as a decimal?",
+      "question_sha256": "be784f5cee5bbe4b8d5a7cfb3b6dc77ad0fd5c51e27d647c96609b20f9ffbbe6"
+    },
+    {
+      "source_id": 26,
+      "source_line": 12,
+      "split": "fresh_holdout",
+      "question": "In a robotics manufacturing lab, engineers are assembling a circular gear with seven equally spaced mounting slots arranged around its edge. Each slot will hold a control module that must be securely placed during assembly.\nAmong the available modules, three—labeled Alpha, Beta, and Gamma—are of a highly sensitive type. Due to electromagnetic interference risks, no two of these three sensitive modules can be mounted in adjacent slots. Given that all slots are identical, how many distinct ways can the seven modules be arranged around the gear?",
+      "question_sha256": "c4e4e2b90b5e481d053b3014c771f302990cdf6e80b22d81409452ee01d735e2"
+    },
+    {
+      "source_id": 293,
+      "source_line": 149,
+      "split": "fresh_holdout",
+      "question": "A new type of engine must operate within a specific intensity level to be both safe and efficient. Safety Constraint: A safety report measures the engine's heat load. This is found by taking 54 times the intensity level and then subtracting the cooling system's total capacity of 144 units. For the engine to be considered safe, this final heat load value must not be positive. Efficiency Constraint: A performance review measures the engine's power margin. This is found by taking 12 units and subtracting 20 times the intensity level. For the engine to be efficient, this final power margin must be a negative number. For regulatory approval, what is the exact range of intensity levels that satisfies both the safety and efficiency constraints? The answer must be given in standard interval notation, using simplified fractions.",
+      "question_sha256": "67f94b31be7c5616f63659a5a1e29fe022efb0a4a58b0d1363cb4ce3a20a60e2"
+    },
+    {
+      "source_id": 461,
+      "source_line": 243,
+      "split": "fresh_holdout",
+      "question": "Imagine a factory setting where a number of sensors are reading critical environmental data. Each sensor reading needs to be interpreted based on a threshold to ensure safe operation and performance efficiency. If a sensor reading of approximately 1.047 (sensor A) indicates the amount of pressure exerted by a valve, 6.708 (sensor B) measures the temperature in a processing unit, and approximately 4 (sensor C) reflects the vibration level in an engine, your task is as follows: \n\nFor any pressure reading that is less than the critical threshold of 4, it must be rounded up to the nearest whole number value to consider safety margins. For the temperature and vibration readings at or above the threshold, use the standard reading by rounding down to the nearest whole number. Determine the total sum of these adjusted values to evaluate whether the current setup meets the expected safety and operational performance standards.",
+      "question_sha256": "8bb7273f26d3a00e5b861ee2a476384ac764ccd1288ca7612d8bed8a9181a255"
+    },
+    {
+      "source_id": 302,
+      "source_line": 156,
+      "split": "fresh_holdout",
+      "question": "Imagine you are an engineer analyzing the performance of a high-precision fluid distribution system that divides 31 liters of fluid evenly throughout 11,111 nozzles over a certain time. You are tasked with studying how the fluid distributes across all the nozzles by observing a particular measurement readout that reflects this distribution. After running the system, you observe that the measurement readout, when shown as a decimally expressed cycle, exhibits a repetitive pattern. Determine the length of this cycle, in terms of the number of measurement intervals, that describes the recurring sequence in the fluid distribution behavior.",
+      "question_sha256": "7bd1acb901373590f54b1e16c80c5c1e43bf57acd56420e250913553b0af12d9"
+    },
+    {
+      "source_id": 479,
+      "source_line": 251,
+      "split": "fresh_holdout",
+      "question": "A modern communication system utilizes various unique channel frequencies for data transmission. Each channel operates on a fundamental frequency, which is an integer value that cannot be factored into smaller integer frequency components except itself and one. A critical component, the phase alignment module, is designed to calculate a specific phase shift for each incoming signal. This module operates with a fixed internal synchronization constant, precisely 'eight units'. For some channel frequencies, the module successfully determines a valid phase shift. However, for others, it encounters a critical issue: it fails to determine a valid phase shift because its fixed internal synchronization constant shares a common fundamental frequency component with that channel's frequency. Engineers have identified that there is a finite count of such unique fundamental channel frequencies for which this failure occurs. Determine the cumulative total, in frequency units, of all such problematic fundamental channel frequencies.",
+      "question_sha256": "a55b068fd77449a2475bc020e16ee2c5e3c6f372381b5eeebc559d3ad751ec83"
+    },
+    {
+      "source_id": 252,
+      "source_line": 127,
+      "split": "fresh_holdout",
+      "question": "A biologist is modeling the population growth of a species in a controlled environment. The daily growth rate depends entirely on a single environmental 'control value'. The final growth rate is calculated as follows: First, two key factors are determined from the control value. Factor A is the control value plus seven. Factor B is two minus the control value. Next, these two factors are multiplied together. Finally, this product is multiplied by a system constant of four. What is the maximum possible daily growth rate that can be achieved?",
+      "question_sha256": "fb5f00e73770b2a7871839b87bccde3b31214e73e4e221d04f4e27bb4ac8752e"
+    },
+    {
+      "source_id": 323,
+      "source_line": 167,
+      "split": "fresh_holdout",
+      "question": "Imagine a large circular park in the center of a city. Four friends, Alex, Blake, Casey, and Dominique, decide to take a walk around the park. They all start their walks independently from different positions along the park's boundary. Alex and Blake choose one pair of positions and start walking towards each other along a straight footpath within the park that connects their starting points. Similarly, Casey and Dominique start walking towards each other along another footpath connecting their positions. What is the likelihood that the footpaths taken by Alex and Blake, and Casey and Dominique will cross each other within the park?",
+      "question_sha256": "0341856ed6044759ec723f04c0ebee925592786e008cdaab85deef81f2519882"
+    },
+    {
+      "source_id": 276,
+      "source_line": 136,
+      "split": "fresh_holdout",
+      "question": "A video game designer is creating a special ability for a character. The ability's final \"Impact Score\" depends on an \"initial energy level\" that the player provides. The calculation is a two-step process: First, the \"effective power\" is found by taking the square root of the initial energy level. Next, this effective power is subtracted from a fixed \"system limit\" of 120. The final Impact Score is then calculated as the square root of that result. For the ability to be \"stable\" and usable in the game, its final Impact Score must be a whole number. For how many different initial energy levels can a stable ability be produced?",
+      "question_sha256": "45f35746d2abed63a86979a5278b22b3eaeb9408ba60fc6bdcc20cec5d4c411c"
+    },
+    {
+      "source_id": 154,
+      "source_line": 74,
+      "split": "fresh_holdout",
+      "question": "An artist is commissioned to create a modern sculpture from a solid, rectangular block of granite. The block is 12 feet long, 10 feet wide, and 8 feet high. The artist's design involves a single, continuous groove carved into the surface. The groove starts on one of the 10-foot by 8-foot side faces, at a point one foot from the top surface and one foot from the back face. It ends on the opposite 10-foot by 8-foot face, at a point one foot from the bottom surface and one foot from the front face. To minimize the carving time, the artist must find the shortest possible path for the groove along the block's surface. What is this length? Express your answer in simplest radical form.",
+      "question_sha256": "dc4b20fa50d7cb05374ed7afc7098c6227aeef6a0ba4618f57db80870292db08"
+    },
+    {
+      "source_id": 466,
+      "source_line": 245,
+      "split": "fresh_holdout",
+      "question": "An aerospace engineering team is optimizing the performance of a newly designed smart antenna system for deep-space communication. This system relies on a precise understanding of its 'directional gain factor', which combines the signal strength amplification and the preferred angular orientation for receiving data from distant probes. The system's behavior is modeled such that its directional gain factor, when raised to the eighth power, then subtracted by the seventh power of the factor, then added by the sixth power of the factor, and so on, alternating sign until one, must sum to zero for the system to achieve stable operation and avoid interference. The signal strength gain factor for stable operation is always a positive value, and is observed to be precisely at a unit value. The angular orientation is measured counter-clockwise from a designated reference direction, ranging from zero up to, but not including, a full circle. The team needs to identify all possible stable operational directions for the antenna's main beam. What is the total cumulative sum of all these distinct stable operational directions?",
+      "question_sha256": "416ee90cbc38389250f1677679c7e79a653daa26159c101323b476de349babf6"
+    },
+    {
+      "source_id": 405,
+      "source_line": 211,
+      "split": "fresh_holdout",
+      "question": "A company has five distinct rooms available for its employees, and there are three employees who require individual private spaces. Assuming that no room can be shared, in how many different ways can these three employees be allocated their own private room among the five available spaces? (Each employee must be assigned exactly one room).",
+      "question_sha256": "ecd4026089606153a73f3b41ec7c18480e00ea2360a17126447ad05daa2ccc99"
+    },
+    {
+      "source_id": 349,
+      "source_line": 179,
+      "split": "fresh_holdout",
+      "question": "An aerospace engineering team is designing the electronics for a new satellite. The design specifies a mounting plate for critical components that has four equal-length sides and four right-angle corners. Each of the four sides is equipped with two installation slots. In how many ways can 8 unique data-processing modules be installed in these slots? (Two installation configurations are considered equivalent if one is a rotation of another.)",
+      "question_sha256": "9d579551d6cefdaec32b29ca1be9c00717205c243d38b87235090dd5f7665dce"
+    },
+    {
+      "source_id": 250,
+      "source_line": 125,
+      "split": "fresh_holdout",
+      "question": "A factory's daily production of steel and aluminum is constrained by a simple resource rule: one-quarter of the steel tonnage, plus one-twelfth of the aluminum tonnage, must sum to exactly one. An analyst needs to calculate a \"Production Index,\" which is the sum of three key metrics: The All-Steel Output: The total tonnage produced if the factory makes only steel. The All-Aluminum Output: The total tonnage produced if the factory makes only aluminum. The Production Exchange Rate: The precise change in aluminum tonnage for each single ton of steel added to the production plan. What is the value of this Production Index?",
+      "question_sha256": "110d51d489da87207d52c2ebc6eedcdb3ddd4e649e0670984bc7ea77c74f5f78"
+    },
+    {
+      "source_id": 277,
+      "source_line": 137,
+      "split": "fresh_holdout",
+      "question": "A company uses a special data protocol to store information about the dimensions of square machine parts. To save memory, all side lengths must be recorded in their official Standard Form. The protocol is: if a side length can be expressed as a whole number multiplied by the side length of a smaller square, it must be recorded that way. Otherwise, it is already in Standard Form. For example, the side of a 20-square-inch part would be non-standard. It must be simplified and recorded as \"2 times the side of a 5-square-inch part.\" A new part is a perfect square with an area of 53 square inches. What is its side length when written in the official Standard Form?",
+      "question_sha256": "d34a3bab9d6ce95533e146746e76dabb4f963d8ab173fb224e771042f3a42132"
+    },
+    {
+      "source_id": 300,
+      "source_line": 154,
+      "split": "fresh_holdout",
+      "question": "In a city, four different large circular parks are designed with pedestrian paths around them. These pedestrian paths may overlap in some areas. How many intersections at most in the park are there where at least two paths intersect?",
+      "question_sha256": "70280dbf1188e883f7c6c2cc0c731841ac1222bcb69d3716071a83c4ebb29aaf"
+    },
+    {
+      "source_id": 224,
+      "source_line": 108,
+      "split": "fresh_holdout",
+      "question": "An experimental communications system sends a signal through eight sequential polarizing filters. The final signal strength is the initial strength multiplied by the transmission factor of each filter in sequence. The transmission factor of any single filter is determined by its alignment angle. This factor is equal to the vertical height of the tip of a 1-meter rod when that rod is tilted at the filter's alignment angle relative to a flat surface. The eight filters are aligned at angles of 20, 40, 60, 80, 100, 120, 140, and 160 degrees, respectively. If the system starts with an initial signal strength of 1 unit, what is the final signal strength?",
+      "question_sha256": "ac180ab92be4fd58fd9d968bcd8f0c44c9b1323fbecb70b20d8c29faa4a9429a"
+    },
+    {
+      "source_id": 23,
+      "source_line": 9,
+      "split": "fresh_holdout",
+      "question": "A new type of adjustable metal rod is installed in a warehouse. This rod controls a mechanical system that raises a platform. The rod's length is such that it equals the platform's lifting height plus 4, measured in meters. The lifting mechanism is controlled by a hydraulic system that reaches a maximum height of 11 meters, but the effective height it can reach at a given time is influenced by the rod's length. Specifically, the system calculates the lifting height as the square root of the maximum height being reduced by twice the rod's length. Determine all possible lengths of the rod in meters.",
+      "question_sha256": "ec19b8907b7fdec3f3f7489e36623e57a2e79861d22417a287d4806544e3186c"
+    },
+    {
+      "source_id": 383,
+      "source_line": 200,
+      "split": "fresh_holdout",
+      "question": "In a construction project, a beam's bending strength is influenced by the length of its extension. The relationship describing this strength is shaped by the extension length in terms of stress as the following: the bending strength of the beam is given by a particular measure where this value becomes $x \\times x$ minus five times the extension length then subtract four. This value must not surpass ten for structural safety. Determine all the feasible extension lengths that keep the beam within safe stress tolerance limits. Present your answer using a range that includes any acceptable extension lengths.",
+      "question_sha256": "52b9c769a8c954e9819a47a832e0c1e6f0ff6f87bd9e9617704eb73313dc3f2c"
+    },
+    {
+      "source_id": 238,
+      "source_line": 116,
+      "split": "fresh_holdout",
+      "question": "A sound engineer is testing an advanced audio system with a single \"input frequency.\" The system has two independent feedback circuits: a bass circuit and a treble circuit. The performance of each circuit is measured by a \"feedback value,\" calculated from the input frequency: Bass Feedback: The value is found by taking the square of the frequency, adding three times the frequency, and subtracting four. Treble Feedback: The value is found by taking the square of the frequency, adding nine times the frequency, and adding twenty. The system's overall stability depends on the combined magnitudes of these two feedback values. A catastrophic system crash occurs if the feedback in both the bass circuit and the treble circuit simultaneously drops to exactly zero. What specific input frequency must be avoided at all costs?",
+      "question_sha256": "7eb32f2e3dcf91412f27116f69dc67eb650fd764a8e6b79aff245acb1d14b3f1"
+    },
+    {
+      "source_id": 313,
+      "source_line": 162,
+      "split": "fresh_holdout",
+      "question": "The deep space probe Explorer 7 is carrying out a critical mission: deploying a scientific antenna several kilometers long into Jupiter’s magnetosphere. The antenna is tightly wound on a deployment reel. To prevent the antenna from oscillating or snapping due to excessive speed during deployment, engineers at the ground control center must precisely calculate its release speed.\nAccording to telemetry data, the radius of the deployment reel remains constant at 9 inches, and the reel rotates steadily at a rate of 2 full revolutions every 3 seconds. As the orbital dynamics specialist on the mission control team, you are tasked with calculating the linear release speed of the antenna relative to the body of the probe, in inches per second.",
+      "question_sha256": "a173daa1381fa0493da4c08b26678ea7f95fb4e1ff7c4680e7a837bd899193cc"
+    },
+    {
+      "source_id": 188,
+      "source_line": 89,
+      "split": "fresh_holdout",
+      "question": "Two teams of scientists, Team Alpha and Team Beta, are creating complex computer models to predict a satellite's future energy output based on a single input setting. Both teams agree on a highly complex Core Calculation that forms the bulk of the prediction. This shared calculation is the sum of three distinct components based on the input setting: First Component: An exponential energy value, where the growth rate is (3 times the input squared) - (the factorial of the input's integer part). Second Component: A combinatorial value, representing the number of ways to choose 2,356 items from a pool whose size is 22 + (735,235 times the input's integer part). Third Component: An integrity score, found by summing up all the positive integers that are not greater than and share no common factors with (1 + the input's integer part). The models differ in a simple adjustment they each add to this shared Core Calculation. Team Alpha's Adjustment: adds 72 * (input raised to fourth power) + 3 * (input cubed) - 6 * (input squared) + 2 * (input) + 1.\nTeam Beta's Adjustment: adds 72 * (input raised to fourth power) + 4 * (input cubed) - 11 * (input squared) - 6 * (input) + 13. What is the largest possible input setting for which Team Alpha's final prediction is identical to Team Beta's?",
+      "question_sha256": "4c8e34c09fb242de16930e7a1f2ab5cc27e251890228e7ef4d12d39f3135f390"
+    },
+    {
+      "source_id": 448,
+      "source_line": 238,
+      "split": "fresh_holdout",
+      "question": "A signal processing unit applies a 'gain factor' to incoming signals. To restore the original signal amplitude, an 'inverse gain factor' must be applied. The unit operates within a cyclical range of 83 distinct amplitude levels, indexed from 0 to 82, where an amplitude level of 1 represents the original, unmodified signal strength.\n\nIf a 'gain factor' of 17 is currently in use, compute the necessary 'inverse gain factor' that will restore the signal to its original amplitude level within the system's 83-level cycle.\n\nExpress your answer as an amplitude level index from 0 to 82, inclusive.\n\n(During calibration, it was observed that applying 'gain factor 17' with a 'cumulative factor' of 5 results in a combined amplitude level of 85. This value is always evaluated within the system's 83 total amplitude levels.)",
+      "question_sha256": "46650a7045c57b87603fbad7011a67901524708abc114b7ecd9f62dd68599669"
+    },
+    {
+      "source_id": 414,
+      "source_line": 216,
+      "split": "fresh_holdout",
+      "question": "A structural engineer is finalizing the design for a new bridge support system. The system's load capacity, measured in meganewtons, must be exactly 63 units to meet safety standards. The capacity is determined by a specific formula that accounts for the primary support columns and a set of adjustable cross-braces.\n\nThe calculation begins with the contribution from the 3 primary support columns. Their total base capacity is calculated by taking the square of the standard 5-meter height of the columns and multiplying this result by 3.\n\nFrom this base capacity, a stress-related reduction is subtracted. This reduction is caused by the adjustable cross-braces. Let the adjustable length of a brace be called the 'brace setting'. The length deviation is the standard 5-meter height minus the 'brace setting'. This deviation is squared, then multiplied by a material stress factor of 4. The resulting total stress value is then distributed over 3 sections of the structure, so it is divided by 3.\n\nThe final load capacity is the base capacity from the columns minus this stress-related reduction.\n\nTo meet the safety standards, what is the sum of the values of the 'brace setting' that satisfy the condition where the system's load capacity is exactly 63?",
+      "question_sha256": "06d3d79847389b9951563caad9602ac3579aef26b55fcce8635a544fe74774e6"
+    },
+    {
+      "source_id": 47,
+      "source_line": 20,
+      "split": "fresh_holdout",
+      "question": "You are a data analyst for a new reality TV show. The producers have developed a model to predict a contestant's \"Public Buzz Score\" based on their weekly \"Controversy Rating.\" The model is a fraction: The Numerator (Reward): The viewer interest is calculated as twice the contestant's Controversy Rating. The Denominator (Risk): The network's \"Stability Factor\" is a quadratic expression of the Controversy Rating. This factor drops to zero if the rating hits exactly 7 or -2, causing a media crisis. As the Controversy Rating becomes extremely large, the public's interest wanes, and the Buzz Score approaches a stable value. To complete the network's risk assessment, you must calculate a \"Total Volatility Index.\" This index is the sum of the two 'crisis-triggering' Controversy Ratings and the final stable Buzz Score. What is this index?",
+      "question_sha256": "b40d24fe70bc6eb64beab096c6d59034acd6cdecd5700507b90bc806d9a1ef07"
+    },
+    {
+      "source_id": 443,
+      "source_line": 234,
+      "split": "fresh_holdout",
+      "question": "A new highway is being constructed with a series of designated milestones that mark specific distances as planned by engineers. The initial milestone is installed at 9 kilometers from the starting point, as determined by planning guidelines. The third milestone is set at 81 kilometers from the starting point to facilitate navigation and distance tracking. An intermediate milestone needs to be installed between these two, following the natural progression planned by the engineering team. What is the exact kilometer mark of this intermediate milestone on the highway, ensuring that all milestones are placed at consistent intervals dictated by their planning formula?",
+      "question_sha256": "36dde4b1e69b7b9d88c745a3acaa1cb3d14e716614beed9954888083ed57be67"
+    },
+    {
+      "source_id": 301,
+      "source_line": 155,
+      "split": "fresh_holdout",
+      "question": "An agricultural scientist is analyzing the harvest from a large experimental farm. The farm is divided into four fields, each growing a different crop: barley, wheat, rye, and spelt. The farm's yield is tallied by the decade it was harvested. A separate cost analysis shows the production cost for each crop: Barley and Wheat each cost $6 per bushel to produce. Rye costs $4 per bushel. Spelt costs $5 per bushel. The harvest records for the 1970s show the following yields: 12 bushels of barley, 12 bushels of wheat, 6 bushels of rye, and 13 bushels of spelt. What was the average production cost, in dollars, for a bushel of crops harvested in the 1970s? Round your answer to the nearest tenth of a dollar.",
+      "question_sha256": "490bc12f8a9269f74f63ad9c4ed655f4abadf1f05807a10918b7943b623012ad"
+    },
+    {
+      "source_id": 273,
+      "source_line": 134,
+      "split": "fresh_holdout",
+      "question": "In a large-scale agricultural study, scientists found that it takes 1,200 liters of water to grow a single bushel of a new hybrid corn. In a parallel study, the same amount of corn was found to require 1.5 kilograms of a special nutrient blend. Assuming these two resources can be exchanged proportionally for growing this corn, how many kilograms of the nutrient blend are equivalent to one million liters of water?",
+      "question_sha256": "ec335cdbbd89f9df44d4566d7372525154c1a9d47845980303e5798b42040b85"
+    },
+    {
+      "source_id": 398,
+      "source_line": 207,
+      "split": "fresh_holdout",
+      "question": "An engineering team includes Navin from Mauritius, Luka from Croatia, and Ian from Botswana. Each is responsible for monitoring a power generation plant in their home country. They are comparing the outputs of their respective plants, but each plant uses a different local, proprietary unit of measurement for its power rate. Navin's plant has a production rate of 160 'R-units' per hour. Luka's plant has a rate of 25 'K-units' per hour. Ian's plant has a rate of 34 'P-units' per hour. To make a fair comparison for a corporate report, they must convert all outputs to the standard international unit, the Watt. The established conversion factors are: one Watt is equivalent to 32.35 R-units, 5.18 K-units, and 6.95 P-units. Based on these figures, who manages the plant that would generate the most energy after running for a standard eight-hour shift?",
+      "question_sha256": "876d8c39cfa445decc41e05dce2b1bbe2edf4588e92a8361b656620529f9735f"
+    },
+    {
+      "source_id": 235,
+      "source_line": 114,
+      "split": "fresh_holdout",
+      "question": "In an ancient alchemical workshop, three different magical essences are being combined. The total value of each essence is determined by a strange, infinite process: For an essence with a \"base number\" of X, its total value is found by summing X tenths of a gold bar, plus X hundredths, plus X thousandths, and so on forever. A new mixture is created by performing three steps: Start with an essence whose base number is 7. From this, remove an amount equal to the full value of an essence with a base number of 4. Finally, add the full value of an essence with a base number of 2. What is the final value of the mixture, expressed as a simple fraction of a gold bar?",
+      "question_sha256": "1b57ffcb3ddc1f5ab9fa5202291ce0c104cb85fb96c95e841c043ea60c644b71"
+    },
+    {
+      "source_id": 78,
+      "source_line": 35,
+      "split": "fresh_holdout",
+      "question": "An engineer is analyzing the energy level along a particle beam's path. The energy at any distance x from the source is given by a known formula: \"Take the distance x, cube it, add three times the square of the distance, and then add one.\" The team selects a specific location along the path, which is not the source itself, to serve as a \"reference point.\" They then study the energy deviation at any point x, which is defined as the difference between the energy at x and the energy at their chosen reference point. A breakthrough theory proposes that this energy deviation can be perfectly predicted by a surprisingly simple model. The model states that the energy deviation is the product of two calculated values: The first value is the square of the distance from any point x to the reference point. The second value is the distance from that same point x to another fixed location, which the theory calls the \"focal point.\" The team's mission is to find the exact locations of the reference point and the focal point for which this theory holds true. Provide their distances from the source as an ordered pair.",
+      "question_sha256": "016e42a3d3945afcd7c26fccdc460493eb2c71ba5fb430a6521fb89c3be93dd1"
+    },
+    {
+      "source_id": 364,
+      "source_line": 188,
+      "split": "fresh_holdout",
+      "question": "Imagine a circular racetrack with a perfectly even surface and a 5-meter radius laid out on an engineering blueprint. In the middle of a nearby garden, a central flagpole is installed exactly 4 meters east and 1 meter north from the racetrack's center. For a planned celebration, each checkered flag positioned at the edge of the racetrack is to be relocated so that its new spot is symmetrically opposite to its position concerning the central flagpole. After all flags have been repositioned, an engineer needs to design a decorative boundary or pavement that will enclose the new positions of all flags. The specifications for this engineering design are given by an equation of the form \\(x^2 + ay^2 + bx + cy + d = 0\\). Determine the values of \\(a\\), \\(b\\), \\(c\\), and \\(d\\) that describe the design boundary.",
+      "question_sha256": "73ab240ba56122a182a1bb306250ceba071f82dc9cf4b1a0cba621f3674e3b8a"
+    },
+    {
+      "source_id": 460,
+      "source_line": 242,
+      "split": "fresh_holdout",
+      "question": "Imagine a critical drone surveillance mission over a long, straight runway. At the west end of the runway is Tower Alpha, and at the east end is Beacon Bravo. A high-altitude Observation Post Charlie is located remotely above the runway.\n\nThe drone is programmed to follow two specific approach paths to this observation area: a West Approach Path originating from Tower Alpha and leading towards Observation Post Charlie, and an East Approach Path originating from Beacon Bravo and also leading towards Observation Post Charlie.\n\nDuring its mission, the drone must pass through Waypoint Delta (which is on the West Approach Path) and then Waypoint Echo (which is on the East Approach Path). The flight segment directly between Waypoint Delta and Waypoint Echo is a critical data collection segment and is designed to be perfectly parallel to the runway.\n\nEngineers have measured that the angle formed by the two drone approach paths as they converge at Observation Post Charlie is 40 degrees. Additionally, the angle formed between the runway and the drone's West Approach Path, measured at Tower Alpha, is 35 degrees.\n\nYour task is to determine the specific internal orientation angle (in degrees) that the drone's critical data collection segment (from Waypoint Delta to Waypoint Echo) makes with the line extending from Waypoint Echo back towards Beacon Bravo. Report the angle in degrees.",
+      "question_sha256": "2ef31cdbf63371f7f15d8ad900359955ee2a2d212fd08486a9f6fe81b94dfa5b"
+    },
+    {
+      "source_id": 305,
+      "source_line": 158,
+      "split": "fresh_holdout",
+      "question": "Engineers at a hydraulic research facility are experimenting with a dual-output pipe system where flow rates are crucial to system efficiency. The output rate from the first pipe is calculated based on the square root of twice the pressure level within the system, while the second pipe's flow is calculated with the square root of three times the system pressure level minus one. For optimal efficiency, the system's design requires that the flow rate of the first output is exactly one and a half times that of the second. Determine the specific pressure level that meets these conditions, and express your result in its simplest fractional form.",
+      "question_sha256": "1fddf55f2731a8d01124d36191be1fbc4cb66906b869dfe88e4706bfa03aabb6"
+    },
+    {
+      "source_id": 190,
+      "source_line": 91,
+      "split": "fresh_holdout",
+      "question": "Two contestants in a game show are each given an identical set of six numbered tiles. The host announces a rule: \"The numbers on these tiles are the first six integers greater than one that cannot be formed by multiplying two smaller integers.\" Each contestant then randomly selects one tile from their own set. The numbers on their chosen tiles are added together. If the sum is an even number, they win a prize. What is their probability of winning?",
+      "question_sha256": "f730a4a37b20208c5b271eff32436bdb81f4f6d77bdd913267b58940e8670702"
+    },
+    {
+      "source_id": 388,
+      "source_line": 202,
+      "split": "fresh_holdout",
+      "question": "In a rural telecommunications project, engineers are tasked with placing a new signal tower along a straight road. The road has two existing utility poles: Pole A, situated 3 kilometers from the beginning of the road, and Pole B, situated 8 kilometers from the same point. The ideal position for the new tower is determined by ensuring the difference between the square of its distance to Pole A and the square of its distance to Pole B remains non-negative, allowing for stable signal propagation. Identify the nearest possible location along the road from the start point where this condition is satisfied, ensuring the new tower can be placed efficiently and without interference.",
+      "question_sha256": "0346a98d8587ffd886687cfe4905acd127a4415b018ea0eb52f461b6a289826e"
+    },
+    {
+      "source_id": 32,
+      "source_line": 14,
+      "split": "fresh_holdout",
+      "question": "A team of designers is installing eight decorative lanterns evenly spaced around a circular garden fountain for a nighttime festival. Among the lanterns, three—named Blaze, Glow, and Spark—are part of a special synchronized lighting sequence and must be mounted directly next to one another in a continuous cluster.\nGiven that any arrangement that results from rotating the entire setup is considered the same, how many distinct ways can the lanterns be arranged around the fountain under these conditions?",
+      "question_sha256": "5f4ccbdf04e4444e4e4786770e0409948a115b8ca8abfaf39c8f5b64234a421d"
+    },
+    {
+      "source_id": 112,
+      "source_line": 52,
+      "split": "fresh_holdout",
+      "question": "An acoustical engineer is analyzing a complex vibration. The final \"vibration index\" is found by dividing a \"source vibration\" reading by a \"dampened vibration\" reading. The source vibration is measured as $1 + \\sqrt{2}$ units. The dampened vibration is measured as $2 + \\sqrt{3}$ units.\nA theoretical model predicts that this same index can be calculated from four of the material's core properties, which are all positive integers: a \"Primary Gain\", a \"Core Resonance\", and two distinct \"Interference Frequencies\". The calculation is a four-step process: 1. Take the square root of the Core Resonance and add one. 2. Multiply that result by the Primary Gain. 3. Separately, sum the square roots of the two Interference Frequencies. 4. Subtract the result of step 3 from the result of step 2. To validate the model, the engineer must find these four properties and calculate their sum. What is this sum?",
+      "question_sha256": "90bddd6b8ff4276e3482ff9fda679393b917362849caf8f462b0abce2ad84166"
+    },
+    {
+      "source_id": 473,
+      "source_line": 248,
+      "split": "fresh_holdout",
+      "question": "Imagine a large-scale energy company, \"Aegis Power Systems,\" that manages a complex network of energy distribution. Their primary control center features a sophisticated \"Grid Stability Monitor,\" which is essentially a large display panel designed with a grid of individual power flow regulators. Each regulator shows the current power flow reading, measured in gigawatts (GW).\n\nA critical design principle for this monitor is that for the grid to operate optimally and without fluctuations, the total power flow through any horizontal power conduit, any vertical power conduit, and any of the two critical diagonal power links must be precisely identical. This ensures a perfectly balanced distribution across critical pathways.\n\nThe current readings on the Grid Stability Monitor are as follows, where the 'Core Calibration Value' represents a flexible system parameter that influences certain regulator outputs:\n\nTop Horizontal Power Conduit: (Core Calibration Value plus 1) GW, 1 GW, (Core Calibration Value minus 1) GW\nMiddle Horizontal Power Conduit: 3 GW, (2 times Core Calibration Value minus 9) GW, Core Calibration Value GW\nBottom Horizontal Power Conduit: (Core Calibration Value minus 3) GW, (Core Calibration Value plus 2) GW, 2 GW\n\nThe engineers need to determine the precise Core Calibration Value that achieves this perfect balance for optimal grid operation.\n\nWhat is the value of the Core Calibration Value?",
+      "question_sha256": "c331fce306edf78387a00be19efbca71fe3b88aa084f7f88a2963df60c1c0906"
+    },
+    {
+      "source_id": 242,
+      "source_line": 120,
+      "split": "fresh_holdout",
+      "question": "A specialized 3D printer is used to create a large, complex prototype. The process involves applying extremely thin layers of a special polymer. The printer starts with a base structure that has a mass of 24,000 milligrams. The printing process consists of a sequence of \"application cycles.\" In each cycle, a new layer is applied, increasing the prototype's total mass by exactly one percent. The machine is programmed to run one application cycle every two months. If the process runs for a total of five years, what will be the final mass of the prototype in milligrams, rounded to the nearest whole number?",
+      "question_sha256": "bd027da09858e145289d4daac386c32bfefe9b80237ac78212ba36ac18bfc49d"
+    },
+    {
+      "source_id": 31,
+      "source_line": 13,
+      "split": "fresh_holdout",
+      "question": "A construction engineer needs to determine the width of a rectangular metal sheet that will be used as part of a building facade. The metal sheet has a total surface area of 242 square units. The length of the sheet is known to be equal to its width, making it a perfect square. What is the simplest form of the width in linear units?",
+      "question_sha256": "fff65b15b395611c6e3437136735ecddc130f2e31222b0a6ad27ce9da86fb19b"
+    },
+    {
+      "source_id": 465,
+      "source_line": 244,
+      "split": "fresh_holdout",
+      "question": "The quality control department at a high-tech manufacturing plant maintains a list of Product Identification Codes for batches of specialized components. For a batch to be designated as 'certified' for critical applications, its Product Identification Code must exhibit a peculiar numerical property: it must be a number that can be evenly divided by exactly three unique positive whole numbers (representing three distinct validation checkpoints). When these 'certified' Product Identification Codes are arranged from the smallest numerical value to the largest, what is the fifth Product Identification Code in this sorted list?",
+      "question_sha256": "b8508f37719a4995aab3cdcc35d0acc74a355170af98eafb4627971c7899b2d9"
+    },
+    {
+      "source_id": 142,
+      "source_line": 67,
+      "split": "fresh_holdout",
+      "question": "A landscape architect is designing a garden around a central, circular monument. The plan calls for planting five distinct varieties of rose bushes, five distinct varieties of lavender, and a single, unique magnolia tree in a circle around the monument. A key design rule is that all the rose bushes must be planted together in one continuous block, and all the lavender plants must also be planted together. How many unique planting arrangements are possible?",
+      "question_sha256": "3e1a2cb13b0a3a2892025e1abf9fd9078b0d108fb928134fb491e86450063178"
+    },
+    {
+      "source_id": 294,
+      "source_line": 150,
+      "split": "fresh_holdout",
+      "question": "A logistics company processes three packages from a single shipment. The packages are marked with consecutive, positive tracking numbers. For routing, a special batch code is calculated by summing the three tracking numbers. The system has two security checks for the batch to be valid: The batch code must be a three-digit number where the first and last digits are identical. The batch code must be less than 220. What is the greatest possible tracking number on any of the three packages in a valid batch?",
+      "question_sha256": "fe9cda0537ec121b901e38918e7d55554b1d52d58259ad609a7af97b26d98303"
+    },
+    {
+      "source_id": 335,
+      "source_line": 176,
+      "split": "fresh_holdout",
+      "question": "Imagine a manufacturing facility that follows a specific production schedule where the number of units produced each day is determined by looking at the total output of the previous two days. The schedule starts on Day 1 with 1 unit and on Day 2 also with 1 unit. From Day 3 onwards, each day's production is equal to the sum of the units produced in the previous two days. After the 100th day of production, the manager needs to calculate the surplus when the total units produced on that day are divided among 4 departments equally. What would be the leftover number of units that would not fit equally among these 4 departments?",
+      "question_sha256": "55895a52a68731159e4ed5f6efe7fc5f3203d0967f2e42aa187df281460327d2"
+    },
+    {
+      "source_id": 403,
+      "source_line": 210,
+      "split": "fresh_holdout",
+      "question": "An aerospace engineer is managing an inventory of 629 identical sensor units. To catalog these units, they must be recorded using two different partner companies' internal systems.\n\nThe first company uses \"System-7,\" which groups items into bins with capacities that are powers of seven (bins holding 1, 7, 49, etc., units). A complete record lists the number of bins of each size required to store the entire shipment, with the rule that the number of bins for any given size must be less than seven.\n\nThe second company uses \"System-8,\" which follows the same principle but with bin capacities that are powers of eight (1, 8, 64, etc.), and the number of bins for any size must be less than eight.\n\nHow many of the same numerical counts are found in the System-7 inventory record and the System-8 inventory record for the 629 sensor units? For example, if for a different project, System-A produced a record with the counts [1, 2, 1] and System-B produced a record with the counts [4, 1, 3], they would have one count in common.",
+      "question_sha256": "63f1b7ca99a430ded1209db4c59b8ee07ecfe3a3a592e2705937a383b2cd2f66"
+    },
+    {
+      "source_id": 137,
+      "source_line": 64,
+      "split": "fresh_holdout",
+      "question": "An ancient merchant uses a unique system of weights: a stone is equal to 5 pebbles, and a rock is equal to 5 stones. The merchant has a total of 4 rocks, 1 stone, and 3 pebbles of gold dust. He needs to divide this wealth into two perfectly equal shares. In his ledger, the merchant records amounts as a single, continuous number by writing the count of rocks, then stones, then pebbles all side-by-side. What number does the merchant write in his ledger for one of the equal shares?",
+      "question_sha256": "ffe2650f41311395c458c80cb3b82b5185a18d9b3ae288b7dca831645e069c49"
+    },
+    {
+      "source_id": 257,
+      "source_line": 129,
+      "split": "fresh_holdout",
+      "question": "An industrial cooling unit is a solid, perfectly cube-shaped block of a special metal alloy. The block has a total volume of one cubic foot. To keep the block from overheating, its entire surface must be covered with small, heat-dissipating fins. According to the manufacturer's specifications, exactly one fin is required for every square inch of surface. How many fins are needed to cover the entire block?",
+      "question_sha256": "96bcd0bcac9debba56aab7eccd15a9b610c5ef99b256a5df792ede37c6fa4799"
+    },
+    {
+      "source_id": 331,
+      "source_line": 173,
+      "split": "fresh_holdout",
+      "question": "An aerospace engineer is finalizing the design for a new satellite's power control module. To ensure stability, a critical \"performance index\" must be calculated. The calculation depends on the properties of three core subsystems connected in series.\n\nAccording to the design manual, the calculation proceeds as follows:\n\nFirst, determine the \"effective electrical impedance\" for each of the three subsystems:\n- The first subsystem's impedance is found by taking a reference power of 5 watts and dividing it by the \"characteristic resistance\" of its 80-ohm primary resistor. A component's characteristic resistance is defined as the square root of its standard resistance value.\n- The second subsystem's impedance is calculated by taking the characteristic resistance of its 845-ohm primary resistor and then dividing that by a design safety factor of 9.\n- The third subsystem's impedance is simply the characteristic resistance of its 45-ohm primary resistor.\n\nThe total system impedance is the sum of the impedances from these three subsystems.\n\nFinally, to find the performance index, you must first compute a \"load ratio\" by dividing the total system impedance by a baseline reference value. This reference is the characteristic resistance of a standard 5-ohm resistor. The performance index is the square root of this load ratio.\n\nCalculate the performance index and express it as a simplified fraction.",
+      "question_sha256": "fe143271220a54d6d94f7212b8214c236bd51d64cf74e0bdd2faade82617750a"
+    },
+    {
+      "source_id": 52,
+      "source_line": 23,
+      "split": "fresh_holdout",
+      "question": "You are in a workshop and need to reach a shelf on a vertical wall. You have a 2.5-meter ladder. For the ladder to be stable, safety regulations require that its base must be placed exactly 0.7 meters away from the wall. Meanwhile, a hydraulic press needs adjustment. The required change in pressure is calculated from the difference in the displacement caused by two test weights: one creates a 2.7-meter displacement, the other a 2.5-meter displacement. To select the right equipment for a job, you must calculate a \"Mechanical Advantage Factor.\" This is found by dividing the vertical height the ladder reaches on the wall by the difference in displacement from the two test weights. What is this factor?",
+      "question_sha256": "a71b66a955154bce6614a7cbc82b4c3e338b150168fd86f3503df98f05d662a9"
+    },
+    {
+      "source_id": 240,
+      "source_line": 118,
+      "split": "fresh_holdout",
+      "question": "An urban planner is designing a trapezoidal city block formed by two parallel avenues and two intersecting streets. The angle at the block's northwest corner, where the first street meets the northern avenue, is a certain value. The angle at the northeast corner, where the second street meets the northern avenue, is exactly double that value. At the southeast corner, the angle formed by the second street and the eastward continuation of the southern avenue is 128 degrees. To complete the city plans, the planner needs to determine the angle at the block's southwest corner. What is this angle, in degrees?",
+      "question_sha256": "011b2650e7f43cbb53ead870db496ec8b243d23c9aca1f8e232b6f18b57e03b8"
+    },
+    {
+      "source_id": 328,
+      "source_line": 170,
+      "split": "fresh_holdout",
+      "question": "A civil engineering team is analyzing the vibrations of a newly installed support cable on a bridge. At time `t=0` seconds, the cable is given a sharp tap, causing it to vibrate. The team uses a theoretical model to predict the vertical displacement of a point on the cable, measured in meters from its stable, resting position.\n\nThe model is based on an oscillation and damping factor of -5/8. The displacement at any time `t` (where `t` is a non-negative value in seconds) is calculated by taking this factor and raising it to the power of `t`. This theoretical model is only considered valid for times `t` where it produces a real-number displacement.\n\nTo monitor the cable, a digital safety sensor is used. This sensor reads the displacement predicted by the model and, due to its design, rounds the value down to the nearest integer. For example, a calculated displacement of 0.75 meters would be recorded by the sensor as 0, and a displacement of -0.4 meters would be recorded as -1.\n\nConsidering the cable's entire vibration period (all valid times `t` from 0 onwards), how many distinct values exist in the range of sensor readings?",
+      "question_sha256": "31ae5b3e1096bd79a659a7590eb7dbe8e08d721732707b4b283ed80761a45d73"
+    },
+    {
+      "source_id": 379,
+      "source_line": 196,
+      "split": "fresh_holdout",
+      "question": "The data in the table below was compiled for a transportation planning project. To assess the viability of a new express bus service for educators, a survey was conducted on the commuting habits of teachers at Central District High School. For each grade level, 300 male teachers and 300 female teachers were surveyed. The new service is considered most efficient if the number of male riders is 135% of the number of female riders. Based on current commuting patterns, for which grade level is the number of its male teachers who commute by bus closest to 135% of the number of its female teachers who commute by bus?\n\nThe table shows the percentage of teachers who commute by bus:\n| Grade Level | Male Teachers | Female Teachers |\n| :--- | :---: | :---: |\n| 9th grade | 41.1% | 39.4% |\n| 10th grade | 34.4% | 33.1% |\n| 11th grade | 20.6% | 13.8% |\n| 12th grade | 11.6% | 8.6% |",
+      "question_sha256": "ecadf55e8efe1aec67215c6e7541c8041192088a8729fe0f600cf940a2e9f5a0"
+    },
+    {
+      "source_id": 488,
+      "source_line": 254,
+      "split": "fresh_holdout",
+      "question": "A local clothing store is having a big sale, and they advertise a special discount for their spring collection. You find a shirt on the rack with a price tag displaying $\\$14.40$. The store manager helps you understand that this is after applying a special promotional discount rate, which reduces the original price by $60\\%$. You are curious to know the actual full retail price of the shirt before the discount. How much was the shirt originally priced on the store shelves?",
+      "question_sha256": "974bbb0f0bbdd879268197263dddcc99a2abc07e5491dd51c523e01169bd34ba"
+    },
+    {
+      "source_id": 69,
+      "source_line": 31,
+      "split": "fresh_holdout",
+      "question": "A quantum physicist is studying a particle whose rotational states are described by mathematical objects called \"phasors.\" She discovers a fundamental property of this particle: if you apply a specific energy pulse to it five times in a row, it always returns to its original \"ground state,\" a state of zero rotation. The physicist is observing a particle known to be in a stable, rotating state (i.e., not the ground state). To predict its behavior, she must calculate its \"total interaction value.\" This value is found by summing the phasors of four related states: Its current rotational state. Its \"inverse state,\" which corresponds to a rotation of the same magnitude but in the opposite direction. Its \"second-harmonic state,\" which corresponds to a rotation of double the original angle. The inverse of its second-harmonic state.\nCompute this total interaction value.",
+      "question_sha256": "ce3a5b1435c5914a6cab5316811db5ece2355662e2ce626cbcae55469815e0d0"
+    },
+    {
+      "source_id": 408,
+      "source_line": 213,
+      "split": "fresh_holdout",
+      "question": "A robotics engineer is testing a \"mirror-mode\" feature on a new manufacturing robot. The robot operates on a flat workspace, and all positions are defined by their displacement from a central home point.\n\nWhen the engineer provides a target position of 5 meters to the right and 0 meters forward, the robot's \"mirror-mode\" software calculates a transformed position of 4 meters to the right and 3 meters forward.\n\nNow, the engineer sets a new target position of 2 meters to the left and 3 meters forward. Which position does the \"mirror-mode\" software calculate for this new target? Please present your answer in a format with the horizontal displacement on the top line and the vertical displacement on the bottom line, enclosed in parentheses.",
+      "question_sha256": "027ad53f2a11881044653796fd234bcaa0fa85bd24a042a6ec4de7ba0c08fb6c"
+    },
+    {
+      "source_id": 306,
+      "source_line": 159,
+      "split": "fresh_holdout",
+      "question": "An engineer is designing a special type of electronic circuit. Each unique circuit design is defined by two specific tuning parameters. For any given design, its stable operating voltages are determined by a fundamental \"Balance Law\": the square of a stable voltage, plus that voltage multiplied by the first tuning parameter, plus the second tuning parameter, must always sum to zero. A circuit design is only considered valid if it also obeys a special \"Resonance Rule\": if a certain voltage is a stable state for the circuit, then a new value—calculated by squaring that voltage and subtracting two—must also be a stable state for that same circuit. How many unique circuit designs satisfy this Resonance Rule?",
+      "question_sha256": "7d0aeb5138acea4acddb58356332238702a11a4d7a59a443f779ddeaafeba406"
+    },
+    {
+      "source_id": 155,
+      "source_line": 75,
+      "split": "fresh_holdout",
+      "question": "A delivery service operates on a tight schedule. A self-driving truck is programmed to arrive at a depot at some random moment within an 8-minute window. A robotic drone is scheduled to meet it, programmed to arrive at some random moment within a separate 4-minute window. For a successful transfer to occur, the truck's arrival time plus the drone's arrival time must not exceed a total of 4 minutes from the start of their respective windows. What is the probability of a successful transfer? Express your answer as a common fraction.",
+      "question_sha256": "fbf55976fe343832b8fa88bd8f352c92a31865b1401bc6e4d838849f990a104c"
+    },
+    {
+      "source_id": 286,
+      "source_line": 144,
+      "split": "fresh_holdout",
+      "question": "Imagine you're working in an ancient library where you've discovered a collection of magical energy cores. Each core has a number on it representing its power level. Your job is to figure out which combinations of three cores can work together to create stable magical sigils, and then calculate how much total magical power all these sigils can produce. The tricky part is that not every combination of three cores will work. The ancient rules say that three cores can only form a stable sigil if they follow a specific pattern: when you take any two cores and add their power levels together, that sum must be bigger than the third core's power level. Once you find a valid combination, you need to perform a ritual to extract the magical essence. First, you place the first core, which creates an initial burst of magic equal to 2 raised to the power of that core's level. Then you place the second core, which acts like a filter that reduces the magic to one-third raised to the power of that core's level. Finally, you place the third core, which purifies the remaining magic by reducing it to one-fifth raised to the power of that core's level.\nYour ultimate goal is to try every possible combination of three cores that creates a stable sigil, perform the ritual for each one, and add up all the magical essence you collect.",
+      "question_sha256": "bfdef9c899e0158591f118dcd87042d96627a8e960a65245cc038a5a706f780d"
+    },
+    {
+      "source_id": 279,
+      "source_line": 138,
+      "split": "fresh_holdout",
+      "question": "A large, circular archery target is designed with three distinct scoring zones. The central \"bullseye\" is a white disk extending 4 inches from the center. Surrounding this is a red ring, which extends from the 4-inch mark out to a distance of 6 inches from the center. Finally, an outer blue ring surrounds the red one, extending from the 6-inch mark to the target's edge at 7 inches from the center. To ensure fair scoring based on target size, the designer needs to analyze the surface area of these three zones. What is the difference in area, in square inches, between the largest and smallest of these three zones? The answer must be given in its exact form.",
+      "question_sha256": "0e6933e63bcd15d9993105455449bff209951f2e95480eb79bea47c09bf79560"
+    },
+    {
+      "source_id": 229,
+      "source_line": 110,
+      "split": "fresh_holdout",
+      "question": "A local art competition has accepted ten distinct paintings as finalists. The judges will award two main prizes to two different paintings: a \"Best in Show\" blue ribbon and a \"First Runner-Up\" red ribbon. How many different ways can the two ribbons be awarded to the ten paintings?",
+      "question_sha256": "aed13cc89339b129f60d91f0cd7185e12e5b4cadc4fa892e65fc8bd8e0970e0b"
+    },
+    {
+      "source_id": 317,
+      "source_line": 164,
+      "split": "fresh_holdout",
+      "question": "An aerospace engineering team is modeling the total aerodynamic pressure on an aircraft wing as a function of `distance` from its root. The model uses data from three sensors placed at distinct positions: `location_1`, `location_2`, and `location_3`.\n\nThe total pressure is the sum of the influences from three control surfaces. The influences from the three surfaces are, respectively:\n- The expression `(distance - location_2)(distance - location_3)` divided by `(location_1 - location_2)(location_1 - location_3)`.\n- The expression `(distance - location_1)(distance - location_3)` divided by `(location_2 - location_1)(location_2 - location_3)`.\n- The expression `(distance - location_1)(distance - location_2)` divided by `(location_3 - location_1)(location_3 - location_2)`.\n\nTo optimize the flight control software, engineers must determine the complexity of this total pressure model. Find the degree of the polynomial that describes the total pressure as a function of `distance`.",
+      "question_sha256": "c4da3f3122cba668ad99de60c8f381996de7c09675a701906ca983a9e376d269"
+    },
+    {
+      "source_id": 60,
+      "source_line": 25,
+      "split": "fresh_holdout",
+      "question": "In a plastic processing plant, there is a small mold whose internal volume (in cubic centimeters) is calculated based on the length of a standard raw material piece (measured in centimeters). The volume of Mold A is determined as follows: take the product of the length of the raw material piece multiplied by itself three times, subtract three times the product of the length multiplied by itself twice, add four times the length of the piece, and finally subtract 1 cubic centimeter.\nThere is also a large mold in the plant. Its internal volume (in cubic centimeters) is calculated using the same standard raw material piece length: take the product of the length multiplied by itself nine times, add p times the product of the length multiplied by itself six times, add q times the product of the length multiplied by itself three times, and finally add r cubic centimeters.\nIt is known that the volume of the small mold is a factor of the volume of the large mold. Enter the ordered triple (p, q, r).",
+      "question_sha256": "9d4b1296f09c242c16cf4a05bc1c07f3bd4596c2ce6fcb8fa56d3aa26e8414b5"
+    },
+    {
+      "source_id": 244,
+      "source_line": 121,
+      "split": "fresh_holdout",
+      "question": "An automated land-surveying drone is programmed to map out large, multi-sided plots of land. The drone has a fundamental programming rule: It must only create \"outward-pointing\" plots, where every interior corner angle is less than a straight line. During a recent survey, a glitch caused the angle measurement for one single corner to be lost. The sum of the angles from all the other recorded corners was 1070 degrees. How many sides did the plot of land have?",
+      "question_sha256": "af1822e0fef3ac87d33f82c37c7a37f10e2137a1a31c72ba00961232d99c4e39"
+    },
+    {
+      "source_id": 441,
+      "source_line": 232,
+      "split": "fresh_holdout",
+      "question": "Last year, Karla embarked on a long road journey in her vehicle, covering a total distance of 12,000 miles. Having driven an SUV, she found herself consuming more gasoline due to its less efficient engine compared to newer models. Consider if Karla had completed her journey in a fuel-efficient hybrid car, known for its advanced technology that minimizes fuel usage. The SUV she drove typically uses gasoline at a rate where every 15 miles require one gallon. Meanwhile, the hybrid, with its better efficiency, covers 48 miles per gallon. Calculate how many gallons of gasoline Karla might have saved on her road trip if she had opted for the hybrid car rather than the gasoline-guzzling SUV.",
+      "question_sha256": "37ee9107b840fa7b2cf6146bb97ddba4f4dc2c75baca562d6f2bbc9f8951b656"
+    },
+    {
+      "source_id": 341,
+      "source_line": 177,
+      "split": "fresh_holdout",
+      "question": "An electrical engineer is designing a stable feedback amplifier. A critical design constraint, discovered during simulation, is that the circuit's signal amplification gain must be exactly one unit less than twice its signal attenuation factor (which is the inverse of the gain). The system can stabilize at two different gain levels that satisfy this condition. To ensure the most power-efficient design, the engineer must configure the circuit to operate at the lower of the two possible levels. What is the smallest possible value for the signal amplification gain?",
+      "question_sha256": "e6ccca0f66e8e2658ad5a600899d12b120a1aef7f711d57e2bb7abb1a04bf032"
+    },
+    {
+      "source_id": 220,
+      "source_line": 106,
+      "split": "fresh_holdout",
+      "question": "A blacksmith is purifying a special type of metal. He starts with a raw ingot that weighs 2 kilograms. The purification process involves heating and hammering the ingot, which burns off impurities but also causes some of the pure metal to be lost. He performs this process a total of three times. With each round of purification, the ingot is left with only two-thirds of the mass it had just before that round began. What is the final weight of the ingot, in kilograms, after all three rounds of purification are complete?",
+      "question_sha256": "eaf0a29f7bf58c4b670b077b316d0bc8768716bd5576f8122eb0e358c3859031"
+    },
+    {
+      "source_id": 407,
+      "source_line": 212,
+      "split": "fresh_holdout",
+      "question": "In a state-of-the-art water filtration plant, the flow rate of water through a particular section of the pipe system is regulated by adjusting the diameter of the pipe. The flow rate \\( F \\) in gallons per minute is determined by the formula \\( F = \\frac{2}{\\text{Diameter adjustment in inches} + 1} \\). Given that you need to achieve a flow rate of precisely one-fifth of a gallon per minute for a specialized filtration process, calculate the necessary adjustment in the pipe's diameter (in inches) to obtain this flow rate.",
+      "question_sha256": "45db048e4335d7ddea473b25ac10796115c9c40fc1b1de5186b65f55e6d0ec67"
+    },
+    {
+      "source_id": 436,
+      "source_line": 231,
+      "split": "fresh_holdout",
+      "question": "You are in charge of managing an array of electric switches in a control room, each capable of operating in one of six distinct modes. When a technician switches all of them simultaneously, you need to determine the total number of switches if the probability of exactly two switches operating in a mode other than the first is $\\frac{25}{216}$.",
+      "question_sha256": "c1f55dc5e6764fff3cd20326a061ed01c795eb3aeac88eae371aa81d4a0b9fe6"
+    },
+    {
+      "source_id": 49,
+      "source_line": 21,
+      "split": "fresh_holdout",
+      "question": "In a manufacturing plant, a machine utilizes fuel as it runs. From the moment it is turned on, it uses a specific amount of fuel calculated as three times the number of minutes it has been running, minus an initial set-up consumption of 9 gallons. To keep track of the fuel used, there's a gauge showing half of this running total. When you check, the gauge's reading matches the number of minutes the machine has been operating plus an additional 37 gallons. For how many minutes has the machine been running?",
+      "question_sha256": "49aaffe7507b58b630fbbaf448e57c2056d6328ba12e8adec73a81bce3e3c32f"
+    },
+    {
+      "source_id": 424,
+      "source_line": 224,
+      "split": "fresh_holdout",
+      "question": "In a pipeline system, the water flow rate through a pipe decreases as the square root of its cross-sectional area increases. When the cross-sectional area of the pipe is 24 square centimeters, the water flow rate is 15 liters per minute. Determine the cross-sectional area when the water flow rate is reduced to 3 liters per minute.",
+      "question_sha256": "e3fddbaf742263bc614ce4ec897728474c238c83077dcdd88cec6df2388a3ce8"
+    },
+    {
+      "source_id": 366,
+      "source_line": 190,
+      "split": "fresh_holdout",
+      "question": "A carpenter is tasked with constructing a large platform using a series of wooden beams. The beams are cut to specific lengths, each one longer than the previous by two meters, starting with a length of one meter and finishing with a length of 199 meters (i.e., beams of 1 meter, 3 meters, 5 meters, ..., 197 meters, 199 meters). The carpenter needs to know how the total length of these beams compares to complete units of 7 meters. Calculate the remainder (in meters) when the total length of all beams is divided into sets of 7 meters.",
+      "question_sha256": "038e3dfa09b1c78b9e1e12cb54d515583b120bd8d275ce42e798e4a79461cb9c"
+    },
+    {
+      "source_id": 330,
+      "source_line": 172,
+      "split": "fresh_holdout",
+      "question": "A construction company is organizing project teams from their available staff. They have 8 engineers and 6 architects in their team. In how many ways can they assemble a project team of 5 members, ensuring that there is at least one engineer and one architect on the team?",
+      "question_sha256": "c7d65e3a9e8af37f4ff15ee2db2950e1272704ef1b256c1f99f9ed50035281dd"
+    },
+    {
+      "source_id": 329,
+      "source_line": 171,
+      "split": "fresh_holdout",
+      "question": "An automated logistics drone within a large manufacturing plant is programmed to move at a base operational rate, covering 20 feet for every minute of flight. For tasks requiring high precision on the assembly line, a control engineer needs to fine-tune its navigation. What is the drone's flight velocity, expressed as how many inches it travels for every second?",
+      "question_sha256": "90566c1659e416d80c2e82cce8016d90989389408d4d557be9d312429489e9aa"
+    },
+    {
+      "source_id": 166,
+      "source_line": 81,
+      "split": "fresh_holdout",
+      "question": "An architect is designing a large, regular seven-sided auditorium. Inside this auditorium, a square-shaped stage is to be built in one of the corners. One full side of the stage will be built flush against one of the auditorium's walls. The stage will extend from this wall into the main floor space. An engineer needs to run a cable from the corner where the stage meets the auditorium wall. From this single corner point, they need to calculate the angle formed between two lines: A line to the next corner of the auditorium (the one not touching the stage). A line to the nearest corner of the stage (the one not on the wall). What is this angle, in degrees? Express your answer as a common fraction.",
+      "question_sha256": "cf1f1fa47601102e21296afea9c28fedc1ed14633c448332cde10f7aeeb4510c"
+    },
+    {
+      "source_id": 138,
+      "source_line": 65,
+      "split": "fresh_holdout",
+      "question": "Two librarians at the national archive are conducting an inventory audit. Each begins the day with a complete, five-volume set of a rare, historical manuscript. The volumes are distinct and irreplaceable. As part of the audit, a single volume is chosen at random from the first librarian's collection and transferred to the second librarian's desk. A moment later, a single volume is chosen at random from the second librarian's collection and transferred back to the first librarian. What is the probability that, after this exchange, both librarians are once again in possession of a complete, five-volume set?",
+      "question_sha256": "01f90d3f17e8746be66d7731d7eaa9270bf729639ea0333bb79629bca76da635"
+    },
+    {
+      "source_id": 281,
+      "source_line": 140,
+      "split": "fresh_holdout",
+      "question": "An architect is designing a large public plaza centered around a monument. The monument's base is a perfectly symmetrical, five-sided shape. Five long, straight decorative canals are dug into the plaza floor. Each canal is a direct, straight-line extension of one of the five sides of the monument's base. These canals eventually intersect, forming a large star pattern. What is the angle, in degrees, formed at each of the five points of this star pattern?",
+      "question_sha256": "10559130792805866dd5f3f535fa7cb5472e5540fbe7080e969d9a820e6a92db"
+    },
+    {
+      "source_id": 101,
+      "source_line": 47,
+      "split": "fresh_holdout",
+      "question": "A team of physicists is studying the stability of a new type of particle accelerator. The accelerator's behavior is governed by two opposing forces: a \"containment force\" and a \"propulsion force.\" The machine enters a critical, unstable state at specific energy levels where the containment force is perfectly cancelled out by the propulsion force. The containment force's effect is calculated as the tenth power of the energy level. The propulsion force's effect is calculated by first multiplying the energy level by thirteen, subtracting one, and then taking the tenth power of that result. The physicists have determined that these critical energy levels occur in exactly five distinct conjugate pairs. To calculate a crucial safety metric, they must first find an \"instability score\" for each pair. The score for a given pair is found by multiplying its two energy levels together. The final \"System Vulnerability Index\" is the sum of the reciprocals of these five instability scores. What is the value of this index?",
+      "question_sha256": "ef6179b4b474be739a45f2b38a06c3fdfbcb05458eddd0d0b7800a5374886fb8"
+    },
+    {
+      "source_id": 418,
+      "source_line": 219,
+      "split": "fresh_holdout",
+      "question": "In a city, there is a radio tower located at a point on the grid system, specifically at coordinates (6 blocks to the east, 0 blocks north). A straight road runs through the city, following a specific path that adheres to the grid, veering upwards and to the right as it follows the pattern dictated by the relation $y = 2x - 2$. What is the shortest distance, in terms of walking or driving in a straight line across the grid, from the radio tower to this road? Provide the distance in the simplest radical measurement.",
+      "question_sha256": "cb8346192a1466411dbe847bec283659d90ba657e4724d92eeb19f3d354c5bda"
+    }
+  ],
+  "independent_human_gold": false,
+  "model_outputs_used_for_selection": false,
+  "selection_policy": "First accepted originals in the frozen candidate order; no difficulty or model-error selection."
+}

@@ -1,0 +1,10 @@
+Determine whether the model’s prediction is equivalent to the reference answer, allowing for differences in formatting. 
+
+Consider two responses equivalent if:
+- Mathematical expressions are numerically or conceptually the same (e.g., $\left(3, \frac{\pi}{2}\right)$ ≡ (3, 90\circ)).
+- Whitespace, LaTeX syntax, and casing differences do not change the meaning (e.g., \text{Evelyn} ≡ Evelyn).
+
+Directly output [Yes/No] as your judgement.
+
+Model's prediction: {prediction_placeholder}
+Reference answer: {answer_placeholder}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-29T14:32:33.821443+00:00",
+  "protocol_sha256": "0f3ed8e110ebe0eb78244a2478255f135023fd3020c3a89b677044a9b58cc6f3",
+  "heldout_sha256": "e49a3a423f98c5e669001a5f2e037f254707e5c4f1f46e0102159c7ec22bdc04",
+  "quality_review_sha256": "e647507656b0cea5931e38518ad55f13cd1dbb2c90e1673bc7402b1d69d2c971",
+  "files_sha256": {
+    "student_train.py": "3d88d6dd0b8f9e72785d9f79d7465181387c1fe29457591963d8306074250786",
+    "modeling_pilot.py": "0938736307be70ea2cfcb39e36465a3a7bbd8de787daf32555a0086c73bbdc89",
+    "student_setup.py": "decab68625614ee859860752852fb3428865dee061e29ed1a7b5316599d2e33d",
+    "requirements-student.txt": "ae2d62d416c79c696dfdc7d08c3d269376f0210509b0b3599159bbd2e93ca224",
+    "test_student_train.py": "0a67af89a2e00145ea5cdaa66ae0750a5f56445e83166f3071848d9e26adb9d9"
+  },
+  "training_or_test_outputs_seen": false,
+  "gpu_integration_verified": false,
+  "transfer_policy": "Preserve artifact bytes during upload; do not normalize frozen CRLF/LF files."
+}

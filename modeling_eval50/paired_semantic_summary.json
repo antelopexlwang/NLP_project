@@ -1,0 +1,45 @@
+{
+  "samples": 50,
+  "before_pass": 38,
+  "after_pass": 37,
+  "before_percent": 76.0,
+  "after_percent": 74.0,
+  "fixed_ids": [
+    263,
+    274,
+    355,
+    365,
+    391,
+    446
+  ],
+  "regressed_ids": [
+    153,
+    186,
+    210,
+    219,
+    222,
+    280,
+    287
+  ],
+  "both_pass": 31,
+  "both_fail": 6,
+  "net_correct_change": -1,
+  "exact_mcnemar_p_exploratory": 1.0,
+  "by_modeling_level": {
+    "standard": {
+      "samples": 30,
+      "before_pass": 25,
+      "after_pass": 21
+    },
+    "complex": {
+      "samples": 20,
+      "before_pass": 13,
+      "after_pass": 16
+    }
+  },
+  "after_raw_sha256": "3bc143087433ac00e56bfe8b723845554489e5cdf10327b94952bfa5bbd3514d",
+  "before_raw_sha256": "b9dcc80d6c8ef130c82c03cd47ead79c0f2751846b96b3db253e0d99797be008",
+  "checkpoint_policy": "fixed_final_only",
+  "repeat_training_performed": false,
+  "independent_human_gold": false
+}

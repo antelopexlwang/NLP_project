@@ -1,0 +1,7 @@
+Carefully analyze the following feedback to revise your previous response to address all problems.
+
+Here is the feedback:
+{feedback_placeholder}
+
+Output Format:
+Output the enhanced problem in plain text after "Enhanced Contextual Math Problem:".

@@ -1,0 +1,20 @@
+{
+  "samples_per_condition": 50,
+  "conditions": {
+    "direct_scenario": {
+      "automatic_correct": 44,
+      "automatic_incorrect": 6,
+      "needs_review": 0,
+      "truncated_outputs": 0
+    },
+    "student_then_solver": {
+      "automatic_correct": 41,
+      "automatic_incorrect": 9,
+      "needs_review": 0,
+      "truncated_outputs": 0
+    }
+  },
+  "scoring_reads_answers_only_after_generation": true,
+  "API_judge_calls": 0,
+  "raw_outputs_sha256": "72367d4d1da848115b9b850c3cf9126cdca09c99241ac40836520a237d2ab954"
+}

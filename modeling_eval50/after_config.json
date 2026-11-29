@@ -1,0 +1,24 @@
+{
+  "created_at_utc": "2026-11-29T08:30:48.904496+00:00",
+  "condition": "student_distilled",
+  "student": {
+    "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+    "model_path": "/home/ubuntu/nlp-data/models/Qwen3-4B-Instruct-2507",
+    "task_specific_adapter": null,
+    "seed": 42,
+    "dtype": "bfloat16",
+    "decoding": "greedy",
+    "max_new_tokens": 1536,
+    "max_total_tokens": 4096
+  },
+  "system_prompt": "You are a mathematical modeling assistant. Convert the scenario into an equivalent mathematical problem, not a solution. Return only one JSON object with exactly these four keys in this order: objects_and_variables, domains_and_ranges, relations_and_constraints, objective. Each value must be a nonempty array of short English strings. Define the objects and symbols; state their domains and ranges; state the relations and constraints; state precisely what must be found, counted, optimized, or characterized and its required answer form. Preserve numerical data, units, strict inequalities, quantifiers, time order, and uncertainty in the scenario. Do not add restrictions merely because a variable has a physical name. If you use a conventional interpretation, identify it explicitly. Do not calculate answers, simplify the task by solving it, derive optimality conditions, or give a proof. Use plain mathematical notation inside strings, without LaTeX backslash commands. Do not include Markdown fences, explanations outside the JSON object, or extra keys.",
+  "adapter_files_sha256": {
+    "adapter_config.json": "14e8f3c5d38595d476681e0cf59e3d5ac2b479cef43803bf9c1580dd99a909e5",
+    "adapter_model.safetensors": "32be29164b3ca20605d0b8f60d26970d67967074e610d62eb9acd76651c4d065"
+  },
+  "training_result_sha256": "4e0000957be4725045f17b8ad6f63fca2c7c7246ba9fd9800549f8fced41b5b0",
+  "questions_sha256": "7ab416b1769a757767b2b6bb0d9bf3268a34bfa1a28a5439a4684285efa5a226",
+  "selection_sha256": "c0d0faf11510cdb5a3cdec4b5d76ce36491668af0f3524bd2636bf1c34210967",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "test_driven_checkpoint_selection": false
+}

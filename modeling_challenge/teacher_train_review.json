@@ -1,0 +1,23 @@
+{
+  "schema_version":1,
+  "reviewer":"assistant",
+  "independent_human_gold":false,
+  "review_method":"两组只读助手核对全部12条原始教师输出与question/ori_question，主助手完整复核；不参考测试预测或最终answer，不修改教师原文字。",
+  "format_policy":"objective字符串仅原样包装为单元素数组；原始严格格式评分保留。Unicode符号实际正常，不进行所谓乱码修复。",
+  "summary":{"generated":12,"raw_schema_valid":2,"accepted":7,"rejected":5,"truncated":0},
+  "samples":[
+    {"source_id":9,"accept_for_training":false,"issues":["operator_sequence_not_fixed","example_reorders_operands"],"note":"输出只限定使用+与*而未固定运算符位置，示例又交换固定操作数顺序；不同取值计数目标虽正确，不能作为严格只加括号监督。"},
+    {"source_id":100,"accept_for_training":false,"issues":["incorrect_cyclic_hexagon_relation"],"note":"把圆内接四边形对角互补错误用于六边形，新增约束与六边形内角总和矛盾，拒绝。"},
+    {"source_id":103,"accept_for_training":true,"issues":[],"note":"固定参数[0,4]、状态[0,1]、存在两次迭代回起点且首步不同、求参数集合，完整且未求解。"},
+    {"source_id":123,"accept_for_training":true,"issues":[],"note":"顶点重命名、两个中点的直接坐标表示、两线交点与指定四边形面积一致，没有计算交点或面积。"},
+    {"source_id":136,"accept_for_training":true,"issues":[],"note":"n正整数、各读数正实数、一次/平方/立方和96/144/216及全部可行n之和完整，没有推出相等条件。"},
+    {"source_id":151,"accept_for_training":true,"issues":[],"note":"三平方距离、实平面节点、三行坐标附1的矩阵和det平方目标完整；距离配对的重命名不改变det平方任务。"},
+    {"source_id":152,"accept_for_training":true,"issues":["redundant_orientation_comment"],"note":"任意顶点命名下东边界明确取AC，中点和同边平行轨道交点组成三角形；这只是自由坐标命名，未加边长对称或计算面积。"},
+    {"source_id":189,"accept_for_training":false,"issues":["inconsistent_auxiliary_coordinate","unnecessary_computed_intermediate"],"note":"将OJ定义为沿SE的距离，但O不在SE上，辅助域没有明确坐标原点；另计算旧总长并引导最短化，保守排除不改写教师文字。"},
+    {"source_id":214,"accept_for_training":true,"issues":[],"note":"三集合、包含三重交集的两两交集、无缺陷数与总量目标完整；并集由补集直接重述未求未知数。"},
+    {"source_id":285,"accept_for_training":false,"issues":["tautological_root_condition"],"note":"先把state域限定正整数，再说所有stable states正整数，未保证三次多项式全部代数根均为正整数，设计可行性被弱化。"},
+    {"source_id":432,"accept_for_training":false,"issues":["recurrence_sign_index_error","contradictory_piecewise_recurrence"],"note":"当前日编号公式(-1)^(n+1)(n-1)与原递推重编号不符，又与文字偶日正的分支相反，拒绝。"},
+    {"source_id":495,"accept_for_training":true,"issues":[],"note":"两个底10对数及中间量、真数正和分母非零、完整定义域目标保持，无已求区间。"}
+  ],
+  "policy":"接受7条与旧37条合并成44条训练配对；拒绝5条保留记录不重试择优，50道测试及其已知错误不进入训练。"
+}

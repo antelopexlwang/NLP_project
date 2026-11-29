@@ -1,0 +1,10 @@
+{
+  "samples": 37,
+  "max_total_tokens": 790,
+  "min_total_tokens": 422,
+  "context_limit": 2048,
+  "prompt_completion_alignment_passed": true,
+  "teacher_strings_preserved": true,
+  "train_dev_overlap": 0,
+  "formal_training": false
+}

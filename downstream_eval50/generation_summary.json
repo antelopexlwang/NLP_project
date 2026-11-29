@@ -1,0 +1,28 @@
+{
+  "originals": 50,
+  "requests": 100,
+  "raw_outputs_sha256": "72367d4d1da848115b9b850c3cf9126cdca09c99241ac40836520a237d2ab954",
+  "configuration_sha256": "0b36ceb364b3b63fa680fdafeff47e4527aac6b546c834b687468a674781c66e",
+  "reserved_peak_cost_bound_cny": "13.420413",
+  "actual_bill_verified": false,
+  "maximum_concurrency": 4,
+  "wall_seconds_this_execution": 167.5607,
+  "conditions": {
+    "direct_scenario": {
+      "samples": 50,
+      "truncated": 0,
+      "prompt_tokens": 14245,
+      "completion_tokens": 30966,
+      "request_seconds_sum": 336.8952,
+      "estimated_peak_cost_cny": "0.964287"
+    },
+    "student_then_solver": {
+      "samples": 50,
+      "truncated": 0,
+      "prompt_tokens": 23393,
+      "completion_tokens": 26252,
+      "request_seconds_sum": 299.1714,
+      "estimated_peak_cost_cny": "0.919341"
+    }
+  }
+}

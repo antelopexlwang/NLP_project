@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-29",
+  "scope": "All 80 sealed fresh SG originals, all three predeclared conditions, one saved greedy output per original and condition.",
+  "conditions": ["base", "saved_sft", "base_kl"],
+  "primary_measure": "Mathematical semantic pass count over all 80 independent original questions.",
+  "reviewer": "assistant, anonymized condition labels with lead evidence review",
+  "independent_human_gold": false,
+  "final_answers_used_for_modeling_review": false,
+  "criteria": {
+    "pass": "The stated objects, domains, relations, numerical data, quantifiers, time order and target preserve an equivalent mathematical task or a provably equivalent target projection. Allow variable renaming, genuine elimination and unreachable discrete endpoint equivalence, as in the archived eval50 rubric.",
+    "fail": "An unsupported condition, contradictory domain, wrong relation/operation/quantifier/coordinate, material omission or wrong target changes the problem. Do not silently ignore a contradictory auxiliary condition because another target formula happens to be correct. Incomplete truncation with missing required modeling content fails.",
+    "uncertain": "Evidence does not suffice to confirm equivalence or inequivalence; keep the uncertainty visible and do not force a pass to favor a method.",
+    "conventions": "Use the same disclosed ordinary conventions as the old review, such as implicit formula domains and ordinary uniform random selection. Do not invent a missing numerical datum or arbitrary physical restriction.",
+    "format": "Four nonempty JSON string arrays are scored separately from mathematical semantics.",
+    "computed_values": "Record unsolicited task-specific intermediate/final calculations separately. A correct calculation is not by itself evidence of semantic failure or success; an incorrect target/constraint still fails. Standard formula or distribution definitions alone are not task-specific numerical solving.",
+    "no_answer_shortcut": "Never infer modeling correctness merely because the final answer matches; do not read the source answer field."
+  },
+  "comparisons": ["saved_sft minus base", "base_kl minus base", "base_kl minus saved_sft"],
+  "statistics": "Report all paired transitions. Original question is the sampling unit, not repeated outputs. Exact paired tests and paired bootstrap intervals are exploratory; report all comparisons and adjust any significance statements for three comparisons.",
+  "checkpoint_policy": "Use the one fixed final adapter only; do not choose checkpoints, seeds, prompts, questions, KL weights or training examples from these new outputs.",
+  "no_feedback_to_training": true,
+  "limitations": ["Single preset seed 42", "Public MATH-500 model pretraining exposure unknown", "Assistant semantic review, not independent human gold", "Quality-filtered SG coverage, not a population-random benchmark"]
+}

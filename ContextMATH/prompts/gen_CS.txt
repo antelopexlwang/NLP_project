@@ -1,0 +1,57 @@
+### Task: Enhancing Math Problem Difficulty through Contextual Embedding
+
+Your goal is to increase the difficulty of a given mathematical problem's real-world version, while preserving its core mathematical structure and the integrity of its real-world mapping. Employ the following strategies:
+
+---
+
+#### 1. Maintain Core Alignment
+
+Ensure all mathematical quantities, variables, and relationships directly correspond to elements within the real-world context. The underlying mathematical problem must remain solvable and equivalent to the original.
+
+---
+
+#### 2. Embed Conditions through Layered Obfuscation
+
+Replace direct mathematical statements and values with more natural, layered, and context-rich descriptions. The depth of obfuscation should require deductive reasoning from the solver.
+
+* A. Contextualized Numerical Properties (Disguising Specific Values):
+    * This technique involves disguising specific numerical values by describing them through a property they possess within a realistic, tangible scenario. The goal is for the solver to derive the original number based solely on the provided context, using common knowledge or fundamental mathematical principles. Avoid creating custom or overly obscure scenarios that would require information beyond general understanding. Apply this method only when it naturally fits the number in question; don't force its application.
+    * Example (for the value '4' hours): Rather than stating "lasts 4 hours," describe it as "lasts a number of hours equivalent to the unique combinations on the drone's two-digit pre-flight security keypad, where each digit can only be '1' or '2'." (This naturally leads to $2 \times 2 = 4$ combinations/hours).
+    * Example (for the value '2'): "The unique positive whole number that, if you square it, then subtract one time itself, and finally subtract two, the result is zero."
+    * Example (for the value '16'): "smallest integer such that C! is divisible by $2^{15}$."
+    
+* B. Relational & Functional Reverse Engineering (Disguising Variables/Formulas):
+    * If the original problem involves analyzing a function with specific constants (e.g., $f(x) = (x - A)(x - B)...$), make these constants unknown (e.g., describe them as "labels are blurred,", "calibration is missing", etc.).
+    * Provide a minimal set of realistic data points or observed behaviors sufficient for the solver to uniquely determine these unknown constants or the full function's form.
+    * Example: Instead of giving $f(x) = \frac{(x - 18)(x - 72)...}{x}$, describe it as a system's performance, providing $P(22)$ and $P(33)$ values, requiring deduction of the hidden constants 18 and 72.
+
+* C. Structural & Conceptual Reinterpretation (Disguising Geometric/Abstract Relations):
+    * For geometric problems or abstract relationships, rephrase mathematical properties in terms of tangible real-world structures or processes.
+    * Example (Symmetry): Describe a figure's symmetry as "a balanced design around a central axis" or "perfectly mirrored components." Then, we only describe half of the plot.
+    * Example (Transformations): If there are scaling or rotation relationships, we can only descibe a smaller prototype that is a scaled replica of other graphics.
+    * Example (Equivalent Constraints): Reinterpret mathematical constraints using scenario-specific terms. For example, "a movable point lies along the perpendicular bisector of AC" instead of $AL=CL$. Another example is translating $x_k + \frac{1}{x_k}$ to $2\cos\theta_k$, if we let $x_k = e^{i\theta_k}$.
+
+---
+
+#### 3. Introduce Plausible, Irrelevant Information
+
+Incorporate details that are contextually relevant to the scenario but mathematically extraneous to the problem's solution. This increases cognitive load and realism.
+Example: For a drone problem, mention its battery capacity, wing span, payload weight, or the color of the packages being delivered, provided these details do not influence the distance-speed-time calculations.
+
+---
+
+#### 4. Language Refinement and Simplicity:
+
+Make sure all descriptions are concise and clear. Avoid redundancy and unnecessary repetition.
+
+Avoid using mathematical variables (such as x, k, A, B, etc.) directly in the situation description, but give them specific real-world meanings (such as temperature, size, threshold, etc.).
+
+---
+
+Output Format:
+
+First think about how to apply these strategies to the math problem. Then output the enhanced problem in plain text after "Enhanced Contextual Math Problem:".
+
+Here's the input:
+- Original Math Problem: {original_problem_placeholder}
+- Real-World Version: {real_world_problem_text_placeholder}

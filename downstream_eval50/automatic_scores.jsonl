@@ -1,0 +1,100 @@
+{"source_id": 89, "condition": "direct_scenario", "gold_answer": "21", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "21"}
+{"source_id": 89, "condition": "student_then_solver", "gold_answer": "21", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "21"}
+{"source_id": 92, "condition": "direct_scenario", "gold_answer": "\\frac{448}{15625}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\frac{448}{15625}"}
+{"source_id": 92, "condition": "student_then_solver", "gold_answer": "\\frac{448}{15625}", "truncated": false, "automatic_correct": true, "method": "math_verify_0.8.0", "prediction": "\\frac{2240}{78125}"}
+{"source_id": 104, "condition": "direct_scenario", "gold_answer": "40", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "40"}
+{"source_id": 104, "condition": "student_then_solver", "gold_answer": "40", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "40"}
+{"source_id": 109, "condition": "direct_scenario", "gold_answer": "120^\\circ", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "120^\\circ"}
+{"source_id": 109, "condition": "student_then_solver", "gold_answer": "120^\\circ", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "120^\\circ"}
+{"source_id": 118, "condition": "direct_scenario", "gold_answer": "81", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "81"}
+{"source_id": 118, "condition": "student_then_solver", "gold_answer": "81", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "81"}
+{"source_id": 124, "condition": "direct_scenario", "gold_answer": "\\frac{11}{2}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\frac{11}{2}"}
+{"source_id": 124, "condition": "student_then_solver", "gold_answer": "\\frac{11}{2}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\frac{11}{2}"}
+{"source_id": 125, "condition": "direct_scenario", "gold_answer": "-3", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "-3"}
+{"source_id": 125, "condition": "student_then_solver", "gold_answer": "-3", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "3"}
+{"source_id": 129, "condition": "direct_scenario", "gold_answer": "\\frac{3840}{289}", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "\\frac{1920}{289} \\ \\text{m}^2"}
+{"source_id": 129, "condition": "student_then_solver", "gold_answer": "\\frac{3840}{289}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\frac{3840}{289}"}
+{"source_id": 131, "condition": "direct_scenario", "gold_answer": "8", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "8"}
+{"source_id": 131, "condition": "student_then_solver", "gold_answer": "8", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "8"}
+{"source_id": 150, "condition": "direct_scenario", "gold_answer": "1", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "1"}
+{"source_id": 150, "condition": "student_then_solver", "gold_answer": "1", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "1"}
+{"source_id": 153, "condition": "direct_scenario", "gold_answer": "\\frac{2}{21}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\frac{2}{21}"}
+{"source_id": 153, "condition": "student_then_solver", "gold_answer": "\\frac{2}{21}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\frac{2}{21}"}
+{"source_id": 170, "condition": "direct_scenario", "gold_answer": "1736", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "1736"}
+{"source_id": 170, "condition": "student_then_solver", "gold_answer": "1736", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "1736"}
+{"source_id": 173, "condition": "direct_scenario", "gold_answer": "4", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "4"}
+{"source_id": 173, "condition": "student_then_solver", "gold_answer": "4", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "4"}
+{"source_id": 179, "condition": "direct_scenario", "gold_answer": "5x - 7y + 11z + 4 = 0", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "5x - 7y + 11z + 4 = 0"}
+{"source_id": 179, "condition": "student_then_solver", "gold_answer": "5x - 7y + 11z + 4 = 0", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "5E - 5N - 7V + 12 = 0"}
+{"source_id": 184, "condition": "direct_scenario", "gold_answer": "(2,\\infty)", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "(2, \\infty)"}
+{"source_id": 184, "condition": "student_then_solver", "gold_answer": "(2,\\infty)", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "(2, \\infty)"}
+{"source_id": 186, "condition": "direct_scenario", "gold_answer": "7", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "7"}
+{"source_id": 186, "condition": "student_then_solver", "gold_answer": "7", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "\\text{No solution}"}
+{"source_id": 200, "condition": "direct_scenario", "gold_answer": "40", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "40"}
+{"source_id": 200, "condition": "student_then_solver", "gold_answer": "40", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "40"}
+{"source_id": 210, "condition": "direct_scenario", "gold_answer": "10", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "10"}
+{"source_id": 210, "condition": "student_then_solver", "gold_answer": "10", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "10"}
+{"source_id": 219, "condition": "direct_scenario", "gold_answer": "\\frac{1}{2}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\frac{1}{2}"}
+{"source_id": 219, "condition": "student_then_solver", "gold_answer": "\\frac{1}{2}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\frac{1}{2}"}
+{"source_id": 222, "condition": "direct_scenario", "gold_answer": "54", "truncated": false, "automatic_correct": true, "method": "math_verify_0.8.0", "prediction": "54 \\text{ square meters}"}
+{"source_id": 222, "condition": "student_then_solver", "gold_answer": "54", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "24"}
+{"source_id": 230, "condition": "direct_scenario", "gold_answer": "\\frac{16}{5}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\frac{16}{5}"}
+{"source_id": 230, "condition": "student_then_solver", "gold_answer": "\\frac{16}{5}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\frac{16}{5}"}
+{"source_id": 236, "condition": "direct_scenario", "gold_answer": "12", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "12"}
+{"source_id": 236, "condition": "student_then_solver", "gold_answer": "12", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "12"}
+{"source_id": 245, "condition": "direct_scenario", "gold_answer": "-13x+3", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "-9x + 3"}
+{"source_id": 245, "condition": "student_then_solver", "gold_answer": "-13x+3", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "R(x) = x^{10} + 5x^9 - 8x^8 + 7x^7 - x^6 - 12x^5 + 4x^4 - 8x^3 + 11x^2 - 5x - 4"}
+{"source_id": 248, "condition": "direct_scenario", "gold_answer": "\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\begin{pmatrix}\n-1 & 0 \\\\\n0 & -1\n\\end{pmatrix}"}
+{"source_id": 248, "condition": "student_then_solver", "gold_answer": "\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix}", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "\n\\begin{pmatrix} q' \\\\ s' \\end{pmatrix}\n=\n\\begin{pmatrix}\n375829945 & 727137894 \\\\\n-103876842 & -143554265\n\\end{pmatrix}\n\\begin{pmatrix} q \\\\ s \\end{pmatrix}\n"}
+{"source_id": 254, "condition": "direct_scenario", "gold_answer": "28", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "28"}
+{"source_id": 254, "condition": "student_then_solver", "gold_answer": "28", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "28"}
+{"source_id": 263, "condition": "direct_scenario", "gold_answer": "15", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "15"}
+{"source_id": 263, "condition": "student_then_solver", "gold_answer": "15", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "15"}
+{"source_id": 272, "condition": "direct_scenario", "gold_answer": "1030", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "11330"}
+{"source_id": 272, "condition": "student_then_solver", "gold_answer": "1030", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "1030"}
+{"source_id": 274, "condition": "direct_scenario", "gold_answer": "18+2\\pi", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "18 + 2\\pi"}
+{"source_id": 274, "condition": "student_then_solver", "gold_answer": "18+2\\pi", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "18 + 2\\pi"}
+{"source_id": 280, "condition": "direct_scenario", "gold_answer": "8", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "8"}
+{"source_id": 280, "condition": "student_then_solver", "gold_answer": "8", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "2"}
+{"source_id": 282, "condition": "direct_scenario", "gold_answer": "129", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "129"}
+{"source_id": 282, "condition": "student_then_solver", "gold_answer": "129", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "129"}
+{"source_id": 287, "condition": "direct_scenario", "gold_answer": "36", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "36"}
+{"source_id": 287, "condition": "student_then_solver", "gold_answer": "36", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "36"}
+{"source_id": 291, "condition": "direct_scenario", "gold_answer": "63", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "63"}
+{"source_id": 291, "condition": "student_then_solver", "gold_answer": "63", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "63"}
+{"source_id": 297, "condition": "direct_scenario", "gold_answer": "103", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "103"}
+{"source_id": 297, "condition": "student_then_solver", "gold_answer": "103", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "103"}
+{"source_id": 308, "condition": "direct_scenario", "gold_answer": "1+2\\sqrt{3}", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "1 + 2\\sqrt{3} + 2\\sqrt{2}"}
+{"source_id": 308, "condition": "student_then_solver", "gold_answer": "1+2\\sqrt{3}", "truncated": false, "automatic_correct": true, "method": "math_verify_0.8.0", "prediction": "1 + 2\\sqrt{3}\\text{ cm}^2"}
+{"source_id": 324, "condition": "direct_scenario", "gold_answer": "120", "truncated": false, "automatic_correct": true, "method": "math_verify_0.8.0", "prediction": "120^\\circ"}
+{"source_id": 324, "condition": "student_then_solver", "gold_answer": "120", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "120"}
+{"source_id": 327, "condition": "direct_scenario", "gold_answer": "15", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "15"}
+{"source_id": 327, "condition": "student_then_solver", "gold_answer": "15", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "15"}
+{"source_id": 355, "condition": "direct_scenario", "gold_answer": "100", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "100"}
+{"source_id": 355, "condition": "student_then_solver", "gold_answer": "100", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "100"}
+{"source_id": 365, "condition": "direct_scenario", "gold_answer": "8", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "8"}
+{"source_id": 365, "condition": "student_then_solver", "gold_answer": "8", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "8"}
+{"source_id": 367, "condition": "direct_scenario", "gold_answer": "1", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "2"}
+{"source_id": 367, "condition": "student_then_solver", "gold_answer": "1", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "1"}
+{"source_id": 390, "condition": "direct_scenario", "gold_answer": "12", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "12"}
+{"source_id": 390, "condition": "student_then_solver", "gold_answer": "12", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "12"}
+{"source_id": 391, "condition": "direct_scenario", "gold_answer": "0", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "0"}
+{"source_id": 391, "condition": "student_then_solver", "gold_answer": "0", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "0"}
+{"source_id": 401, "condition": "direct_scenario", "gold_answer": "\\frac{13}{4}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\frac{13}{4}"}
+{"source_id": 401, "condition": "student_then_solver", "gold_answer": "\\frac{13}{4}", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\frac{13}{4}"}
+{"source_id": 422, "condition": "direct_scenario", "gold_answer": "\\{1\\pm\\sqrt{5},-2\\}", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "\\{2, -1 + \\sqrt{5}, -1 - \\sqrt{5}\\}"}
+{"source_id": 422, "condition": "student_then_solver", "gold_answer": "\\{1\\pm\\sqrt{5},-2\\}", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "\\{\\sqrt[3]{4}, \\sqrt[3]{4}, \\sqrt[3]{4}\\}"}
+{"source_id": 431, "condition": "direct_scenario", "gold_answer": "\\left[ \\frac{\\pi^2}{8}, \\frac{5 \\pi^2}{4} \\right]", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\left[ \\frac{\\pi^2}{8}, \\frac{5\\pi^2}{4} \\right]"}
+{"source_id": 431, "condition": "student_then_solver", "gold_answer": "\\left[ \\frac{\\pi^2}{8}, \\frac{5 \\pi^2}{4} \\right]", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "\\left[\\frac{\\pi^2}{8}, \\frac{5\\pi^2}{4}\\right]"}
+{"source_id": 435, "condition": "direct_scenario", "gold_answer": "(-\\infty, 2) \\cup (3, \\infty)", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "(-\\infty, 2) \\cup (3, \\infty)"}
+{"source_id": 435, "condition": "student_then_solver", "gold_answer": "(-\\infty, 2) \\cup (3, \\infty)", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "(-\\infty, 2) \\cup (3, \\infty)"}
+{"source_id": 446, "condition": "direct_scenario", "gold_answer": "8", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "8"}
+{"source_id": 446, "condition": "student_then_solver", "gold_answer": "8", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "8"}
+{"source_id": 454, "condition": "direct_scenario", "gold_answer": "y = 2x + 3", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "y = 2x + 3"}
+{"source_id": 454, "condition": "student_then_solver", "gold_answer": "y = 2x + 3", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "y = 2x + 3"}
+{"source_id": 468, "condition": "direct_scenario", "gold_answer": "8", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "8"}
+{"source_id": 468, "condition": "student_then_solver", "gold_answer": "8", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "8"}
+{"source_id": 481, "condition": "direct_scenario", "gold_answer": "8n^2 + 4n + 1", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "8n^2 + 4n + 1"}
+{"source_id": 481, "condition": "student_then_solver", "gold_answer": "8n^2 + 4n + 1", "truncated": false, "automatic_correct": false, "method": "math_verify_0.8.0", "prediction": "8C^2 + 4C + 1"}
+{"source_id": 499, "condition": "direct_scenario", "gold_answer": "106^\\circ", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "106^\\circ"}
+{"source_id": 499, "condition": "student_then_solver", "gold_answer": "106^\\circ", "truncated": false, "automatic_correct": true, "method": "exact_normalized_answer", "prediction": "106^\\circ"}

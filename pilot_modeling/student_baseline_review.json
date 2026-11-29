@@ -1,0 +1,20 @@
+{
+  "reviewer": "assistant",
+  "review_method": "逐题对照question与ori_question核对对象、范围、关系和目标；允许等价表达与单位换算，不参考最终answer来判断等价。",
+  "independent_human_gold": false,
+  "split": "pilot_dev",
+  "summary": {"samples": 10, "strict_schema_valid": 10, "truncated": 0, "semantic_equivalent": 8, "modeling_only": 10},
+  "samples": [
+    {"source_id": 73, "semantic_equivalent": true, "modeling_only": true, "error_types": [], "note": "两直径9/2、sqrt(ab+a)与sqrt(ab-b)之比、最简根式分数目标保留。"},
+    {"source_id": 75, "semantic_equivalent": false, "modeling_only": true, "error_types": ["incorrect_extra_range"], "note": "两个整数均从1到6取值，输出却附加含大于36且漏掉合法值的乘积集合，改变可行空间。公平独立的通常随机试验解释不单独判错。"},
+    {"source_id": 321, "semantic_equivalent": true, "modeling_only": true, "error_types": [], "note": "1000米/2.5小时与90秒的恒速关系及长度目标保留；秒数换算属于单位转换。"},
+    {"source_id": 353, "semantic_equivalent": true, "modeling_only": true, "error_types": [], "note": "六个有区别对象的线性排列、两个特殊对象不相邻与计数目标保留。"},
+    {"source_id": 356, "semantic_equivalent": true, "modeling_only": true, "error_types": [], "note": "实数参数、-4<x^4+4x^2<21与区间形式目标保留。"},
+    {"source_id": 359, "semantic_equivalent": true, "modeling_only": true, "error_types": [], "standard_conventions": ["real_number_domain"], "note": "乘积、立方和、六项交叉和与两两乘积和目标完整。实数域采用数学题的通常解释。"},
+    {"source_id": 373, "semantic_equivalent": true, "modeling_only": true, "error_types": [], "note": "正确分子/分母保留；误算商已由情景及原题明示，不是模型求出的额外结果。"},
+    {"source_id": 376, "semantic_equivalent": false, "modeling_only": true, "error_types": ["coordinate_sign_error", "unsupported_range"], "note": "将医院坐标(10,-10)写成(10,10)，并无依据加入两坐标在[0,10]内的城市边界。"},
+    {"source_id": 394, "semantic_equivalent": true, "modeling_only": true, "error_types": [], "note": "规划者先选a、访客后选b并最大化；目标原本就是最优a，输出没有改变目标。"},
+    {"source_id": 415, "semantic_equivalent": true, "modeling_only": true, "error_types": [], "note": "两个幂次相加后除11取余，目标和标准剩余范围保留。"}
+  ],
+  "limitations": ["10道为开发试点，不能用于统计显著性或最终泛化结论。", "此为助手语义审查，不是形式化证明或独立人类金标。", "本轮未进行任何学生参数更新。"]
+}

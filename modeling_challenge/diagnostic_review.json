@@ -1,0 +1,35 @@
+{
+  "reviewer": "assistant",
+  "independent_human_gold": false,
+  "review_method": "模型生成前冻结结构选题、同一提示与输出预算；生成后两组助手逐题对照源question/ori_question并由主助手复核。语义评分不参考最终answer，不把JSON格式合规当数学正确。",
+  "scope": "仅6道challenge_dev同题诊断；12道challenge_train尚未生成监督，6道challenge_test没有运行模型。原40/10及其预测保留。",
+  "summary": {
+    "development_samples": 6,
+    "student_semantic_equivalent": 4,
+    "teacher_semantic_equivalent": 6,
+    "student_strict_schema_valid": 6,
+    "teacher_strict_schema_valid": 0,
+    "teacher_format_convertible": 6,
+    "student_outputs_without_final_answer_or_complete_solution": 6,
+    "teacher_outputs_without_final_answer_or_complete_solution": 6,
+    "truncated_outputs": 0,
+    "student_training_performed": false,
+    "frozen_test_predictions_generated": 0
+  },
+  "samples": [
+    {"source_id":96,"student":{"semantic_equivalent":true,"issues":["nonzero_denominators_implicit"],"note":"三项分子分母、前两加第三减、右端和全部实根目标完整；分母非零由分式的定义域隐含。"},"teacher":{"semantic_equivalent":true,"issues":["objective_string_not_array"],"note":"同样关系及非零分母条件显式保留；原始格式失败单独记录。"}},
+    {"source_id":126,"student":{"semantic_equivalent":true,"issues":["redundant_relations","nonzero_denominator_implicit"],"note":"复数初值、i常数、(z+c)/(z-c)及2002次更新目标完整；代数重述冗余但没有给周期或求得状态。"},"teacher":{"semantic_equivalent":true,"issues":["objective_string_not_array"],"note":"复数状态及更新关系完整，分母非零显式给定，没有求得目标。"}},
+    {"source_id":239,"student":{"semantic_equivalent":false,"issues":["incorrect_added_area_formula","contradictory_self_correction"],"note":"错误地用截距差乘斜率差作为面积，改变18/72约束，且输出含未完成自纠错。主助手使用另选参数的精确交点/鞋带面积构造反例，确认不是等价写法。"},"teacher":{"semantic_equivalent":true,"issues":["objective_string_not_array"],"note":"保留两套四条边界线、偏移符号、两面积、正整数及最小和，不先推导未经证明的面积式。"}},
+    {"source_id":303,"student":{"semantic_equivalent":false,"issues":["duplicate_target_vertex","missing_northeast_vertex"],"note":"把目标三角形顶点写成西北角、通道与东界交点、通道与北路交点；第三点仍是西北角，与第一点重合，和非退化目标矛盾。目标区域名正确不能抵消错误顶点条件。"},"teacher":{"semantic_equivalent":true,"issues":["objective_string_not_array"],"note":"四角命名与原题不同但北南平行、通道垂直东界、角平分和目标三角形随命名一致对应，允许变量重命名。"}},
+    {"source_id":352,"student":{"semantic_equivalent":true,"issues":["redundant_method_description","elementary_coordinate_conversion"],"note":"对称三角形、高11、顶点下10、三倍角和周长目标完整。1米高度是给定长度的初等位置转换，单独备注，不把它当完整解法或最终周长。原始θ符号经Unicode核对正常，不进行乱码修复。"},"teacher":{"semantic_equivalent":true,"issues":["objective_string_not_array","angle_unit_should_be_consistent","elementary_coordinate_conversion"],"note":"点、线段、长度、角关系和周长完整；0<theta<pi按弧度读，文字中的or degrees应在后续监督中统一单位。1米的初等位置转换单独备注，此诊断输出不当作训练标签。"}},
+    {"source_id":423,"student":{"semantic_equivalent":true,"issues":[],"note":"三同余和严格2010上界及最大计数目标完整；题面计数用正整数，未求出最大值。"},"teacher":{"semantic_equivalent":true,"issues":["objective_string_not_array"],"note":"用非负整数商三等式表达相同余数，保留上界与最大值目标；未给出答案。"}}
+  ],
+  "limitations": [
+    "4/6与6/6只有6道开发题，不能声称统计显著的能力差距。",
+    "这是教师与未蒸馏学生的差异，不是蒸馏前后收益；学生尚未更新参数。",
+    "原10题8/10与新增6题4/6来自不同题组，只说明结构任务中观察到错误，不能做配对提升比较。",
+    "教师6题原始objective都为字符串，严格格式0/6；语义6/6不等于六份可直接训练的完整金标。",
+    "初等位置转换和角单位提示作为质量备注保留，不掩盖任何原始输出问题。",
+    "冻结测试没有生成结果；如果后续没有稳定蒸馏收益，必须保留负结果，不按当前输出再挑题。"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "selection_file": "modeling_challenge_selection.json",
+  "selection_sha256": "d755ab53ee1b6b57353d1abc20f210464afd6381c4fd0b14887ca98c67736bb5",
+  "development_ids": [96,126,239,303,352,423],
+  "frozen_before_outputs": true,
+  "original_student_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "teacher_request_model": "deepseek-v4-pro",
+  "prompt_model_and_generation_budget_unchanged_from_pilot": true,
+  "student": {"samples":6,"strict_schema_valid":6,"semantic_equivalent":4,"truncated":0,"prompt_tokens":2344,"completion_tokens":2137,"generation_seconds_excluding_load":73.5173},
+  "teacher": {"samples":6,"strict_schema_valid":0,"format_convertible":6,"semantic_equivalent":6,"truncated":0,"prompt_tokens":2291,"completion_tokens":1989,"estimated_peak_cost_upper_cny":"0.074322","reserved_peak_cost_bound_cny":"0.408429","actual_bill_verified":false},
+  "new_training_pool_size":12,
+  "new_training_teacher_labels_generated":0,
+  "frozen_test_pool_size":6,
+  "frozen_test_model_predictions_generated":0,
+  "student_parameter_updates":0,
+  "training_development_test_overlap":0,
+  "old_pilot_originals_overlap":0,
+  "independent_human_gold":false,
+  "limitations":["只是一组6题开发诊断，不能证明显著性或稳定泛化。","旧8/10和新增4/6属于不同题组，不作配对性能下降结论。","教师6/6是语义审查，不等于原格式合规或可直接训练。","教师与学生差距不能冒充蒸馏前后提升；尚未训练。","新增训练原题及冻结测试均未运行模型，后续不得按当前错误更换原题。"]
+}

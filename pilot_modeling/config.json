@@ -1,0 +1,51 @@
+{
+  "created_at_utc": "2026-11-28T11:59:43.244721+00:00",
+  "configuration": {
+    "schema_version": 1,
+    "run_name": "pilot_modeling_v1",
+    "system_prompt": "You are a mathematical modeling assistant. Convert the scenario into an equivalent mathematical problem, not a solution. Return only one JSON object with exactly these four keys in this order: objects_and_variables, domains_and_ranges, relations_and_constraints, objective. Each value must be a nonempty array of short English strings. Define the objects and symbols; state their domains and ranges; state the relations and constraints; state precisely what must be found, counted, optimized, or characterized and its required answer form. Preserve numerical data, units, strict inequalities, quantifiers, time order, and uncertainty in the scenario. Do not add restrictions merely because a variable has a physical name. If you use a conventional interpretation, identify it explicitly. Do not calculate answers, simplify the task by solving it, derive optimality conditions, or give a proof. Use plain mathematical notation inside strings, without LaTeX backslash commands. Do not include Markdown fences, explanations outside the JSON object, or extra keys.",
+    "prompt_sha256": "2d206c57e65a1417f03a9391447dace864ca00aaa6b8f4bdb6015686c3cc6c9e",
+    "selection_sha256": "fc70a6b1bcf26d6e7e87a2d51e60ce3411c12dd8a9c1b2d55fa687120011d4a1",
+    "source_sha256": "a50dee90fdb59d7ed2a6bb283cef6c358949818246c46ce8e127742c5bd27ab4",
+    "model_manifest_sha256": "4acdc6d098e42a77c182c092be42b56c3adcf4d4b98579c9ba35b1d705041987",
+    "source_dataset": "ContextMATH/MATH-500/SG",
+    "selection_revision": 2,
+    "student": {
+      "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+      "model_path": "/home/ubuntu/nlp-data/models/Qwen3-4B-Instruct-2507",
+      "task_specific_adapter": null,
+      "seed": 42,
+      "dtype": "bfloat16",
+      "decoding": "greedy",
+      "max_new_tokens": 1536,
+      "max_total_tokens": 4096
+    },
+    "teacher": {
+      "model": "deepseek-v4-pro",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "official_version_reference": "DeepSeek-V4-Pro-0813",
+      "thinking": {
+        "type": "disabled"
+      },
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 1536,
+      "response_format": {
+        "type": "text"
+      },
+      "automatic_retries": 0,
+      "budget_cny": "5.0",
+      "price_reference_date": "2026-11-28",
+      "cost_estimate": "conservative_peak_price_without_cache_discount",
+      "peak_input_cny_per_million": "9.0",
+      "peak_output_cny_per_million": "27.0"
+    },
+    "evaluation": {
+      "student_split": "pilot_dev",
+      "teacher_split": "pilot_train",
+      "model_inputs": "system_prompt_and_question_only",
+      "semantic_review": "assistant_review_not_independent_human_gold",
+      "pilot_is_not_final_test": true
+    }
+  }
+}

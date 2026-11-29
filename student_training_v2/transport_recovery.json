@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "event": "Client SSH channel returned exit status -1 while the original server evaluation remained active.",
+  "condition": "base_kl",
+  "original_pid": 194181,
+  "client_last_reported_records": 9,
+  "preserved_prefix_records": 18,
+  "preserved_prefix_sha256": "9e626c40830a6ae3945a87fde4c4e628f0c421a455fa5c53323d7ba6a98c6304",
+  "original_attempt_sha256": "996dc4250e5c7bb83d6be7353ef351eb50afc922e13c392bf3bca6810c23e6ba",
+  "fixed_training_result_sha256": "f940c923b63a26cb68c18014b91ebeebdb25e843a258cfc5cc2128c3d3ac9c48",
+  "new_generation_started_for_recovery": false,
+  "model_parameters_or_decoder_changed": false,
+  "recovery_method": "Pinned-host public-key connection, keepalive, event-driven wait for the same process and existing summary; then verify and copy original saved results.",
+  "verification_required": "Final raw output must retain this exact 18-record prefix; original attempt and fixed training result must remain byte-identical."
+}

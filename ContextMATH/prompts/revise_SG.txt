@@ -1,0 +1,16 @@
+Carefully analyze the following feedback to revise your previous response to address all problems.
+
+Here is the feedback:
+{feedback_placeholder}
+
+Output your revised version in plain text in the following format:
+[Step 1]
+[Mathematical Element] => [Specific Real-World Analogue]
+...
+
+[Step 2]
+[Mathematical Operations] => [Specific Real-World Rule]
+...
+
+[Step 3]
+Question: [The complete, final real-world problem in plain text.]

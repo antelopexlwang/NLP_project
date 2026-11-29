@@ -1,0 +1,7 @@
+{
+  "examples": 44,
+  "maximum_tokens": 790,
+  "minimum_tokens": 422,
+  "max_length": 2048,
+  "completion_mask_verified": true
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "response": "READY",
+  "adapter_files_verified": 2,
+  "optimizer_steps": 33,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "parameters_updated_during_check": false
+}

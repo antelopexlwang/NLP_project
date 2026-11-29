@@ -1,0 +1,27 @@
+{
+  "schema_version":1,
+  "reviewer":"assistant",
+  "review_method":"自动符号评分后复核全部15条失配和12条已匹配的非平凡结果；标准答案仅在生成结束后的隔离评分阶段读取，未传给求解器。",
+  "independent_human_gold":false,
+  "raw_outputs_sha256":"72367d4d1da848115b9b850c3cf9126cdca09c99241ac40836520a237d2ab954",
+  "automatic_scores_preserved":true,
+  "corrections":[{"source_id":481,"condition":"student_then_solver","automatic_correct":false,"final_correct":true,"reason":"C与n明确都是同一正整数design capacity，8C^2+4C+1与8n^2+4n+1只为变量重命名，数学等价。"}],
+  "confirmed_incorrect":[
+    {"source_id":125,"condition":"student_then_solver","reason":"沿用学生反转的相减方向。"},
+    {"source_id":129,"condition":"direct_scenario","reason":"正确面积乘式计算时多除一次2。"},
+    {"source_id":179,"condition":"student_then_solver","reason":"坐标系数实质错误，不仅是变量改名。"},
+    {"source_id":186,"condition":"student_then_solver","reason":"输入重复截断与错误层级乘积，求解为无解而非原计数目标。"},
+    {"source_id":222,"condition":"student_then_solver","reason":"按错误新距2倍缩放而非题给外移2倍。"},
+    {"source_id":245,"condition":"direct_scenario","reason":"多项式余式一次系数计算错误。"},
+    {"source_id":245,"condition":"student_then_solver","reason":"按学生简单F-S关系求得高次式，不是原余式。"},
+    {"source_id":248,"condition":"student_then_solver","reason":"特征多项式常数号错，矩阵计算错误；即使接受向量式表示也不等价。"},
+    {"source_id":272,"condition":"direct_scenario","reason":"未约去循环小数分数公因子就求分子分母和。"},
+    {"source_id":280,"condition":"student_then_solver","reason":"沿用错误全称量词的共同因子任务。"},
+    {"source_id":308,"condition":"direct_scenario","reason":"四面体截面表面积增加了多余项。"},
+    {"source_id":367,"condition":"direct_scenario","reason":"只保留一次逆运算结果。"},
+    {"source_id":422,"condition":"direct_scenario","reason":"三元素集合为原集合的相反数，resolvent符号计算错误。"},
+    {"source_id":422,"condition":"student_then_solver","reason":"沿用错误积目标与根域，集合不等价。"}
+  ],
+  "matched_nontrivial_checks":{"source_ids":[104,109,173,355,431,454],"both_conditions_checked":true,"outcome":"均是要求的最终目标而不是中间量。"},
+  "limitations":["符号评分与助手异常复核不是独立人类金标。","保留自动评分原结果，仅在最终汇总应用481显式变量对应的修正。","不会因下游表现修改训练或再选checkpoint。"]
+}

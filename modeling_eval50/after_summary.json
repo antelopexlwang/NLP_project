@@ -1,0 +1,14 @@
+{
+  "samples": 50,
+  "successful_generations": 50,
+  "strict_schema_valid": 48,
+  "truncated": 2,
+  "prompt_tokens": 18475,
+  "completion_tokens": 17177,
+  "generation_seconds_excluding_load": 1162.7344,
+  "peak_allocated_gib": 7.8242,
+  "semantic_accuracy": null,
+  "raw_outputs_sha256": "3bc143087433ac00e56bfe8b723845554489e5cdf10327b94952bfa5bbd3514d",
+  "after_config_sha256": "7dfad7fad092a68349a2c8ece9df886cfe7ad966fce896fe2799ab635b661526",
+  "parameters_updated_during_evaluation": false
+}
