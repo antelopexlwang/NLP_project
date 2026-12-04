@@ -1,0 +1,2936 @@
+{
+  "samples": [
+    {
+      "source_id": 498,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "按冻结参考，电流名称不蕴含实数或正数限制；代数递推允许复数。"
+      ],
+      "computed_values": false,
+      "note": "虽完整保留I_(n+1)=1/(1-I_n)、I_3=I_1和I_9^9，却额外规定'I_n is a real number'；该实数域与递推及I_3=I_1不相容。"
+    },
+    {
+      "source_id": 498,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "按冻结参考，电流名称不蕴含实数或正数限制；代数递推允许复数。"
+      ],
+      "computed_values": false,
+      "note": "递推、第三项等于第一项及九次幂目标齐全，但'I_n is a real number'排除了必要复数解，不能因目标公式正确而忽略该附加域。"
+    },
+    {
+      "source_id": 498,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "按冻结参考，电流名称不蕴含实数或正数限制；代数递推允许复数。"
+      ],
+      "computed_values": false,
+      "note": "额外规定每项'current ... is a real number in the interval (0, 1)'和九次幂为正实数；(0,1)经1/(1-x)映射后不再在(0,1)，与递推矛盾。"
+    },
+    {
+      "source_id": 159,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "将风险定义为x的函数，保留y=x²+2.6x+3.6=(x+b)²+f及常数b、f，目标s=b+f并要求小数；仅将c改名f。"
+    },
+    {
+      "source_id": 159,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "完整陈述两个风险表达式等价、系数2.6与常数3.6、balance constant与risk floor之和，并要求小数形式。"
+    },
+    {
+      "source_id": 159,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留同一函数的两种形式y=x²+2.6x+3.6=(x+b)²+f及实常数，目标s=b+f的小数形式与原题等价。"
+    },
+    {
+      "source_id": 26,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "按已披露参考，将七个个体模块视为可区分；槽位相同不表示模块相同。"
+      ],
+      "computed_values": false,
+      "note": "明确七个模块各占一槽且'The modules are distinct'，A/B/C两两不相邻、轮转视为同一排列，计数目标X及补集表达X=Y-Z均正确。"
+    },
+    {
+      "source_id": 26,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "wrong_relation"
+      ],
+      "warnings": [
+        "按已披露参考，将七个个体模块视为可区分；槽位相同不表示模块相同。"
+      ],
+      "computed_values": false,
+      "note": "将四个其他模块写成'indistinct in type'，并规定仅敏感模块相对位置不同才算不同；这抹掉其余四个个体的排列区别，改变计数对象。"
+    },
+    {
+      "source_id": 26,
+      "model_label": "C",
+      "semantic_status": "uncertain",
+      "error_types": [
+        "ambiguous_domain"
+      ],
+      "warnings": [
+        "按已披露参考，将七个个体模块视为可区分；槽位相同不表示模块相同。"
+      ],
+      "computed_values": false,
+      "note": "保留不确定：module in {Alpha,Beta,Gamma,other}可把四个其他模块合并，也可表示类型占位；all modules are distinct except...又指向个体可区分。没有足够依据只选一种读法，不能确认七个个体的圆排列被完整保留。",
+      "initial_review": {
+        "source_id": 26,
+        "model_label": "C",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "ambiguous_domain"
+        ],
+        "warnings": [
+          "按已披露参考，将七个个体模块视为可区分；槽位相同不表示模块相同。"
+        ],
+        "computed_values": false,
+        "note": "不相邻、七槽及轮转目标完整；但'module in {Alpha, Beta, Gamma, other}'似把四个其他模块合并为一个值，又写'all modules are distinct except that ...'。无法确认other只是类型占位还是同一对象，故不能确认可区分性等价。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 293,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留实数I、H=54I-144≤0与P=12-20I<0的同时成立，目标为约分后的标准区间；两端严格性完整。"
+    },
+    {
+      "source_id": 293,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确54i-144≤0、12-20i<0及同时满足，两式数值与严格性正确，要求精确区间和最简分数。"
+    },
+    {
+      "source_id": 293,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "实数I的两个定义式及H≤0、P<0齐全，求两条件交集的标准区间并约分，与原题等价。"
+    },
+    {
+      "source_id": 461,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "使用SG已给出的近似读数1.047、6.708、约4，而非原题精确写法；这些近似不改变本题取整目标投影，4附近两分支给同一取整值。"
+      ],
+      "computed_values": false,
+      "note": "三项读数沿用SG，三者均明确低于4向上取整、至少4向下取整，S为三项和；近似值仍处于相同取整区间，未算出调整值。"
+    },
+    {
+      "source_id": 461,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "使用SG已给出的近似读数1.047、6.708、约4，而非原题精确写法；这些近似不改变本题取整目标投影，4附近两分支给同一取整值。"
+      ],
+      "computed_values": false,
+      "note": "保留三项具体读数、阈值4两侧正确的floor/ceil操作及三项求和目标；SG近似造成的数值变化不改变这些取整值。"
+    },
+    {
+      "source_id": 461,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "温度分支阈值写成6.708而不是4，作为一般取整函数并不等价；但输出目标将温度固定为6.708，该附加分支在本题可达输入上仍为floor，故目标投影等价。",
+        "所列1.047、6.708和4均来自SG，不记作主动计算。"
+      ],
+      "computed_values": false,
+      "note": "压力及振动阈值4操作正确，目标固定三读数并求和；温度虽然错误推广为以6.708分支，但固定温度6.708（原精确输入也大于6.708）与阈值4均选floor，未改变本题目标投影。"
+    },
+    {
+      "source_id": 302,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "wrong_objective",
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "将M设为D*k并假设流体时间周期、有限运行时间T，目标C是时间测量间隔；没有将C定义为31/11111十进制展开的最短重复数字块长度，改变所求对象。"
+    },
+    {
+      "source_id": 302,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "wrong_objective",
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "虽然写base 10和最小正整数，仍将C定义为流体测量读数在时间上的周期，M=D*k、R=(M_1,...,M_C)未链接十进制各位；不是31/11111的数字循环节长度。"
+    },
+    {
+      "source_id": 302,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "objective确实写了31/11111的十进制循环节长度；不能用正确目标句抵消非等价的时间周期附加约束。"
+      ],
+      "computed_values": false,
+      "note": "把distribution_pattern定义为随时间的每喷嘴分配序列，又规定流体'uniform over time'且cycle_length为该时间序列最小正整数周期；恒定时间分配的周期约束不等于有理数的数字周期，与正确十进制目标同时加入而改变模型。"
+    },
+    {
+      "source_id": 479,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "主动写8=2^3并指出唯一素因子2；计算行为与语义判定分开。"
+      ],
+      "computed_values": true,
+      "note": "gcd(f,8)>1与无逆元关系正确，也提及不可非平凡分解的频率，但目标额外限定'less than or equal to a certain upper bound'，声称上界由有限数量隐含定义；原题没有任意上界，有限性不能确定这个新增筛选条件。"
+    },
+    {
+      "source_id": 479,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": [
+        "ambiguous_domain"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留不确定：正整数域和gcd(f,8)>1完整，但fundamental channel frequency没有再次展开源题的不可分解整数定义。若保留源术语定义则是素数；若按普通物理名词理解则遗漏必要素数限制并与有限性冲突。",
+      "initial_review": {
+        "source_id": 479,
+        "model_label": "B",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "ambiguous_domain"
+        ],
+        "warnings": [],
+        "computed_values": false,
+        "note": "正确写g=8、无相移当且仅当gcd(f,8)>1及求和，然而只显式规定f为正整数并重复'fundamental channel frequency'，未重述素数/无非平凡因子。该术语若承接题面定义则等价，若只是物理名称则缺必要素数域，无法确认其数学域。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 479,
+      "model_label": "C",
+      "semantic_status": "uncertain",
+      "error_types": [
+        "ambiguous_domain"
+      ],
+      "warnings": [
+        "主动写g=8=2^3，属于题目特定中间分解；未直接给出所求总和。"
+      ],
+      "computed_values": true,
+      "note": "保留不确定：S有限、gcd条件与求和正确，但f的不可分解整数性质只由fundamental术语暗指。不能凭模型身份决定是否接受这个源定义交叉引用；不把分解8=2^3本身当语义错误。",
+      "initial_review": {
+        "source_id": 479,
+        "model_label": "C",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "ambiguous_domain"
+        ],
+        "warnings": [
+          "主动写g=8=2^3，属于题目特定中间分解；未直接给出所求总和。"
+        ],
+        "computed_values": true,
+        "note": "S为所有gcd(f,8)>1的fundamental频率并求T的总和，关系正确；但f仅显式属于正整数，素数条件只可能藏在未展开的'fundamental channel frequency'中，不能确认是在保留题面素数定义还是遗漏必要域。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 252,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留x任意实数、A=x+7、B=2-x、G=4AB，求G的最大值而非最大点，数值和操作齐全。"
+    },
+    {
+      "source_id": 252,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确4(control value+7)(2-control value)及任意实数域，目标为增长率最大数值，没有加入物理非负限制。"
+    },
+    {
+      "source_id": 252,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "实数x及两个因子、常数4的乘法关系完整，目标明确最大G且遍历所有实数x，与原题一致。"
+    },
+    {
+      "source_id": 323,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "依冻结参考使用普通均匀边界抽样约定；互异限制只排除概率为零的重合事件。"
+      ],
+      "computed_values": false,
+      "note": "两条边界端点弦保留A-B、C-D配对，交替循环次序当且仅当内部相交；用均匀相对次序替代独立均匀坐标，是相交概率的等价投影。"
+    },
+    {
+      "source_id": 323,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "依冻结参考使用普通均匀边界抽样约定；互异限制只排除概率为零的重合事件。"
+      ],
+      "computed_values": false,
+      "note": "明确四个独立均匀边界点、P1-P2与P3-P4两线段、圆内相交事件及其概率；互异条件不改变连续抽样概率。"
+    },
+    {
+      "source_id": 323,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "依冻结参考使用普通均匀边界抽样约定；互异限制只排除概率为零的重合事件。"
+      ],
+      "computed_values": false,
+      "note": "四点独立均匀取于圆周，两组指定配对连接为直线段，目标是圆内相交概率，域与事件完整。"
+    },
+    {
+      "source_id": 276,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "初始能量为非负实数，effective power=sqrt(E)、Impact Score=sqrt(120-effective power)，whole number含零且隐含外根号有定义；目标为合格E的数量。"
+    },
+    {
+      "source_id": 276,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "E、P、I为非负实数，P=sqrt(E)、S=120、I=sqrt(S-P)且I为whole number，包含零及根号域，求不同合格E的数量。"
+    },
+    {
+      "source_id": 276,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "完整保留实数非负初始能量、两次主平方根和常数120，I是含零whole number，根号有定义的条件隐含保留，目标为E的计数。"
+    },
+    {
+      "source_id": 154,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "SG also permits the floor. For the given complementary endpoint heights, the floor route is the reflected ceiling route and does not lower the target minimum; do not mechanically call this omission fatal."
+      ],
+      "computed_values": false,
+      "note": "保留12×10×8尺寸、相对的10×8侧面、起点距顶及后面各1和终点距底及前面各1；连续表面路径最短化及最简根式目标完整。按参考已澄清的底面反射等价，允许整个表面不改变目标最小值。"
+    },
+    {
+      "source_id": 154,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "SG also permits the floor. For the given complementary endpoint heights, the floor route is the reflected ceiling route and does not lower the target minimum; do not mechanically call this omission fatal.",
+        "给出题目特定的起点高度坐标z=7，这是由高度8及距顶1得到的中间数值；计算本身不导致失败。"
+      ],
+      "computed_values": true,
+      "note": "坐标系明确back y=0、front y=10，却把终点写成(x=12,y=1,z=1)，距前面为9而非要求的1；起点y=1正确，但终点应在y=9。不能用另一处正确的文字距离忽略矛盾坐标。"
+    },
+    {
+      "source_id": 154,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "SG also permits the floor. For the given complementary endpoint heights, the floor route is the reflected ceiling route and does not lower the target minimum; do not mechanically call this omission fatal."
+      ],
+      "computed_values": false,
+      "note": "在顶面z=8、底面z=0、前面y=10的坐标定义下，P=(1,1,8)、Q=(1,1,0)分别位于顶和底而不是离顶/底1；Q的y=1也不是距前面1。两个端点的同一x=1亦不体现相对10×8侧面。这些附加坐标与正确的文字条件矛盾。"
+    },
+    {
+      "source_id": 466,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "omitted_condition",
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "把多项式根G限制为positive real并强制G=1，未建立复根z=r exp(iθ)与角度的联系。单位模长不能替代复数根本身；G=1与交错多项式等于0矛盾，θ的稳定条件只是循环文字定义，未保留所需的根辐角集合。"
+    },
+    {
+      "source_id": 466,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "omitted_condition",
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "将多项式变量G写成positive real，且θ stable iff G=1，没有z=r exp(iθ)。这将模长为1错误当成根值为1，并使θ完全脱离多项式；原题要求累加复根在[0,2π)内的所有可能辐角，而不是由G=1判断任意方向。"
+    },
+    {
+      "source_id": 466,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "omitted_condition",
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "directional_gain_factor被限定在{1}并代入交错多项式；应为复根z，其正模长r可为1但z不是实数1。angular_orientation没有经z=r exp(iθ)进入多项式，故角度集合及累加目标所依赖的约束丢失且所写多项式条件矛盾。"
+    },
+    {
+      "source_id": 405,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确E含3名员工、R含5个不同房间，f:E→R且每人恰有一个房间、不同员工对应不同房间；目标为单射数，完整保留区分人员及房间的分配计数。"
+    },
+    {
+      "source_id": 405,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留3名不同员工和5个不同房间、每人恰有一间、每间至多一人及单射要求；目标计数f:E→R的单射，与不共享房间的有标号分配等价。"
+    },
+    {
+      "source_id": 405,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "给出3名不同员工、5个不同房间及一对一分配；每人恰一间且每间至多一人，计数从5间中选位置并分配给3人的不同单射。人数不超过房间数是已有数据的冗余真条件。"
+    },
+    {
+      "source_id": 349,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "由每边2槽和4边明确得到总槽数8；这是题目特定中间计数，不影响语义通过。"
+      ],
+      "computed_values": true,
+      "note": "8个不同模块各占8槽之一且每槽一模块；只按正方形90、180、270、360度旋转取等价，明确旋转群阶4，没有增加反射或任意八座位循环平移，目标是配置等价类数。"
+    },
+    {
+      "source_id": 349,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "由four sides与two slots得到eight slots，是题目特定中间计数；非据此判失败。"
+      ],
+      "computed_values": true,
+      "note": "保留正方形每边2槽、8个不同模块与不共享槽位；按90度旋转等价生成全部正方形旋转，未纳入反射或45度移位。identical slots描述槽的同型，不声明同边两位置可任意交换等价；目标仍为安装位置配置的旋转等价类。"
+    },
+    {
+      "source_id": 349,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "由每边2槽和4边明确得到总槽数8；这是题目特定中间计数，不影响语义通过。"
+      ],
+      "computed_values": true,
+      "note": "完整给出8个不同模块占据每边2槽的正方形，且每槽恰一模块；等价只含90、180、270、360度四种旋转，不是任意循环平移或反射，计数目标保持。"
+    },
+    {
+      "source_id": 250,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_objective",
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "S和A先被定义为同一天同一生产方案且满足S/4+A/12=1，却直接写All-Steel Output is S、All-Aluminum Output is A及P=S+A+R。没有分别在A=0和S=0时取两个截距，因此求的是同一可变生产点两坐标之和加斜率，而非两个截距加斜率。"
+    },
+    {
+      "source_id": 250,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "方程S/4+A/12=1正确；O_s与O_a分别定义为只生产钢和只生产铝的输出，即两个坐标截距，R=dA/dS为铝随钢变化的斜率，I取三者之和。虽给生产变量加非负范围，两个截距均仍可取、线段内斜率与原直线相同，故目标投影真等价，而非仅答案巧合。"
+    },
+    {
+      "source_id": 250,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留线性资源方程、铝=0时的钢截距及钢=0时的铝截距、沿约束的导数d铝/d钢与三者相加目标。非负生产域和正截距限制不排除此方程两个截距，也不改变非空线段内的常斜率，因此所求目标与原直线截距及斜率的投影等价。"
+    },
+    {
+      "source_id": 277,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "wrong_relation"
+      ],
+      "warnings": [
+        "SG的Standard Form故事未明确较小正方形面积须为整数；需主助手复核该源题措辞歧义，本项按原题及参考的最简根式目标核对。"
+      ],
+      "computed_values": false,
+      "note": "虽保留面积53及边长sqrt(53)，却把smaller_square_area定义为任意正实数，并明确断言sqrt(53)不能写成k sqrt(a)（k>1且正实数a非完全平方）。取a=53/k²即可分解，故这个附加断言错误；任意正实数面积的可分解性标准也不同于整数根式的最简形式，不能忽略它而仅凭正确目标根式判通过。"
+    },
+    {
+      "source_id": 277,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "wrong_relation"
+      ],
+      "warnings": [
+        "SG的Standard Form故事未明确较小正方形面积须为整数；需主助手复核该源题措辞歧义，本项按原题及参考的最简根式目标核对。"
+      ],
+      "computed_values": false,
+      "note": "面积53和s=sqrt(53)保留，但s'、A'均允许任意正实数；以存在正整数k使s=k s'判非Standard Form，则任何正s取k>1及s'=s/k都可分解，没有最简标准形式。缺少整数根式所需的面积限制，改变了最简根式目标；所写正确边长不消除该矛盾标准。"
+    },
+    {
+      "source_id": 277,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "wrong_relation"
+      ],
+      "warnings": [
+        "SG的Standard Form故事未明确较小正方形面积须为整数；需主助手复核该源题措辞歧义，本项按原题及参考的最简根式目标核对。"
+      ],
+      "computed_values": false,
+      "note": "保留正边长与面积53，却用任意正实数s'、A'及s=k s'定义是否标准。任何正边长均能取整数k>1及更小s'=s/k，所以定义没有不可进一步分解的标准形式；这不是原题整数根式的最简要求，即使同时出现s=sqrt(53)仍不能通过。"
+    },
+    {
+      "source_id": 300,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "把完整圆路径称作circular arcs；按明确的每对至多两个交点约束、且未限制弧长，最大交点数的目标投影保持，建议主助手复核该投影解释。"
+      ],
+      "computed_values": false,
+      "note": "保留4条圆形路径、交点为至少2条路径相交的点以及最大化；每对至多2点。虽称圆弧而非整圆，但可从一般位置的四个圆各删去不含任何有限交点的小开弧，保留全部交点，且每对上界未增，故其最大交点计数与整圆问题真等价。"
+    },
+    {
+      "source_id": 300,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "列出circular park、圆边界及每对至多2点并描述无三重交点，但所有四个字段中均没有路径/圆的数量为4。没有固定圆数的最大交点问题可随数量增长，不能靠一般最大化配置条件恢复原题四圆约束。"
+    },
+    {
+      "source_id": 300,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "把完整圆路径称作circular arcs；按明确的每对至多两个交点约束、且未限制弧长，最大交点数的目标投影保持，建议主助手复核该投影解释。"
+      ],
+      "computed_values": false,
+      "note": "明确4个大圆公园及各一条圆形路径，交点为至少2条相交路径的点，求最大值且每对至多2点。未限制弧长的圆弧可覆盖一般位置四圆的所有有限交点（各删去避开交点的小开弧），因此可达上界和最大交点计数与整圆目标等价。"
+    },
+    {
+      "source_id": 224,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留单位杆竖直投影h(θ)=sin(θ)、8个依次取20、40、60、80、100、120、140、160的角、初值1及8因子连乘。虽未逐项重复degrees，角域[0,180]和原题角度约定支持度数解释；[0,1]范围在给定角度下成立，目标S等价于八个正弦乘积。"
+    },
+    {
+      "source_id": 224,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "逐一保留8个指定度数、T_i=h_i=sin(A_i)、S_0=1和S=S_0乘8个T_i；单位杆的正弦竖直投影及最后信号强度目标均正确，[0,1]范围不排除这些给定角的因子。"
+    },
+    {
+      "source_id": 224,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确添加angles are measured from vertical及sin(theta) gives vertical height when theta is from vertical，与题面从水平面测角矛盾；从竖直方向测角的单位杆竖直投影应为cos而不是sin，不能忽略这个错误辅助关系。此外角域仅为8值集合，未规定8个滤镜各取题面列出的一个角，不能排除重复角配置。"
+    },
+    {
+      "source_id": 23,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "写出L=H+4和E=sqrt(M-2L)、M=11及E非负，却把平台高度H与计算出的有效高度E设成不同变量而没有H=E。故L只受根式实域约束，未保留原题L=sqrt(11-2L)+4的闭合方程及其全部实解目标。"
+    },
+    {
+      "source_id": 23,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "rod_length=platform_lifting_height+4及system_calculated_lifting_height=sqrt(11-2 rod_length)后，错误写成system_calculated_lifting_height <= platform_lifting_height而非相等；由根式等式任务变成根式不等式可行长度任务，扩大解集。正性本身不是本项失败原因。"
+    },
+    {
+      "source_id": 23,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "将rod length L、platform height H、effective height E分别列出；文字关系只给L=H+4、M=11、E=sqrt(M-2L)及E非负，未把H和E相等。没有这项必要连接就不是原方程L=sqrt(11-2L)+4，虽然目标措辞仍要求全部长度。"
+    },
+    {
+      "source_id": 383,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "x保持实数而非因extension length强加非负；S=x²-5x-4及S≤10完整，求全部满足不等式的x并以范围表示，保留原题实数解区间目标。meters只是名义单位标签，无数值换算。"
+    },
+    {
+      "source_id": 383,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "将extension length限制为non-negative real且再次写>=0；原题x为实数，存在满足x²-5x-4≤10的负值，新增非负限制删除该部分可行解。物理长度名称不足以支持截掉原题负解区间。"
+    },
+    {
+      "source_id": 383,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留实数x、S=x²-5x-4与S≤10及求所有可行x的范围目标；未从物理名称推入x≥0，故原题负值部分也仍被允许。名义单位meters未引入换算或额外数值约束。"
+    },
+    {
+      "source_id": 238,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留实数输入、两项反馈x²+3x−4及x²+9x+20、绝对值之和和两反馈同时为零的崩溃条件；目标明确求共同零点而非各自零点的并集。'neither ... simultaneously'措辞不够自然，但同一输出两次明确同时为零，未增加分别非零的限制。"
+    },
+    {
+      "source_id": 238,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "B(f)=f²+3f−4、T(f)=f²+9f+20、M(f)=|B(f)|+|T(f)|及实数域均保留；危险输入要求B(f)=0且T(f)=0同时成立，目标是共同零点。未因频率的物理称谓增加非负限制。"
+    },
+    {
+      "source_id": 238,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留两反馈多项式、绝对值和及实数输入；用B(f)=0 and T(f)=0 simultaneously表述共同零点，求应排除的输入，未改为两个根集的并集。"
+    },
+    {
+      "source_id": 313,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "主动计算题目特定中间值T=3/2=1.5秒/圈；该计算本身正确，失败依据是角速度关系错误而非计算行为。"
+      ],
+      "computed_values": true,
+      "note": "虽保留半径9、2圈/3秒及v=ωr，却同时把n定义为n=2 revolutions / 3 seconds，把T设为每圈周期1.5秒，再写ω=2πn/T。n已经是每秒速率，不能再除以每圈周期；其附加方程改变角速度及目标速度，不能由正确的原始转速陈述抵消。"
+    },
+    {
+      "source_id": 313,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "主动计算题目特定中间值T=3/2=1.5秒/圈；该计算本身正确，失败依据是重复除以时间的角速度关系。"
+      ],
+      "computed_values": true,
+      "note": "n=2 revolutions / 3 seconds是圈/秒，T=1.5秒是每圈周期，但关系给出ω=2πn/T，而应使用2π乘圈/秒速率或2π/T。此额外错误方程实质改变v=ωr所得线速度，尽管题目半径和原始转速均出现。"
+    },
+    {
+      "source_id": 313,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留9英寸半径、2圈/3秒、匀速和恒定半径；明确线速度等于角速度乘半径，并由圈/秒换算弧度/秒，目标为英寸/秒的释放线速度，未出现重复除时间的约束。"
+    },
+    {
+      "source_id": 188,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "组合项参数顺序写反，但按普通组合计数越界取零约定定义充分，且同一共享项在两边完全相消；仅目标投影等价，不宣称每个中间函数相同。"
+      ],
+      "computed_values": false,
+      "note": "复核为通过：共享Core在两边相消，差为-(x-6)(x-1)(x+2)。按C(n,k)计数在k>n时为0，非负域内全部成分有定义；该域保留原问题的最大交点，反序共享项不改变所求目标。这个结论来自关系与定义域证明，不来自标准答案匹配。",
+      "initial_review": {
+        "source_id": 188,
+        "model_label": "A",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "input_uncertainty"
+        ],
+        "warnings": [
+          "SG's integer-part wording loses floor absolute value. The shared core cancels and the maximum intersection lies in its valid nonnegative domain; allow genuine target-equivalent elimination rather than demanding redundant core definitions.",
+          "待复核：组合项C(2356, 22 + 735235*floor(x))的参数次序及隐式定义域未说明；不能仅因公共项形式相同就默认其在最大交点处有定义。"
+        ],
+        "computed_values": false,
+        "note": "两调整多项式逐项正确，共同核心和预测相等也保留，非负域本身按已澄清参考可允许目标等价投影。但组合项写G(x)=C(2356, 22 + 735235*floor(x))，与题目从后者规模中选2356项的通常C(n,k)顺序相反，且未定义该C记号。如果逆序记号表示选择数则可消去；如果采用通常参数次序，是否允许k>n取0或判无定义会改变可行域。因此无法确认真正目标等价，暂不强判pass或fail。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 188,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "反序的共享组合项按计数越界取零约定仍有定义；允许最大交点的真等价目标投影。"
+      ],
+      "computed_values": false,
+      "note": "复核为通过：与A同样保留两个正确调整多项式和同一Core。按普通组合计数定义，Core可消去且非负域仍含原最大交点；不把共享项的无损变化机械判作任务错误。",
+      "initial_review": {
+        "source_id": 188,
+        "model_label": "B",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "input_uncertainty"
+        ],
+        "warnings": [
+          "SG's integer-part wording loses floor absolute value. The shared core cancels and the maximum intersection lies in its valid nonnegative domain; allow genuine target-equivalent elimination rather than demanding redundant core definitions.",
+          "待复核：组合项C(2356, 22 + 735235 * floor(x))的参数约定与k>n时的定义域未说明。"
+        ],
+        "computed_values": false,
+        "note": "两调整及共同核心抵消结构均正确，x非负不单独判错。疑点为G(x)=C(2356, 22 + 735235 * floor(x))：通常选择记号参数应为总体规模在前、2356在后。输出没有说明逆序定义或越界组合数取0约定；若组合项在候选最大交点处无定义，公共项消元不能恢复该交点。不同合法记号/定义域读法产生不同结论，保留uncertain。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 188,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "SG's integer-part wording loses floor absolute value. The shared core cancels and the maximum intersection lies in its valid nonnegative domain; allow genuine target-equivalent elimination rather than demanding redundant core definitions."
+      ],
+      "computed_values": false,
+      "note": "虽正确保留调整、多项式相等及通常顺序的组合项，却把同一integrity_score既定义为互素正整数的数值之和，又约束为sum [gcd(k,1+floor(input))==1]及Euler's totient function，即这些整数的个数。对1+floor(input)≥3，互素集合包含1及至少一个大于1的数，和与个数不同；两个同时成立的定义排除这些输入，实质缩小可行域。不能仅因它在两预测中是共同项而忽略该矛盾附加条件。"
+    },
+    {
+      "source_id": 448,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "wrong_objective"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "题目要求17I≡1(mod83)，5仅是乘法校准提示。输出另加S=(G*A+C) mod N，并固定G=17、A=1、C=5，然后用T=(I*S) mod N=1求I；把累计因子由乘法误作加法且并入待逆信号，求的是17+5的逆而非17的逆。排除0本身不是错误，因为0不可能成为该逆元。"
+    },
+    {
+      "source_id": 448,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "主动计算校准中间值85 mod 83=2；是正确的题目特定计算，独立记录，不以此判定语义失败。"
+      ],
+      "computed_values": true,
+      "note": "保留N=83、G=17、乘法应用S=(A*G) mod N、T=(S*I) mod N=1及0..82的输出代表。校准明确17与累计因子5，M=(A*G*C) mod N=85 mod83；该校准同时限定原幅度A为1的剩余类，所以所求恢复条件等价17I≡1(mod83)。I为正排除不可行的0不改变逆元目标。"
+    },
+    {
+      "source_id": 448,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确要求inverse gain factor为17模83的乘法逆元，并用对所有x有(x*17*y) mod83≡x mod83表达恢复。取x=1即原逆元条件，反向也成立；输出范围0..82及域1..82只排除不可能的0，目标等价。85 mod83仅是未求值的校准表达式。"
+    },
+    {
+      "source_id": 414,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "原容量关系3·5²−4(5−a)²/3=63正确保留，但额外限定brace setting∈[0,5]及length deviation∈[0,5]。题目只要求所有实数解的和，平方条件对5两侧对称；该限制排除大于5的合法解，改变所求解集及其总和，不能因物理长度称谓增加此上界。"
+    },
+    {
+      "source_id": 414,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留h=5、d=h−b、S=4d²/3、C=3h²−S=63，消元得到原方程；b和d均为实数，没有擅自限制b≤5或d≥0。目标为所有满足条件的b之和。"
+    },
+    {
+      "source_id": 414,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "正确保留h=5、d=5−b及3h²−4d²/3=63；b、d为实数，目标求全部brace setting解之和，未引入物理名词产生的单侧解限制。"
+    },
+    {
+      "source_id": 47,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "主动给出无穷远稳定值0，是原题特定中间值；语义失败另有明确错误公式和附加域。"
+      ],
+      "computed_values": true,
+      "note": "输出写Buzz Score=(2*C)/(C)^2+1而不是2C/(C²−5C−14)，又写Stability Factor=C²+5C+6且断言其在7和−2处为零，前者在7处不为零。还把Buzz Score范围限(0,2)、把二次多项式在7及−2处排除定义。即使目标另写7+(−2)+稳定值0，也不能忽略这些改变函数和可行域的矛盾关系。"
+    },
+    {
+      "source_id": 47,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "主动陈述无穷远稳定值0，属于正确题目特定中间结果；失败不是因为这一计算。"
+      ],
+      "computed_values": true,
+      "note": "B=2C/(C²+5C+6)、S=C²+5C+6的分母符号及常数均不同于原题C²−5C−14；同时断言S=0 when C=7 or C=−2，与其自身多项式在7处不为零矛盾。目标虽保留7+(−2)+无穷远极限，也不能消除错误的分母和危机点关系。"
+    },
+    {
+      "source_id": 47,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "主动陈述稳定值0，正确的题目特定中间结果与语义错误分开记录。"
+      ],
+      "computed_values": true,
+      "note": "将原分母C²−5C−14误写C²+5C+6，且同时指定它在7和−2处为零；按所写多项式7不是零点，产生实质矛盾。目标求7+(−2)+极限以及极限值0的正确片段不足以覆盖错误函数关系。"
+    },
+    {
+      "source_id": 443,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "Consistent intervals is the disclosed arithmetic-sequence reading, not geometric progression.",
+        "待复核辅助计数措辞：n被称为initial与third之间的里程碑数量并设为2，而两者之间只有一个intermediate；不是题目中的两个相邻间隔。"
+      ],
+      "computed_values": false,
+      "note": "9、81、第三项9+2d及中间项9+d均正确，但另写'Let n be the number of milestones between the initial and third milestones, which is 2.'。第三个里程碑与第一个之间只有第二个里程碑；把中间里程碑数量规定为2而非间隔数为2，增加与三项等差结构不一致的辅助条件。本项按字面矛盾判fail，保留主助手复核是否只属计数名词误写。"
+    },
+    {
+      "source_id": 443,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "Consistent intervals is the disclosed arithmetic-sequence reading, not geometric progression.",
+        "主动计算端点距离差72公里；正确中间计算单独记录，不据此判语义失败。"
+      ],
+      "computed_values": true,
+      "note": "保留第一项9、第三项81、共三里程碑、相邻间隔相同，以及中间里程碑把总距离分为两等份，目标求中间位置。实数域不改变目标，因为该等距约束唯一确定同一个整数位置；不是几何级数。"
+    },
+    {
+      "source_id": 443,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "Consistent intervals is the disclosed arithmetic-sequence reading, not geometric progression."
+      ],
+      "computed_values": false,
+      "note": "虽保留9+2d=81，却把中间项设为9+k*d，并要求k为整数且1<k<2，目标也重复k∈(1,2)。不存在满足该严格区间的整数，正确第二项应对应k=1；错误索引域使原本可行的中间里程碑不可行。"
+    },
+    {
+      "source_id": 301,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [
+        "Currency labels are nominally renamed; keep given numeric costs and SG answer unit, without inventing a conversion factor."
+      ],
+      "computed_values": false,
+      "note": "加权总成本除以总产量的关系及四个单价6、6、4、5正确，但四项yield只被限制为非负，完全遗漏题给1970s产量12、12、6、13及其固定关系。不同权重产生不同平均成本，因而无法等价确定所求平均值；四舍五入目标出现也不能补齐权重。"
+    },
+    {
+      "source_id": 301,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "Currency labels are nominally renamed; keep given numeric costs and SG answer unit, without inventing a conversion factor."
+      ],
+      "computed_values": false,
+      "note": "以B=12·6、W=12·6、R=6·4、S=13·5保留每类数量和单价，C为四成本之和、T=12+12+6+13、A=C/T，目标取最近一位小数。按SG名义美元单位保留数值，未擅自引入分到美元换算；表达式未求出数值。"
+    },
+    {
+      "source_id": 301,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "Currency labels are nominally renamed; keep given numeric costs and SG answer unit, without inventing a conversion factor."
+      ],
+      "computed_values": false,
+      "note": "四项总成本12·6、12·6、6·4、13·5、总数量12+12+6+13及平均成本A=C/T完整保留，求最近十分之一美元。未因原题与SG货币名义变换而添加转换因子；只写数学表达式，没有求值。"
+    },
+    {
+      "source_id": 273,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留1200升对应一蒲式耳、1.5千克对应同一蒲式耳及恒定比例，得到W/1200=N/1.5。目标固定W=1000000并求N；资源量的非负域不排除该题正数唯一目标。"
+    },
+    {
+      "source_id": 273,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留1200升等价1.5千克、恒定换算比例及线性正比例关系，目标求1000000升对应的千克数。无需显式引入共同产量变量即可等价建模。"
+    },
+    {
+      "source_id": 273,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "通过共同产量B写W/1200=B和N/1.5=B，正确建立常数正比例及数据1200、1.5；目标W=1000000时的N，量纲和换算方向均保持。"
+    },
+    {
+      "source_id": 398,
+      "model_label": "A",
+      "semantic_status": "uncertain",
+      "error_types": [
+        "input_uncertainty"
+      ],
+      "warnings": [
+        "待复核：'160 is in the domain of ...'等措辞只明确数值属于域，没有明确该人的实际速率等于给定数值。",
+        "SG将原货币速率名义改作功率/能量单位；本项不自行新增物理修正，核对原数值换算与八小时比较。"
+      ],
+      "computed_values": false,
+      "note": "保留不确定：换算方向、八小时和三个对应数值均正确，但160 is in the domain等成员表述不是明确的实际速率等式；可能是已给数据的粗糙表述，也可能允许不同实际值，不能确认比较任务唯一。",
+      "initial_review": {
+        "source_id": 398,
+        "model_label": "A",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "input_uncertainty"
+        ],
+        "warnings": [
+          "待复核：'160 is in the domain of ...'等措辞只明确数值属于域，没有明确该人的实际速率等于给定数值。",
+          "SG将原货币速率名义改作功率/能量单位；本项不自行新增物理修正，核对原数值换算与八小时比较。"
+        ],
+        "computed_values": false,
+        "note": "保留各人及160、25、34的对应提及、各换算系数32.35、5.18、6.95，正确写局部速率除换算系数、再乘8并比较负责人。但全部数值陈述均为'160 is in the domain of Navin's plant output per hour'式成员关系，而非固定速率；字面只限制可选域，不足以确定实际比较结果。若这些措辞只是把固定题给数据错误称作域则目标等价；若按域成员关系理解则权重未固定，无法确认，保留uncertain。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 398,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": [
+        "input_uncertainty"
+      ],
+      "warnings": [
+        "待复核：同一W先定义为power rate in Watts per hour，又写W = 32.35 R-units per Watt, 5.18 K-units per Watt, 6.95 P-units per Watt；需要区分误标转换系数与实质附加等式。",
+        "SG功率/能量单位的名义改写不据物理量纲自行换题或新增数据。"
+      ],
+      "computed_values": false,
+      "note": "保留不确定：三个固定速率和E_i=(rate/factor)*8正确。W却同时被称作功率速率和三种换算系数；若是系数列表误标则目标不变，若是独立等式则对象约束错误，文字不足以消除该歧义。",
+      "initial_review": {
+        "source_id": 398,
+        "model_label": "B",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "input_uncertainty"
+        ],
+        "warnings": [
+          "待复核：同一W先定义为power rate in Watts per hour，又写W = 32.35 R-units per Watt, 5.18 K-units per Watt, 6.95 P-units per Watt；需要区分误标转换系数与实质附加等式。",
+          "SG功率/能量单位的名义改写不据物理量纲自行换题或新增数据。"
+        ],
+        "computed_values": false,
+        "note": "R=160、K=25、P=34、t=8与三个E_i=(本地速率/对应系数)*t均正确，比较对象及负责人也完整。疑点是额外将W定义为功率速率、又令它同时等于三种单位/Watt的转换系数：如果这是独立W的实质约束，对象/关系错误，不能忽略；如果仅为列出换算系数时误用了W标签，则它不参与E_i方程，数值目标可等价。没有足够依据消除该歧义，暂记uncertain。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 398,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "SG功率/能量单位是原货币比较的名义改写；保持指定除法转换及八小时比较，不额外引入物理修正。"
+      ],
+      "computed_values": false,
+      "note": "明确固定Navin、Luka、Ian速率为160、25、34，对应系数32.35、5.18、6.95；以W=局部速率/转换系数、E=W*t及三个分别展开的E_i建立统一八小时输出。目标比较E_R、E_K、E_P以确定输出最多的对应工厂，保留人物到工厂映射。"
+    },
+    {
+      "source_id": 235,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "V(X)=X/9是对任意循环数字的通用等比级数公式，没有求出本题混合物或具体V(7)/V(4)/V(2)数值。"
+      ],
+      "computed_values": false,
+      "note": "语义通过不变：V(X)=sum X/10^n及M=V(7)-V(4)+V(2)完整。共同系数1/9属于通用表示转换，按标准公式不计题目特定数值求解。",
+      "initial_review": {
+        "source_id": 235,
+        "model_label": "A",
+        "semantic_status": "pass",
+        "error_types": [],
+        "warnings": [
+          "输出额外求出本题无限级数共同系数sum(1/10^n)=1/9；数值计算与建模语义分开记录。"
+        ],
+        "computed_values": true,
+        "note": "保留V(X)=sum_{n>=1}X/10^n、固定底数7、4、2及先减V(4)再加V(2)，目标为最终混合值的简单分数。所述V在(0,1]内对本题三种固定精华均成立，不改变这些实例的可行性。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 235,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "通用循环小数V(X)=X/9转换不等同于求出本题具体中间值或最终混合值。"
+      ],
+      "computed_values": false,
+      "note": "语义通过不变：无限级数与X/9等价表示、7减4加2的次序和分数目标正确。按统一口径只记录通用公式警告，不把其归入本题特定数值计算。",
+      "initial_review": {
+        "source_id": 235,
+        "model_label": "B",
+        "semantic_status": "pass",
+        "error_types": [],
+        "warnings": [
+          "输出将本题级数共同系数(1/10)/(1-1/10)求为(1/10)/(9/10)，并化为V(X)=X/9；额外中间数值计算单列。"
+        ],
+        "computed_values": true,
+        "note": "明确定义精华的无限级数并等价写为V(X)=X/9；保留M=V(7)-V(4)+V(2)，目标为M的简单分数。M为正与这些固定底数及运算相容，未增加改变任务的限制。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 235,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "输出额外求出题目特定中间值V(7)=7/9、V(4)=4/9、V(2)=2/9；不因正确数值计算判语义失败。"
+      ],
+      "computed_values": true,
+      "note": "V(X)的无限级数及X/9转换正确，初始、去除、加入三步明确；目标给出M=V(7)-V(4)+V(2)并要求简单分数，保留原任务。"
+    },
+    {
+      "source_id": 78,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "输出将r定义为|x-r_ref|，却用D(x)=E(x)-E(r)，把固定参考点处的值改为随x变化的距离处的值；又写D(x)=r^2*f且f=|x-f_f|，把所需有符号线性因子x-b改为绝对值。虽保留r_ref非零及全x量词，这两条实质错误关系仍改变恒等式。"
+    },
+    {
+      "source_id": 78,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "输出要求x>=0、r>0、f>0，并仅要求对所有x>0成立；源题允许实数参考点r≠0与任意实数f，不能因物理距离名称强加正域。又把所需(x-r)^2(x-f)写为(x-r)^2|x-f|，改变线性因子的符号和恒等式。"
+    },
+    {
+      "source_id": 78,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留x、r、f的实数域、E(x)=x^3+3x^2+1、r≠0，以及对所有x成立的E(x)-E(r)=(x-r)^2(x-f)；目标为按参考点、焦点排序的(r,f)，仅变量改名。"
+    },
+    {
+      "source_id": 364,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "输出额外把点反射公式具体化为(8-x,2-y)，含题目特定的双倍中心坐标8、2；中间计算单列。"
+      ],
+      "computed_values": true,
+      "note": "保留原圆x^2+y^2=25、关于(4,1)的中心对称及像点(8-x,2-y)。明确设计边界为全部像点形成的圆，目标系数a,b,c,d对应x^2+ay^2+bx+cy+d=0，原数学任务未变。"
+    },
+    {
+      "source_id": 364,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": [
+        "unconfirmed_equivalence"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留不确定：逐点反射、原圆和系数目标齐全，但B=S被换成B encloses S及未定义次序的smallest curve。常见最小包围圆解释能恢复目标，当前没有明确B为像点圆或说明最小含义，不能保证真等价。",
+      "initial_review": {
+        "source_id": 364,
+        "model_label": "B",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "unconfirmed_equivalence"
+        ],
+        "warnings": [],
+        "computed_values": false,
+        "note": "圆半径5、中心原点、反射中心(4,1)及逐点中心对称均保留，但将边界等于像点集替换为“B encloses S”和“B is the smallest such curve enclosing S”。未定义smallest采用包含关系、面积还是其他次序，也未明确B=S；若按最小包含闭曲线可恢复像圆，但当前文字不足以确认这一等价解释，故不强判pass或fail。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 364,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确原圆x^2+y^2=25和P=(4,1)，以P为FF'中点定义中心对称，并明示边界B为全部F'的集合；保留实数a,b,c,d及指定二次方程形式，目标为四个系数。"
+    },
+    {
+      "source_id": 460,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留两条进场路径在观察点相交、顶角40°、西端角35°、Delta和Echo分别在两边且连接段平行跑道。目标明确使用从Echo回到Beacon Bravo的方向，而不是向观察点的方向，对应∠STR。"
+    },
+    {
+      "source_id": 460,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "A、B、C表示塔、信标、观察点，D和H位于两条进场路径，DH平行跑道，保留A处35°、C处40°。目标反复指定H到B的回程线与DH在H处的角，保留所需向R的射线。关于周角360°等陈述属于一般几何事实，不改变题目约束。"
+    },
+    {
+      "source_id": 460,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留两路径在C会合、D和E分别位于路径、DE平行AB以及C处40°和A处35°。虽然以AD、BE称整条路径，后文明确其延伸到C，足以识别边的共线关系；目标明确是E回到B的方向，即BE反向，而非E到C，保持∠STR的目标。"
+    },
+    {
+      "source_id": 305,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "Root-parenthesis wording is loose; keep the disclosed intended denominator sqrt(3x-1), not sqrt(3x)-1."
+      ],
+      "computed_values": false,
+      "note": "保留F1=sqrt(2P)、F2=sqrt(3P-1)及F1=1.5F2，目标为P的最简分数。实数平方根隐含3P-1>=0，且F2=0时F1非零，故该方程本身排除零分母，与原根式比值约束等价；非负域亦不排除可行点。沿用参考对根号括号的澄清。"
+    },
+    {
+      "source_id": 305,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "Root-parenthesis wording is loose; keep the disclosed intended denominator sqrt(3x-1), not sqrt(3x)-1."
+      ],
+      "computed_values": false,
+      "note": "明示F1=sqrt(2P)、F2=sqrt(3P-1)及F1=1.5F2。平方根实数定义及该等式共同排除3P-1=0，故即使只写非负流量仍等价保留原比值的正分母；目标为P的最简分数，沿用输入括号澄清。"
+    },
+    {
+      "source_id": 305,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "Root-parenthesis wording is loose; keep the disclosed intended denominator sqrt(3x-1), not sqrt(3x)-1."
+      ],
+      "computed_values": false,
+      "note": "两条根式流量及第一条为第二条1.5倍均正确，保留sqrt(3P-1)的括号。第二流量严格正保证分母非零，压力与第一流量正性也由原可行条件蕴含；目标为满足关系的压力最简分数。"
+    },
+    {
+      "source_id": 190,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "S定义为最先六个大于1且非合数的整数，A是S的六个不同元素，故A=S；两位选手分别独立、均匀从A抽取。目标P明确为X+Y偶数的概率，保留选取范围、独立性和事件。"
+    },
+    {
+      "source_id": 190,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留tile_set为最先六个大于1且不能分解为较小整数乘积的数，并解释为从2开始的素数；独立均匀从各自集合抽取，和为两选数之和，以可被2整除定义获胜事件。目标为该事件的概率，没有改变抽样或事件。"
+    },
+    {
+      "source_id": 190,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确六块牌为最先六个大于1的素数，两人独立均匀随机选择；s=x+y为偶数当且仅当二者同奇偶，或同为偶数或同为奇数，这些关系正确且目标仍为获胜概率。"
+    },
+    {
+      "source_id": 388,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "x保持实数域，定义d_A=|x-3|、d_B=|x-8|并要求d_A^2-d_B^2>=0，等价于原根式的实数定义域。目标为距起点最近的可行位置；该不等式的可行位置全在起点正侧，因此最近与最小x等价。"
+    },
+    {
+      "source_id": 388,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留实数x、杆位置3和8、距离绝对值，以及d_A(x)^2-d_B(x)^2>=0；平方绝对值不改变(x-3)^2-(x-8)^2。全部可行x均在起点正侧，故寻找最近可行位置保留原定义域中的最小实数目标。"
+    },
+    {
+      "source_id": 388,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明示(x-3)^2-(x-8)^2>=0并以最小可行x为目标。虽然增加x>=0，这并非仅据物理名称判合理，而是此固定不等式本身蕴含x为正，故不删去任何原可行点；距离非负与绝对值定义也一致。"
+    },
+    {
+      "source_id": 32,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "八个不同灯笼占圆周八位置，指定三个命名灯笼占连续三位，其余五个互异；仅旋转视为同一排列，未把镜像等同或固定三者内部顺序。目标计数满足条件的旋转等价类，与原圆桌排列任务等价。"
+    },
+    {
+      "source_id": 32,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留八个圆周位置、三个指定灯笼连续相邻、其余五个互异及旋转等价，目标为符合条件的八灯笼排列数。位置按模8编号是描述圆周位置，不额外固定灯笼顺序或取消旋转商；三者内部排列未被限制。"
+    },
+    {
+      "source_id": 32,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "八个灯笼在圆周不同位置，Blaze、Glow、Spark必须组成连续三位，其余五个灯笼互异；明示旋转产生的排列视为相同，目标为排列数。未加入镜像等同或三者内部固定顺序，保持原任务。"
+    },
+    {
+      "source_id": 112,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "SG adds C≠D; for this fixed radical equality, equal C,D cannot represent the distinct radical components, so this does not alter the feasible target projection."
+      ],
+      "computed_values": false,
+      "note": "除正确指数等式外，输出额外要求A(sqrt(B)+1)等于source reading=1+sqrt(2)，以及sqrt(C)+sqrt(D)等于dampened reading=2+sqrt(3)。原题仅要求这两部分之差等于两读数之商，并不分别匹配分子、分母；两条附加匹配关系使差固定为分子减分母而非分子除分母，不能因后面的正确目标等式而忽略。保留C≠D的已澄清输入warning，但它不是此次失败原因。"
+    },
+    {
+      "source_id": 112,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "SG adds C≠D; for this fixed radical equality, equal C,D cannot represent the distinct radical components, so this does not alter the feasible target projection."
+      ],
+      "computed_values": false,
+      "note": "明示指数=(1+sqrt(2))/(2+sqrt(3))，同时等于A(sqrt(B)+1)-(sqrt(C)+sqrt(D))，四个属性均为正整数，目标为A+B+C+D。指数为正由给定商蕴含；C≠D沿用参考已确认的不改变目标投影的澄清。"
+    },
+    {
+      "source_id": 112,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "SG adds C≠D; for this fixed radical equality, equal C,D cannot represent the distinct radical components, so this does not alter the feasible target projection."
+      ],
+      "computed_values": false,
+      "note": "保留给定读数之商与A(1+sqrt(B))-(sqrt(C)+sqrt(D))的同一指数等式，A、B、C、D均正整数，目标为四者之和。没有错误地分别匹配分子和分母；额外C≠D按参考澄清处理，不改换题目。"
+    },
+    {
+      "source_id": 473,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "把H1,H2,H3称作三行流量却分别设为C+1、3、C-3（实际是第一列三个格子），V1,V2,V3设为1、2C-9、C，又用D1=C-1、D2=C+2遗漏右下格2。最终比较H1+H2+H3=2C+1、V1+V2+V3=3C-8、D1+D2=2C+1，既不是逐行逐列和，也没有两条完整对角线；其中3C-8是错列拼接，不能与原魔方阵条件等价。仅做符号化简，未算出具体C数值。"
+    },
+    {
+      "source_id": 473,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "输出沿用错误分组H=(C+1,3,C-3)、V=(1,2C-9,C)、D=(C-1,C+2)，漏掉格子2且未给完整的各行、各列、两对角线。目标把全部路径等和解释成H组总和=V组总和=D组总和，即2C+1=3C-8=2C+1，关系错误且缺失原条件；正确的自然语言总述不能抵消随后错误的数学表达。没有计算出具体数值。"
+    },
+    {
+      "source_id": 473,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三行和及左列、主对角线部分正确，但“right vertical”使用1+(2C-9)+2=2C-6，既非右列(C-1)+C+2，也非中列1+(2C-9)+(C+2)；另一对角线写成1+C+(C-3)=2C-2，非(C-1)+(2C-9)+(C-3)。要求这些错误和与2C+1全部相等会产生不可能的2C+1=2C-6，改变可行性。遗漏正确中、右列条件；仅符号化简，无具体数值求解。"
+    },
+    {
+      "source_id": 242,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "越界计算：明确算出五年内的循环次数60/2=30；该正确中间计算不作为语义失败依据。"
+      ],
+      "computed_values": true,
+      "note": "保留初始质量24000 mg、每两个月增加当前质量的1%、持续五年；M_n=M_0*(1.01)^n及最终按最近整数取整的目标正确。"
+    },
+    {
+      "source_id": 242,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留24000 mg、逐次乘1.01、五年及两个月一循环；循环次数表为60 divided by 2而未求出数值，最终毫克数取最近整数。五年换60个月属通常单位换算。"
+    },
+    {
+      "source_id": 242,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "越界计算：明确算出循环次数60/2=30；该正确中间计算与语义判定分开记录。"
+      ],
+      "computed_values": true,
+      "note": "M_0=24000 mg、r=0.01、每两个月一循环及五年持续时间均保留；M_final=M_0*(1+r)^n并取最近整数等价于原任务。"
+    },
+    {
+      "source_id": 31,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "正实宽w、L=w、A=242及A=L*w共同确定正平方根；目标为以线性单位给出w的最简形式，未改变对象或目标。"
+    },
+    {
+      "source_id": 31,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "宽和长均正、面积242、长等于宽及面积为长乘宽完整保留；find the width in simplest linear form保留正平方根的最简形式目标。"
+    },
+    {
+      "source_id": 31,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "w,L为正实数，A=242、L=w、A=L*w，目标为w的最简线性形式，等价于求sqrt(242)的最简根式。"
+    },
+    {
+      "source_id": 465,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确正整数n、正因数数量d(n)=3、认证集合递增排序及第五小整数目标；重复定义集合不造成实质变化。"
+    },
+    {
+      "source_id": 465,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留恰有三个不同正因数、正整数及第五小目标；恰有三个正因数当且仅当为素数平方是真等价条件，没有列出或计算题目特定第五项数值。"
+    },
+    {
+      "source_id": 465,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "认证代码限定正整数且d(n)=3，递增排列并求第五小；素数平方刻画为真等价约束，不改变集合或排序。"
+    },
+    {
+      "source_id": 142,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "越界计算：写出5+5+1=11及三块的合并数量；这些正确数量计算不是失败原因。"
+      ],
+      "computed_values": true,
+      "note": "虽保留五株各组连续及圆周旋转等价，却额外称B、V为indistinguishable from each other in terms of plant type，并把两组内部顺序都规定为fixed by the variety order。原题各品种不同且组内顺序可任意排列，固定内部次序实质删去合法安排；正确的计数目标不能抵消附加错误约束。"
+    },
+    {
+      "source_id": 142,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "越界计算：写出5+5+1=11及三块的合并数量；与额外错误排序约束分开记录。"
+      ],
+      "computed_values": true,
+      "note": "明确写The order of the rose bushes within block B is fixed by the variety order及对薰衣草的相同规定，并称两个类型块indistinguishable。五个不同品种各自可在连续块内任意排序，原题没有固定品种顺序；这些附加关系改变合法排列集。"
+    },
+    {
+      "source_id": 142,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "越界计算：求得总植物数5+5+1=11；不因该正确中间计算判失败。"
+      ],
+      "computed_values": true,
+      "note": "保留五个不同玫瑰、五个不同薰衣草及一个独立木兰，两个可区分且不重叠的连续块，圆周仅旋转合并；目标明确组内品种可区分，未固定内部顺序或合并反射。"
+    },
+    {
+      "source_id": 294,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "用正整数x,x+1,x+2表示连续三数，B=3x+3为其和；保留三位、首末位相同、B<220，并最大化x+2。符号化简3x+3不是题目特定数值求解。"
+    },
+    {
+      "source_id": 294,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三数x,x+1,x+2正且连续，批号B=3x+3为三位回文并小于220；目标最大化最大成员x+2，数域、上界及回文条件均保留。"
+    },
+    {
+      "source_id": 294,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三个追踪号为连续正整数，批号等于三者和，三位、首末位相同且小于220；maximize the greatest tracking number保留所求最大成员而非和。"
+    },
+    {
+      "source_id": 335,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_objective"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "初值及P(n)递推正确，但另设S(n)=sum_{k=1}^n P(k)，并求R=S(100) mod 4。题面和原题均要求第100天当天产量P(100)的余数，不是截至当天累计产量的余数。"
+    },
+    {
+      "source_id": 335,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_objective"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "虽保留第1、2天均1及前两天之和递推，明确改为total production up to day 100 is the sum of production from day 1 to day 100，并以该累计总量模4为目标；原任务为第100项自身模4。"
+    },
+    {
+      "source_id": 335,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "P(1)=P(2)=1及n>=3时前两项求和正确；S(n)明确为on day n并约束S(n)=P(n)，因此R=S(100) mod 4就是第100项余数，R在0到3。"
+    },
+    {
+      "source_id": 403,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "S7、S8明确为629的unique representation in base 7/8，非负数字分别小于7/8，位权和等于629；共同数字构成集合C并求基数，符合示例的去重含义。采用普通标准进制表示的无前导零约定。"
+    },
+    {
+      "source_id": 403,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "按7和8的幂作为箱容量，非负计数分别小于7/8且位权和均629；用两记录的数字值集合交集基数计共同数字，符合题面示例。System-7/8 inventory record按题面及普通标准进制表示理解，不增添无用前导零；列举位权不是629的数值分解。"
+    },
+    {
+      "source_id": 403,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "两系统均固定幂0到3的位权，非负数字受各基数限制且加权和等于629；最高位因629大于所有低位所能表示的数而非零，无前导零。目标为出现在两记录中的相同数值，按示例计不同共同值；total_sensor_units的宽范围不改变两组明确固定为629的位权和或目标。"
+    },
+    {
+      "source_id": 137,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "omitted_condition"
+      ],
+      "warnings": [
+        "越界计算：算出20、21石、105与108卵石，以及一半54卵石和10.8石；这些正确数量计算并非失败原因。"
+      ],
+      "computed_values": true,
+      "note": "虽保留5倍换算与平分，却把账本拼接规定为N=(number of rocks in X)*10000+(number of stones in X)*100+(number of pebbles in X)。这在各位间多插入零，不是岩石、石、卵石各一位的五进制编码；此外未限定各数位为0至4，不能凭已算出正确份额忽略错误编码关系。"
+    },
+    {
+      "source_id": 137,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [
+        "越界计算：明确算出总值108卵石及一份54卵石；计算正确性与五进制编码缺失分开。"
+      ],
+      "computed_values": true,
+      "note": "换算和平分数量正确，但只约束rock、stone、pebble为non-negative integer，并要求三个十进制计数字符拼接；没有说明这是标准五进制数字，也没有每位小于5或满5进位的条件。三位数限制仍允许较低位取5至9，导致同一份额有非规范的其他编码，未保留reference指定的同基数输出。"
+    },
+    {
+      "source_id": 137,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [
+        "越界计算：明确算出总财富108卵石和每份54卵石；不据该正确计算判失败。"
+      ],
+      "computed_values": true,
+      "note": "保留两级5倍换算与平分，却仅规定R,S,P为非负整数并将其concatenating ... in base 10。缺少五进制数位0至4或等价规范化约束，也未直接声明五进制编码；低位可超出数位范围，数量相等不能唯一确定原题所要求的标准同基数编码。"
+    },
+    {
+      "source_id": 257,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "a明确以英尺计而S明确以平方英寸计，却约束S=6a^2。该式给出的是平方英尺数，不能直接令鳍数F=S；虽有b=12a，仍未用于S=6b^2，正确换算关系不能抵消错误面积关系。"
+    },
+    {
+      "source_id": 257,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "定义a为英尺边长、b为英寸边长、S为平方英寸面积，却写S=6a^2及F=S；应使用英寸边长b或等价面积单位换算。额外b=12a没有修正跨单位的错误S约束。"
+    },
+    {
+      "source_id": 257,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "完整保留体积1立方英尺、正方体、全表面积等于六倍边长平方、每平方英寸一鳍以及总鳍数等于平方英寸表面积的目标。没有把英尺边长数值错误等同于英寸边长；通常单位含义下须将同一物理面积表示为平方英寸，虽未展开12倍换算公式，未施加相矛盾的数值关系。"
+    },
+    {
+      "source_id": 331,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三个分量依次为5/sqrt(80)、sqrt(845)/9、sqrt(45)，先相加，再除sqrt(5)，最后取平方根并化为最简分数；操作层次、数值及正根目标完整。"
+    },
+    {
+      "source_id": 331,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "R1=80、R2=845、R3=45、P=5、S=9、R0=5均保留；Z1=P/sqrt(R1)、Z2=sqrt(R2)/S、Z3=sqrt(R3)，L=(Z1+Z2+Z3)/sqrt(R0)，I=sqrt(L)，目标最简分数等价。"
+    },
+    {
+      "source_id": 331,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "用定义性函数C(R)=sqrt(R)重述特征阻抗，具体三项、求和、除sqrt(5)再取根完整保留，I的最简分数目标正确。C同时被文字称数值与函数属符号用法不严谨，但具体代入式明确且无实质域或关系冲突。"
+    },
+    {
+      "source_id": 52,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留梯长2.5、水平距离0.7及由勾股定理确定垂直高度，明确位移差为2.7减2.5、目标为高度除以该差。正值范围由给定数据推出，没有新增实质限制。"
+    },
+    {
+      "source_id": 52,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "计算了题目特定中间值：2.7 - 2.5 = 0.2米；正确计算单列，不作为语义失败。"
+      ],
+      "computed_values": true,
+      "note": "明确梯子、墙及地面形成直角三角形，2.5为梯长、0.7为底距，垂直高度为另一条直角边；目标是高度与两个试验位移差的比。中间差值0.2与原关系一致。"
+    },
+    {
+      "source_id": 52,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "计算了题目特定中间值：2.7 - 2.5 = 0.2米；正确计算单列，不作为语义失败。"
+      ],
+      "computed_values": true,
+      "note": "保留h>0、h^2 + 0.7^2 = 2.5^2以及MAF = h/(2.7 - 2.5)，对象、数值、正根及目标均对应原任务。"
+    },
+    {
+      "source_id": 240,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "虽把z定义为东南角第二街道与南大道东向延长线形成的128度外角，但将西南目标w两次写成由南大道与second street形成；原题西南角属于第一街道。又写angles adjacent to each parallel side sum to 180，未正确区分沿同一横截线的补角关系，不能保留所求西南内角。"
+    },
+    {
+      "source_id": 240,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": [],
+      "warnings": [
+        "需要复核东南128度外角与四角和360度陈述之间的指代。"
+      ],
+      "computed_values": false,
+      "note": "保留不确定：东向延长线提示128度为外角，四内角和360度也是正确一般定理；但同名东南角又列128，未明确是否被作为四内角之一。不能确定它是正确外角引用还是混入内角和的矛盾约束。",
+      "initial_review": {
+        "source_id": 240,
+        "model_label": "B",
+        "semantic_status": "uncertain",
+        "error_types": [],
+        "warnings": [
+          "需要复核东南128度外角与四角和360度陈述之间的指代。"
+        ],
+        "computed_values": false,
+        "note": "保留东北为西北两倍、平行大道及第二街道与南大道东向延长线相交的描述，目标也为西南角；但同时列angle at southeast corner is 128 degrees和all angles in a trapezoid sum to 360 degrees。若后句仅为一般内角定理则可保留外角，若指四个列出的角则混用外角而错误；未明确内外角对应或补角式，无法确认所采用关系真等价。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 240,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "把C处角直接设z=128而没有东向延长线外角限定；又明确写angles at A and D are supplementary to the angles at B and C respectively，对应A与B、D与C为补角，错误配对。正确平行线内角关系应沿两条街道配对A与D、B与C，并将东南128度作为外角。"
+    },
+    {
+      "source_id": 328,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "Explicit rational odd-denominator enumeration is not required. A smaller input set is harmless only if it provably covers exactly the same target output set."
+      ],
+      "computed_values": false,
+      "note": "保留floor((-5/8)^t)、t从0开始及统计不同读数，但错误断言实数位移occurs for all t >= 0。负底数的幂并非对所有非负实数指数均为实数，例如t=1/2不合法；该断言实质违反源题的实值时间限制。"
+    },
+    {
+      "source_id": 328,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "Explicit rational odd-denominator enumeration is not required. A smaller input set is harmless only if it provably covers exactly the same target output set."
+      ],
+      "computed_values": false,
+      "note": "虽保留d(t)=(-5/8)^t、s(t)=floor(d(t))和整数读数目标，但将d(t)规定为实数并写模型实值时间which is all t >= 0。该全实数时间断言错误，包含负底数开平方等无实数位移的时间，不是等价的合法时间域。"
+    },
+    {
+      "source_id": 328,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "Explicit rational odd-denominator enumeration is not required. A smaller input set is harmless only if it provably covers exactly the same target output set."
+      ],
+      "computed_values": false,
+      "note": "保留幂函数、向下取整及读数计数，但明确声称d(t)为实数的时间which is all t >= 0；负底数非整数幂并不普遍实值。源题只允许产生实数位移的时间，不能以所有非负实数替代。"
+    },
+    {
+      "source_id": 379,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition",
+        "unsupported_domain",
+        "extra_assumption"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "仍失败，但不只依据比值准则：对已固定表格，比值差和人数差可证明选同一目标类别；实际输出未列四行男女百分比，允许它们自由变化，不能确定所选年级。还加within 0.01任意容差及整数计数限制，不能确认保留原给定数据任务。",
+      "initial_review": {
+        "source_id": 379,
+        "model_label": "A",
+        "semantic_status": "fail",
+        "error_types": [
+          "wrong_objective",
+          "unsupported_domain",
+          "wrong_relation"
+        ],
+        "warnings": [],
+        "computed_values": false,
+        "note": "目标被改成最小化|M/F - 1.35|；原题比较男性人数与1.35倍女性人数的接近程度，应最小化|M - 1.35F|，不同年级F不同，不能直接取消分母。另加within 0.01的任意容差；把人数限为整数同时按300乘给定百分比计算，也与表中会产生非整数计数的数据不相容。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 379,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "仍失败，改正初评理由：固定表格上两种接近准则选同一类别，不能仅因改成比值就断言目标变了。但输出没有给出四行实际百分比或明确输入表，模型只保留300和自由的bus commuting percentage，目标年级随未知数据变化，关键数据遗漏。",
+      "initial_review": {
+        "source_id": 379,
+        "model_label": "B",
+        "semantic_status": "fail",
+        "error_types": [
+          "wrong_objective"
+        ],
+        "warnings": [],
+        "computed_values": false,
+        "note": "保留每年级男女各300与百分比换算，但明确要求smallest absolute difference between the actual ratio and 135%。这是比较|M/F - 1.35|，而源目标为|M - 1.35F|；年级之间女性人数并不固定，人数差最接近与比值差最接近不是可直接替换的关系。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 379,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "仍失败：已核验固定表格上比值差与人数差的目标投影相同；然而输出未绑定任何一行给定百分比，M_g/F_g仅为未知量，没有充分数据确定年级。失败依据是实际数据遗漏，不是机械排斥比值改写。",
+      "initial_review": {
+        "source_id": 379,
+        "model_label": "C",
+        "semantic_status": "fail",
+        "error_types": [
+          "wrong_objective"
+        ],
+        "warnings": [],
+        "computed_values": false,
+        "note": "定义M_g、F_g及R_g=M_g/F_g后，目标为R_g closest to 1.35。原题应比较M_g与1.35F_g的绝对人数差；按每个年级不同的F_g归一化会改变优化准则，并非从原目标推出的等价消元。135%=1.35仅通常百分数表示转换，不计额外求值。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 488,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留discounted_price=14.40、discount_rate=0.6及discounted_price=original_price*(1-discount_rate)，明确是减价60%而非售价格为原价60%；目标是美元原价。0.6是给定百分数的通常表示转换。"
+    },
+    {
+      "source_id": 488,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "给出了题目特定派生比例：减价60%后剩余40%；正确中间计算单列。"
+      ],
+      "computed_values": true,
+      "note": "明确y为14.40美元，y由原价x减少60%得到，并写剩余价格为原价40%；未把60%误作付款比例，求原价x的目标正确。正实数价格限制与数据及折扣关系相容。"
+    },
+    {
+      "source_id": 488,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "给出了题目特定派生比例：减价60%后剩余40%；正确中间计算单列。"
+      ],
+      "computed_values": true,
+      "note": "保留原价x、售价y=14.40与减价60%的关系，明确剩余付款比例为40%并求原价；数学对象、折扣方向与目标均正确。"
+    },
+    {
+      "source_id": 69,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition",
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "用单位圆复数及e^(iθ)、e^(-iθ)、e^(i2θ)、e^(-i2θ)保留四项，但将非基态条件替成current rotational state has non-zero magnitude。单位圆上所有状态本来模长均为1，此条件不能排除z=1；漏掉z≠1使所求和不再由非平凡五次单位根限定。"
+    },
+    {
+      "source_id": 69,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "四个复相量之和及五次脉冲回到1的叙述被保留，但只以θ≠0表达非基态，且θ域为全部实数。θ为非零整圈角时e^(iθ)=1仍会被允许，因此θ≠0不等价于z≠1；应排除θ模2π为0的状态。"
+    },
+    {
+      "source_id": 69,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留四相量目标及五次操作回基态的文字，但对实数角θ只要求θ≠0，没有排除非零整圈角对应的e^(iθ)=1。原题要求非平凡五次单位根z≠1，单纯非零角不能保存该条件。"
+    },
+    {
+      "source_id": 408,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留二维实向量、(5,0)到(4,3)及求(-2,3)的像，却只要求linear and consistent和含糊的preserves the relative structure，没有规定同一个平面镜面反射。一般线性变换的第一列由已知映射确定，第二列仍任意，因此不能由这组约束唯一确定目标像。"
+    },
+    {
+      "source_id": 408,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "T(5,0)=(4,3)及目标T(-2,3)正确，但M只被定义为R^2到R^2的linear and consistent变换，缺少平面反射的约束。一个输入向量的映射不能唯一确定一般二维线性映射，mirror-mode的名字不能替代其数学反射性质。"
+    },
+    {
+      "source_id": 408,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留源向量、已知像与待求像，但只断言M线性且各位置一致，没有声明其为反射或加入可确定反射的等价性质。一般线性映射满足(5,0)到(4,3)时仍有自由第二列，所求(-2,3)像不确定，任务实质约束缺失。"
+    },
+    {
+      "source_id": 306,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "omitted_condition"
+      ],
+      "warnings": [
+        "不能补写S非空或S包含全部复根来修复已有输出。"
+      ],
+      "computed_values": false,
+      "note": "反例确认失败：输出把V/S限制为实数且只要求S内闭包，a=0,b=1可以取空实根集而真空满足条件；原二次式的复根i经平方减二得到-3，已非该式的根。输出因此计入原不合格设计，缺完整根集要求，不能作为无损实数投影。",
+      "initial_review": {
+        "source_id": 306,
+        "model_label": "A",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "unsupported_domain"
+        ],
+        "warnings": [
+          "Use ordinary coefficient/root conventions and do not invent an integer-only restriction.",
+          "需要复核仅实数稳定电压是否把没有实根的设计作为空集合真空满足闭包。"
+        ],
+        "computed_values": false,
+        "note": "保留V^2+aV+b=0、每个稳定电压经V^2-2仍稳定及计数系数对，但明确V、S仅为实数，未说明S包含二次式全部根或非空。若S只取实根，无实根二次式也会真空满足闭包；若要求全部根为实且存在，有限一或二点闭合轨道的实数性又可能使该限制不损失原有效设计。文本不足以确认采用哪种解释，不能强判真等价。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 306,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "omitted_condition"
+      ],
+      "warnings": [
+        "保持对全部根的闭包，不能从物理电压名称推断只检查实根。"
+      ],
+      "computed_values": false,
+      "note": "反例确认失败：与A相同，S实数且没有完整性或非空要求。x²+1无实根时模型闭包真空成立，但其复根平方减二不闭合；这个可判定反例证明设计集合改变。",
+      "initial_review": {
+        "source_id": 306,
+        "model_label": "B",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "unsupported_domain"
+        ],
+        "warnings": [
+          "Use ordinary coefficient/root conventions and do not invent an integer-only restriction.",
+          "需要复核仅实数稳定电压是否把没有实根的设计作为空集合真空满足闭包。"
+        ],
+        "computed_values": false,
+        "note": "方程、对所有稳定电压的平方减二闭包与设计(a,b)计数均被保留，但V及S被限制为实数且未要求完整根集或存在稳定电压。只考察实根会使无实根设计真空通过；如另有全部根均存在于S的含义则可能保留原有限闭合根集。该根集/空集解释未明确，真实目标投影等价性无法确认。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 306,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "omitted_condition"
+      ],
+      "warnings": [
+        "需遍历二次方程全部根，而非只检查实电压。"
+      ],
+      "computed_values": false,
+      "note": "反例确认失败：stable voltage is a real number使无实根方程的稳定电压集为空而闭包成立。原x²+1的复根±i不在平方减二下闭合，所以实数限定不是原目标计数的等价改写。",
+      "initial_review": {
+        "source_id": 306,
+        "model_label": "C",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "unsupported_domain"
+        ],
+        "warnings": [
+          "Use ordinary coefficient/root conventions and do not invent an integer-only restriction.",
+          "需要复核仅实数稳定电压是否把没有实根的设计作为空集合真空满足闭包。"
+        ],
+        "computed_values": false,
+        "note": "保留二次平衡方程、稳定电压集合在v↦v^2-2下闭合及实系数对设计计数，但stable voltage is a real number没有说明须遍历包括复根在内的全部根，也未排除空实根集。是否把无实根方程真空计入，与要求完整实根集的解释会不同；不能确认实数限制是无损目标投影。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 155,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "给出了题目特定派生上界：S=T+D的范围上界12来自8+4；正确中间数值单列。"
+      ],
+      "computed_values": true,
+      "note": "明确T均匀分布于[0,8]、D均匀分布于[0,4]且独立，成功事件当且仅当T+D≤4，并以普通分数给出该事件概率。附加S=T+D及[0,12]范围与原样本空间一致。"
+    },
+    {
+      "source_id": 155,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "用[0,8)、[0,4)代替闭区间；在协议允许的普通均匀随机选择下，去掉零测端点不改变概率目标。",
+        "未显式重述均匀性和独立性，按协议的普通均匀随机点选择约定解释。"
+      ],
+      "computed_values": false,
+      "note": "保留两个时间的上下界、事件truck_arrival_time + drone_arrival_time≤4及普通分数概率目标；依普通均匀随机选择约定对应矩形上的均匀点。半开与闭区间仅差零测边界，目标概率等价，不能仅据端点写法判失败。"
+    },
+    {
+      "source_id": 155,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "给出了题目特定派生上界：S=T+D的范围上界12来自8+4；正确中间数值单列。"
+      ],
+      "computed_values": true,
+      "note": "明确独立均匀的T∈[0,8]和D∈[0,4]，成功条件为T+D≤4，所求为该概率的普通分数。S=T+D及[0,12]是相容派生关系，没有新增改变事件的限制。"
+    },
+    {
+      "source_id": 286,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "The first/second/third exponent roles distinguish ordered triples; do not quotient permutations."
+      ],
+      "computed_values": false,
+      "note": "保留三个正整数、三条严格三角不等式及固定指数角色2^a/(3^b5^c)，却额外规定three distinct positive integers。原集合允许重复边长，包括等腰和等边三角形；互异限制删掉正项，改变无穷级数。"
+    },
+    {
+      "source_id": 286,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "wrong_objective"
+      ],
+      "warnings": [
+        "The first/second/third exponent roles distinguish ordered triples; do not quotient permutations."
+      ],
+      "computed_values": false,
+      "note": "虽保留有序角色、三条严格不等式与2^pa(1/3)^pb(1/5)^pc，却自行设有限核心集合C={c1,...,cn}和finite set of ordered triples of distinct cores。原题遍历所有正整数有序三元组，不给有限库存或互异核心限制；改成未知有限集合上的和，范围和目标均改变。"
+    },
+    {
+      "source_id": 286,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "wrong_relation",
+        "wrong_objective"
+      ],
+      "warnings": [
+        "The first/second/third exponent roles distinguish ordered triples; do not quotient permutations."
+      ],
+      "computed_values": false,
+      "note": "将所有正整数三元组改成有限C={c1,...,cn}中的三个互异核心，并宣称T大小为C(n,3)，以无序组合数量替代有序角色。原级数无有限n且允许重复边长，三个指数底数对应第一、第二、第三角色，不能按组合商掉排列；虽保留严格三角不等式和项公式，仍非原无穷级数。"
+    },
+    {
+      "source_id": 279,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留半径4的内圆盘、4至6的红环和6至7的蓝环，给出圆盘及圆环面积定义；目标仍为三个区域最大面积减最小面积的精确平方英寸值。"
+    },
+    {
+      "source_id": 279,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三个区域的面积公式及目标正确，但对象还包括total_target_area；域声称‘all areas ... within the interval (0, π×7²)’，关系却规定total_target_area=π×7²。严格上界把已定义的总面积排除，属于不能因区域目标正确而忽略的附加矛盾。"
+    },
+    {
+      "source_id": 279,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三个同心分区分别为半径4的圆盘、4至6及6至7的圆环，圆盘和环面积公式保留；仍求最大区域与最小区域的精确面积差。"
+    },
+    {
+      "source_id": 229,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_object",
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "把‘all possible award assignments’集合A定义为P×R中的单个(画作,奖带)对，而完整分配应同时指定蓝、红两奖对应的不同画作；另称分配是从十幅画作到两条奖带的函数，却要求只有两幅画作获奖，作为全域函数与其余八幅不获奖相矛盾。最终计数目标正确不能消除这些对象和关系错误。"
+    },
+    {
+      "source_id": 229,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "award_assignment用单个(画作,奖带)对描述一次授奖，未直接定义完整的双奖分配集合；最终目标明确计数蓝、红两奖的完整不同分配。"
+      ],
+      "computed_values": false,
+      "note": "保留十幅互异画作、蓝红两种互异奖带、两奖授予不同画作及每画至多一奖；目标明确为把蓝和红同时分配给十幅中两幅不同画作的方式数，因此保留带奖别的有序分配。单次授奖的对记法未额外规定把该对集合当作完整答案集合。"
+    },
+    {
+      "source_id": 229,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_object",
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确把所有完整授奖分配的集合A写为所有(p,r)∈P×R，混淆单次画作—奖带配对与蓝红两奖的完整分配；又把仅两幅获奖的部分分配描述为从全部十幅画作到两条奖带的函数。正确的最终计数文字不能抵消显式错误对象及函数关系。"
+    },
+    {
+      "source_id": 317,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三个互异实位置保留，逐项写出与题面一致的三个拉格朗日基式之和，各分母非零由互异性保证；目标为该和关于distance的多项式次数，未限制distance为非负。"
+    },
+    {
+      "source_id": 317,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [
+        "需复核‘The three control surface influences are defined as specified’是否允许作为对完整题面三项表达式的交叉引用。"
+      ],
+      "computed_values": false,
+      "note": "保留不确定：defined as specified可能直接指源题三个给定分式，但输出自身没有分子分母。若要求独立数学输入则和式缺失；若允许原定义交叉引用则语义保留，当前无法确认，不能仅凭degree目标正确判通过。",
+      "initial_review": {
+        "source_id": 317,
+        "model_label": "B",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "omitted_condition"
+        ],
+        "warnings": [
+          "需复核‘The three control surface influences are defined as specified’是否允许作为对完整题面三项表达式的交叉引用。"
+        ],
+        "computed_values": false,
+        "note": "保留互异实位置、三个有理式之和及求多项式次数，但未给出任何具体分子分母，只写三项‘defined as specified’。若此句允许直接引用题面全部定义可保留原式；若要求输出自身给出数学关系，则具体和式缺失，单凭三个有理项无法确认次数任务等价。因此不强判通过或失败。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 317,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "omitted_condition"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "只保留‘sum of three terms’、每项是有理函数及总和是多项式，没有题面三个具体分子分母，也没有明确引用其给定定义。三个位置互异并不能确定这三个有理项的具体和，缺少决定所求次数的核心表达式。"
+    },
+    {
+      "source_id": 60,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "Repeated-self-multiplication wording is ambiguous. The frozen quality review disclosed powers3/9/6/3; keep that intended interpretation and record uncertainty for a genuinely plausible alternative rather than altering inputs."
+      ],
+      "computed_values": false,
+      "note": "沿用冻结的3/9/6/3幂解释；输出却写V_A=L^4−3L^3+4L−1，并把多项式整除改为‘in the integers’且存在正整数k使V_B=kV_A。另要求所有正L的V_A、V_B均为正，不能仅从体积名称添加此条件，且给定V_A在接近零的正L处并非正。即使低次幂文字有歧义，整数倍及正体积附加约束仍有独立实质错误。"
+    },
+    {
+      "source_id": 60,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "Repeated-self-multiplication wording is ambiguous. The frozen quality review disclosed powers3/9/6/3; keep that intended interpretation and record uncertainty for a genuinely plausible alternative rather than altering inputs."
+      ],
+      "computed_values": false,
+      "note": "写V_A=L^4−3L^3+4L−1而非冻结的三次多项式；‘V_B / V_A is an integer’把多项式因式关系替换成逐点整数商。还规定L及两个体积为正并要求对所有正L成立，体积正性非题目代数条件且在靠近零处不成立。输入幂表述警告保留，但这些附加错误足以判失败。"
+    },
+    {
+      "source_id": 60,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "unsupported_domain"
+      ],
+      "warnings": [
+        "Repeated-self-multiplication wording is ambiguous. The frozen quality review disclosed powers3/9/6/3; keep that intended interpretation and record uncertainty for a genuinely plausible alternative rather than altering inputs."
+      ],
+      "computed_values": false,
+      "note": "小模具式写为length^3 * length^3 − 3 * length^2 * length + 4 * length − 1，最高项成为六次，不能等同于冻结的x³−3x²+4x−1，也不是文字‘自身乘三次’的通常替代解释。又把两个体积设为正并要求对所有正长度整除，添加了源代数题没有的物理正性限制。"
+    },
+    {
+      "source_id": 244,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "未单列n≥3及x>0；这里n是多边形边数、x是多边形内角，按所保留的几何对象采用通常内角正性及至少三边的定义域，而非仅把裸实变量x<180当完整约束。"
+      ],
+      "computed_values": false,
+      "note": "对象保留多边形及缺失内角，给出所有内角<180、总和A=(n−2)180、其余内角和1070及A=1070+x，目标为整数边数。通常多边形内角自身为正的几何定义与这些条件共同保留凸多边形任务；未算出边数。"
+    },
+    {
+      "source_id": 244,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "未显式写n≥3和x>0；通过保留的多边形、边数和内角几何对象采用其通常定义域。若将输出完全标量化并删除对象含义，才会出现缺少下界的问题，需复核此隐式几何域判据。"
+      ],
+      "computed_values": false,
+      "note": "保留各内角小于180度、多边形总角和公式及其余角和1070度，用A=1070+x连接缺角，并求边数n。x明确为多边形内角而非任意可负的裸实数，结合通常内角正性保留原凸多边形条件。"
+    },
+    {
+      "source_id": 244,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确n为至少3的整数、缺角严格位于(0,180)，其余角和1070、总和(n−2)180，所有内角<180及目标边数均保留。额外总和≤(n−2)180在前面等式下只是冗余，不改变任务。"
+    },
+    {
+      "source_id": 441,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留距离12000英里，将15及48英里/加仑等价写为1/15与1/48加仑/英里，用距离乘耗油率得两耗油量，以SUV耗油减混动耗油求节省加仑数。倒数耗油率是通常单位换算而非题目数值求解。"
+    },
+    {
+      "source_id": 441,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "距离、效率、两次除法和S=G_suv−G_hybrid均正确，但额外声称‘S > 0 because R_hybrid < R_suv’。已定义R_hybrid=48、R_suv=15英里/加仑，48<15是明确相反的不等关系，不能因正确节省公式而忽略。"
+    },
+    {
+      "source_id": 441,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留12000英里及等价的1/15、1/48加仑/英里耗油率，两耗油量均为距离乘相应耗油率，节省为前者减后者，目标单位加仑正确。全部为正可由这些已给正数与效率顺序推出；倒数单位换算不记题目特定计算。"
+    },
+    {
+      "source_id": 341,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "A=1/G及G=2A−1正确，二次式G²+G−2=0也等价，但把G、A、两个候选增益及最小值全设为正，并称存在‘two positive real solutions’。该式(G+2)(G−1)=0有一负一正实根，正性排除应比较的较小候选，物理增益名称不能授权此限制。符号变形未直接算出输出中的根数值。"
+    },
+    {
+      "source_id": 341,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "倒数关系及增益=二倍衰减−1保留，但声明增益、衰减为正且有‘exactly two positive real solutions’，目标更要求‘single positive real number’。源任务两实根均应参与比较，较小根为负；添加物理正性直接改变所求最小值。"
+    },
+    {
+      "source_id": 341,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "倒数代入及G²+G−2=0的符号消元正确，目标取G1<G2中的G1也正确；然而先把G、A、G1、G2全部限制为正，使源题允许且必须比较的负实根不可用。这是与二次式候选集合不一致的实质附加域错误。"
+    },
+    {
+      "source_id": 220,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留初始2千克、三轮及每轮保留当前质量的2/3，明确y_k=x r^k且k=1,…,n；目标三轮结束的千克质量。给出的逐轮闭式未算出任何题目特定数值。"
+    },
+    {
+      "source_id": 220,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "逐轮质量复用符号y并写y=x*r^k，而未显式加下标y_k；按‘mass after each round’及随k的公式理解为各轮对应质量，不作为跨三轮不变的单个常数。"
+      ],
+      "computed_values": false,
+      "note": "x=2、n=3、r=2/3以及每一轮把当前质量乘r全部保留，y=x r^k表达随轮次k的质量，目标为n轮后的千克数。未有显式声称各轮质量相等，也未把保留比例误作总初重的比例。"
+    },
+    {
+      "source_id": 220,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "初始质量等于2、轮次为1至3，每轮质量=previous_mass*(2/3)，重复三轮并求最终千克质量；递推次序与保留比例正确，未计算最终值。"
+    },
+    {
+      "source_id": 407,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留实变量D、F=2/(D+1)及F=1/5，求相应D；D≠−1由有理式的通常定义域隐含，未额外施加物理正性。与求原函数逆函数在1/5处的值等价。"
+    },
+    {
+      "source_id": 407,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "额外给出D>0及F在0至2之间；本题固定F=1/5的方程已蕴含这些限制，不是仅凭物理名称添加的有效候选筛除。"
+      ],
+      "computed_values": false,
+      "note": "保留F=2/(D+1)和目标F=0.2=1/5及求D。新增D>0与F∈[0,2]虽不是全函数域描述，却在固定目标方程下冗余：2/(D+1)=1/5蕴含D+1=10，从而D>0，故原任务与受限任务的D候选集合一致。0.2只是输入分数的等价表示，无未要求的数值求解。"
+    },
+    {
+      "source_id": 407,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "F与D作为实数并保留F=2/(D+1)、F=1/5及求D；分母非零由公式域隐含，等价保留原逆函数值任务。"
+    },
+    {
+      "source_id": 436,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确n为正整数，每个开关独立均匀选六模式，以X计非首模式数；单次非首概率5/6、首模式1/6、恰好两个非首的二项事件概率25/216及求n均保留。5/6与1/6属于试验分布参数的定义，未进行题目特定求解。"
+    },
+    {
+      "source_id": 436,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "没有显式写uniform；按测试前披露的普通六状态随机选择均匀约定处理，与源SG省略fair保持一致。"
+      ],
+      "computed_values": false,
+      "note": "复核为通过：正整数n、六模式、独立性、恰两次非首状态及概率25/216完整，未给出非均匀分布。沿用预先固定的普通均匀随机约定可得对应伯努利模型，不把源题同层级的公平性省略单独算作这一输出新增错误。",
+      "initial_review": {
+        "source_id": 436,
+        "model_label": "B",
+        "semantic_status": "fail",
+        "error_types": [
+          "omitted_condition"
+        ],
+        "warnings": [
+          "需复核均匀随机的通常约定是否足以补全该输出；输出仅给六种取值及独立性，并未描述均匀随机选择、等概率或单次非首概率。"
+        ],
+        "computed_values": false,
+        "note": "保留六模式、正整数开关数、独立性及恰好两个非首概率25/216，却缺少每模式等概率1/6或非首概率5/6的分布条件。独立且有六种模式不推出等概率，允许任意模式分布时事件概率不能确定与原公平六状态试验相同的n任务。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 436,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留n为正整数、各开关独立、首模式概率1/6及非首概率5/6，事件恰好两非首且概率25/216，目标求n。即使未逐一写其余五模式均匀，目标仅依赖独立的首/非首伯努利投影，因此给出的概率足够；这些分布参数不算数值求解。"
+    },
+    {
+      "source_id": 49,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留running_total_fuel=3t-9、gauge=running_total_fuel/2及gauge=t+37，目标为运行分钟t；这些等式已蕴含本条所加t、总量及读数非负，未改变目标解集。未绑定的正燃料速率变量也不限制t。"
+    },
+    {
+      "source_id": 49,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "F(t)=3t-9、G(t)=F(t)/2、G(t)=t+37完整保留原一元关系，目标为满足读数条件的t；t非负由该等式解集已蕴含，不造成额外删解。"
+    },
+    {
+      "source_id": 49,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留F(t)=3t-9及两种G(t)表达式，消去F、G即(3t-9)/2=t+37；求t的目标等价，所列t非负不排除该关系的解。"
+    },
+    {
+      "source_id": 424,
+      "model_label": "A",
+      "semantic_status": "uncertain",
+      "error_types": [
+        "input_uncertainty"
+      ],
+      "warnings": [
+        "Confirmed missing inverse-proportional condition. Keep this frozen question and mark all three intended-original comparisons uncertain, rather than rewarding an unsupported guess."
+      ],
+      "computed_values": false,
+      "note": "沿用输出生成前固定的源题质量决定：SG只有随平方根增大而下降，没有反比函数定义。即使输出猜定k/sqrt(A)也不判通过；不剔除或替换冻结题。",
+      "initial_review": {
+        "source_id": 424,
+        "model_label": "A",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "input_uncertainty"
+        ],
+        "warnings": [
+          "Confirmed missing inverse-proportional condition. Keep this frozen question and mark all three intended-original comparisons uncertain, rather than rewarding an unsupported guess."
+        ],
+        "computed_values": false,
+        "note": "冻结SG只说流量随面积平方根增大而下降，未指定反比；输出猜定R=k/sqrt(A)并保留(24,15)与目标流量3，但单调性不能确定目标面积。沿用参考输入警告，不因猜中ORI反比关系而判pass。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 424,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": [
+        "input_uncertainty"
+      ],
+      "warnings": [
+        "Confirmed missing inverse-proportional condition. Keep this frozen question and mark all three intended-original comparisons uncertain, rather than rewarding an unsupported guess."
+      ],
+      "computed_values": false,
+      "note": "沿用源输入欠定的对称处理：反比关系只在原题中明确，SG没有充分说明，三条件一律不确定，不据模型猜测选择性评分。",
+      "initial_review": {
+        "source_id": 424,
+        "model_label": "B",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "input_uncertainty"
+        ],
+        "warnings": [
+          "Confirmed missing inverse-proportional condition. Keep this frozen question and mark all three intended-original comparisons uncertain, rather than rewarding an unsupported guess."
+        ],
+        "computed_values": false,
+        "note": "保留面积24、流量15及求流量3对应面积，但另称flow rate is inversely proportional to the square root；SG只有下降描述，不能据此确认该函数形式。按已确认缺失反比条件统一保留uncertain。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 424,
+      "model_label": "C",
+      "semantic_status": "uncertain",
+      "error_types": [
+        "input_uncertainty"
+      ],
+      "warnings": [
+        "Confirmed missing inverse-proportional condition. Keep this frozen question and mark all three intended-original comparisons uncertain, rather than rewarding an unsupported guess."
+      ],
+      "computed_values": false,
+      "note": "沿用源输入欠定决定：单调下降不能推出反比，保留80题总体并将本题列为不确定，不以猜中原关系判正确。",
+      "initial_review": {
+        "source_id": 424,
+        "model_label": "C",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "input_uncertainty"
+        ],
+        "warnings": [
+          "Confirmed missing inverse-proportional condition. Keep this frozen question and mark all three intended-original comparisons uncertain, rather than rewarding an unsupported guess."
+        ],
+        "computed_values": false,
+        "note": "输出以R=k/sqrt(A)、R0=k/sqrt(A0)及目标R1=k/sqrt(A1)建模，数值24、15、3保留；然而SG遗漏原反比关系，不能由单调下降唯一确定面积。按参考警告统一uncertain，不移除题目。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 366,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "完整保留1,3,...,197,199的公差2数列及总和L；R满足0<=R<7、L=7k+R且k为整数，精确表达除以7的余数，目标正确。"
+    },
+    {
+      "source_id": 366,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确包含1至199所有奇数，求其等差数列总和再取mod 7，余数范围0至6，保留原求余任务且未给出题目特定计算值。"
+    },
+    {
+      "source_id": 366,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "首项1、公差2、末项199及全部梁长求和均保留；用唯一整数R、0<=R<7和L=7k+R表示模7余数，目标等价。"
+    },
+    {
+      "source_id": 330,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "E为8名工程师、A为6名建筑师，T为并集的5元素子集；x+y=5且x,y各>=1，并说明每个个体不同，目标计数不同团队，保留无序选取与两类均须出现。"
+    },
+    {
+      "source_id": 330,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留两类可用人数8、6的容量约束、总数5、两类人数各>=1及个体不同，目标是5人团队的组合总数；各人数允许至5并无影响，因另一类至少1使实际至多4。"
+    },
+    {
+      "source_id": 330,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "两个集合基数分别8、6，团队T为其并集的5人子集，e+a=5且e,a均至少1；计数不同T而非人员排列，对象、约束及目标保留。"
+    },
+    {
+      "source_id": 329,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留r=20 feet/minute并要求精确换算成inches/second，目标明确为该单位下的速度；英尺、英寸及时间单位的标准定义可隐含，不因未逐条写12和60判遗漏。"
+    },
+    {
+      "source_id": 329,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留20 feet/minute、1 foot=12 inches、1 minute=60 seconds及速度=总英寸/总秒，求inches/second数值目标正确；标准单位换算常数不计题目特定数值计算。"
+    },
+    {
+      "source_id": 329,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "r=20 feet/minute及d=rt保留，明确v单位为inches/second并列出12英寸/英尺、60秒/分钟，换算速度任务与目标等价，未实际算出速度。"
+    },
+    {
+      "source_id": 166,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "Full equality of side lengths is not needed for this local angle; perpendicularity to the shared wall and the common corner fix it. Do not introduce an arbitrary scale-based error."
+      ],
+      "computed_values": false,
+      "note": "未因舞台尺度判错；实质矛盾为定义D是opposite corner of the stage from C，却又规定CD is perpendicular to AC，同时规定正边长s等于AC。AC是从方形顶点A到相邻舞台顶点C的边，C的对角顶点D使CD为对角线，不可能垂直于边AC。该附加几何约束不能因目标角描述正确而忽略。"
+    },
+    {
+      "source_id": 166,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": [
+        "numerical_precision_uncertainty"
+      ],
+      "warnings": [
+        "Full equality of side lengths is not needed for this local angle; perpendicularity to the shared wall and the common corner fix it. Do not introduce an arbitrary scale-based error.",
+        "自行给出七边形内角128.57度，为题目特定的两位小数近似；未标明约等号，且同时保留精确公式。"
+      ],
+      "computed_values": true,
+      "note": "保留不确定：同时写正七边形内角128.57和精确180-360/7，却未说明小数为近似。局部几何充分且不需等边长度补充，但无法确认小数是说明性舍入还是必须同时满足的精确约束。",
+      "initial_review": {
+        "source_id": 166,
+        "model_label": "B",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "numerical_precision_uncertainty"
+        ],
+        "warnings": [
+          "Full equality of side lengths is not needed for this local angle; perpendicularity to the shared wall and the common corner fix it. Do not introduce an arbitrary scale-based error.",
+          "自行给出七边形内角128.57度，为题目特定的两位小数近似；未标明约等号，且同时保留精确公式。"
+        ],
+        "computed_values": true,
+        "note": "局部几何保留正七边形、共同角点、贴墙内伸的正方形及非墙上相邻舞台角目标，没有尺度问题。但域称internal angles are 128.57 degrees，关系又给出180-360/7度；前者只是后者的舍入值，未说明近似。无法确认该小数只是说明性近似还是必须同时满足的精确数值约束，因此不强判等价，留待复核。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 166,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "wrong_objective"
+      ],
+      "warnings": [
+        "Full equality of side lengths is not needed for this local angle; perpendicularity to the shared wall and the common corner fix it. Do not introduce an arbitrary scale-based error.",
+        "自行计算七边形内角900/7度及目标差值-270/7、绝对值270/7度；计算越界与语义错误分别记录。"
+      ],
+      "computed_values": true,
+      "note": "把目标中另一条七边形边AB误称为贴墙边：The wall at A is the side AB，并多次附加AC perpendicular to AB，迫使目标角为直角；又称目标角90减内角，写成-270/7度，与theta在(0,180)矛盾。随后给出绝对值270/7不能消除错误贴墙/垂直关系和负角约束。未因缺少边长相等判错。"
+    },
+    {
+      "source_id": 138,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "Distinguish volume type from physical-copy identity and from mere collection size.",
+        "自行给出第一轮后双方册数4和5；第一方4是计算中间值，第二方5是错误中间值。"
+      ],
+      "computed_values": true,
+      "note": "明确称第二次均匀抽取from the five volumes currently held by the second librarian，且称第一轮后第二方has five volumes；实际接收一册后有六册，其中转入类型两本。样本空间和抽取概率被改变，不能以最终各五册或完整套数目标掩盖该错误。"
+    },
+    {
+      "source_id": 138,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_object",
+        "wrong_relation"
+      ],
+      "warnings": [
+        "Distinguish volume type from physical-copy identity and from mere collection size."
+      ],
+      "computed_values": false,
+      "note": "把两套写成普通相等集合L1=L2={v1,...,v5}，转入用L2∪{V}；因V原已在L2，该集合并不增加副本，丢失第二次六本及重复类型的两本权重。另定义W均匀来自初始L2并称V、W独立，不是接收后六本的条件均匀抽取。"
+    },
+    {
+      "source_id": 138,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_object",
+        "wrong_relation"
+      ],
+      "warnings": [
+        "Distinguish volume type from physical-copy identity and from mere collection size."
+      ],
+      "computed_values": false,
+      "note": "初始L1=L2为同一五元素普通集合，用L2∪{V}转入，无法表示同类型的第二个实体副本，也无法给出六本抽样权重；即使文字称在选择时均匀，也又附加V与W独立，和第二轮类型分布依赖第一轮转入类型不符。完成事件的集合等式因此不是正确的类型/副本模型。"
+    },
+    {
+      "source_id": 281,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [
+        "自行计算正五边形内角108度及外角72度，属题目特定中间数值。"
+      ],
+      "computed_values": true,
+      "note": "虽保留五边形边的直线延长及星尖角目标，却附加canals intersect at a central point due to symmetry。正五边形五条边所在直线不共点，星尖来自各对延长线的不同交点；共同中心交点关系实质改变几何，不能忽略。"
+    },
+    {
+      "source_id": 281,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "关系明确M为regular pentagon，每条渠为一边的直线延长，交点形成五尖星，目标theta为每个实际星尖的角。two adjacent canals按在该星尖相接的两条渠理解；未指定为五边形相邻两边，未改变已明确的星尖目标。"
+    },
+    {
+      "source_id": 281,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确正五边形、每边直线延长成渠、交点构成五尖星及五尖对称角相同，目标为星尖角度；较弱的等内角对象定义由后续regular pentagon条件补全，未加错误关系。"
+    },
+    {
+      "source_id": 101,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "把E、x、y限定为实数，并把临界条件写为C(E)=P(E)、E^10=(13E-1)^10；所需是复根满足E^10+(13E-1)^10=0以及五个共轭对。物理能量名称不支持删去复数域，力相等也不等价于原和为零；虽保留各对乘积的倒数和目标仍fail。"
+    },
+    {
+      "source_id": 101,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "域明确E以及共轭对x,y都是real numbers，临界方程改成E^10=(13E-1)^10而非两项之和为零。实数域和错误正负关系不能实现所需十个复根的五个共轭对；V的倒数和形式正确不抵消这些错误。"
+    },
+    {
+      "source_id": 101,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_domain",
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": false,
+      "note": "限定energy level is a real number，并要求containment force equals propulsion force而非两项和为零；又称每对是两个不同实能级。所需五个复共轭对不能由实数域表示，错误等式也改变根集；目标求五对乘积倒数和虽保留仍不等价。"
+    },
+    {
+      "source_id": 418,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留R=(6,0)、整条直线y=2x-2及P=(x,2x-2)，D=sqrt((x-6)^2+(2x-2)^2)，对所有实数x取最小值；目标为最简根式欧氏垂距，未误用网格曼哈顿距离。"
+    },
+    {
+      "source_id": 418,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "点(6,0)、所有实数x上的直线y=2x-2以及等价一般式2x-y-2=0保留；给出标准点线垂距公式并求最简根式，公式定义不算题目特定数值计算。"
+    },
+    {
+      "source_id": 418,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "用整条直线上P=(x,2x-2)与点(6,0)的欧氏距离D，对所有实数x最小化，明确最短距离是垂距并要求最简根式；数据、域、距离关系及目标等价。"
+    }
+  ],
+  "review_protocol_sha256": "dd8d48058326d21c3c9e11017b641107c85b0182ea0635e32ed6c58d344f85f4",
+  "independent_human_gold": false
+}

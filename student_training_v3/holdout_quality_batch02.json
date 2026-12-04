@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "protocol_sha256": "868b6aa52eaa262418b3b26c734c5e7260b980839d4a53909b46688f6e8c4036",
+  "batch": 2,
+  "student_outputs_used": false,
+  "final_answers_used": false,
+  "samples": [
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#75",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 75,
+      "id": 75,
+      "decision": "uncertain",
+      "reason": "原题的437人与234人分别拥有四种物品中的恰好两种、恰好三种。SG先单列全员餐饮和三个additional facilities，随后写exactly two of these services及use three；these services的范围可能是三个额外服务，也可能是全部四项，且后一处没有明确exactly。无法唯一确认保留了对四项的两条恰好计数量词，不自行替SG补定范围。",
+      "required": [
+        "总体U有900人，D=U，|G|=195，|P|=367，|L|=562。",
+        "以D、G、P、L四项计数，恰好参加两项的人数为437，恰好参加三项的人数为234。",
+        "所求为|D∩G∩P∩L|。"
+      ],
+      "target": "参加全部四项的人数"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#76",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 76,
+      "id": 76,
+      "decision": "uncertain",
+      "reason": "塔的外接圆半径13和等距控制亭到三边距离6对应原题几何数据。但SG说控制亭到Aurora的电缆与the cable to the sculpture垂直，没有明确后一条电缆从控制亭还是Aurora出发；这分别对应IA⊥IO或IA⊥AO。原题明确IA⊥OI，SG的端点归属无法唯一确认，因此不补写直角关系。",
+      "required": [
+        "A、B、C为非共线三点，O是其外接圆圆心，外接圆半径为13。",
+        "I为三角形内心，到三边的距离均为6。",
+        "IA⊥OI，所求为AB·AC。"
+      ],
+      "target": "两条相邻塔间距离的乘积AB·AC"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#77",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 77,
+      "id": 77,
+      "decision": "accept",
+      "reason": "Arlo、Bella、Calyx三个有名称的组对应有序变量a、b、c；SG明确nonnegative integer、总数300以及六项交叉多项式等于6000000，逐项与原题一致。计数对象仍是给三个指定组分配数量的方式，没有改成无序三元组。",
+      "required": [
+        "(a,b,c)∈Z_{≥0}³，三个坐标分别对应三个指定组。",
+        "a+b+c=300。",
+        "a²b+a²c+b²a+b²c+c²a+c²b=6000000。"
+      ],
+      "target": "满足两条件的有序非负整数三元组数量"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#78",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 78,
+      "id": 78,
+      "decision": "uncertain",
+      "reason": "控制枢纽、传感器、摄像头的位置和臂长1均对应原题；但SG先把三点三角形称作primary operating zone的triangular boundary，再要求臂entirely within the workspace。workspace既可能指开头的整个直角区域，也可能指该三角形。原题允许整个第一象限的单位线段，限制到三角形会改变线段族；SG不能唯一确定空间范围，故不自行选择一种解释。",
+      "required": [
+        "O=(0,0)，A=(1/2,0)，B=(0,√3/2)。",
+        "F包含第一象限中全部长为1且P在非负x轴、Q在非负y轴的线段PQ，不限于三角形OAB内部。",
+        "C∈AB且C≠A、B，包含C的F中线段只有AB；OC²=p/q为正既约分数。"
+      ],
+      "target": "OC²的既约分数分子与分母之和"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#79",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 79,
+      "id": 79,
+      "decision": "reject",
+      "reason": "原题只要求生成元ω≠1；乘积中的ω^k取k=0至12，必须包含ω^0=1。SG却要求13个传感器各对应distinct 13th root of unity并excluding the default direction。十三次单位根中排除默认方向1仅剩12个，不能给13个传感器分配13个不同根；且与前文第一个传感器对齐参考方向冲突，明确改变了根集条件。",
+      "required": [
+        "ω^13=1且ω≠1。",
+        "乘积P=∏_{k=0}^{12}(2−2ω^k+ω^{2k})，其中k=0的根为1，不能排除。",
+        "求P除以1000的整数余数。"
+      ],
+      "target": "指定十三项乘积模1000的余数"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#80",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 80,
+      "id": 80,
+      "decision": "accept",
+      "reason": "SG逐项保留整数进制从2起、正楼层数在该进制恰有两位、两位数字之和等于十进制数值的平方根以及严格多于十个。81在13进制的示例也与原题一致；目标仍为符合计数阈值的最小整数进制。",
+      "required": [
+        "b∈Z且b≥2；两位表示n=ub+v，其中1≤u≤b−1，0≤v≤b−1且u、v为整数。",
+        "u+v=√n。",
+        "所求为使符合条件的正整数n数量严格大于10的最小b。"
+      ],
+      "target": "符合条件的最小整数进制b"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#81",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 81,
+      "id": 81,
+      "decision": "reject",
+      "reason": "原题允许矩形顶点是十二边形边或对角线的交点，只要求每条矩形边落在一条边或对角线上。SG却把平台说成formed by connecting four towers，新增四个顶点必须是四座塔的限制；虽附了原asy代码，正文对平台对象的限制并不等价，图不能取消新增条件。",
+      "required": [
+        "固定正十二边形的12个顶点及其所有边、对角线构成可用线段。",
+        "矩形位于十二边形内部，每条矩形边均包含于某一边或对角线；矩形顶点不限于十二边形顶点。",
+        "按几何位置计数不同矩形。"
+      ],
+      "target": "所有满足边覆盖条件的矩形数量"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#82",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 82,
+      "id": 82,
+      "decision": "reject",
+      "reason": "原题要求列表的每项都是positive integers且中位数为positive integer。SG只说样本硬度为whole number、中位数为whole number，没有排除0，明确遗漏严格正整数域；材料硬度的物理名称不能补回原题的正性。总和30、唯一众数9和中位数不在列表中的条件虽保留，域仍不等价。",
+      "required": [
+        "有限列表的每项x_j∈Z_{>0}，且Σx_j=30。",
+        "9的出现次数严格多于其他任一值，是唯一众数。",
+        "列表中位数为正整数且不等于任一列表项；所求为Σx_j²。"
+      ],
+      "target": "列表所有项的平方和"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#83",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 83,
+      "id": 83,
+      "decision": "accept",
+      "reason": "六格各放0至9一个数字、两行从左至右读数之和999、三列从上至下读数之和99均一致。虽SG称3-digit及2-digit codes，但其明确有效示例008和09并按8和9计值，因此没有新增禁止前导零的数学条件；目标仍是固定六格的数字赋值数。",
+      "required": [
+        "固定2×3网格中的六个变量a、b、c、d、e、f均属于{0,…,9}，允许前导零。",
+        "(100a+10b+c)+(100d+10e+f)=999。",
+        "(10a+d)+(10b+e)+(10c+f)=99。"
+      ],
+      "target": "满足两条读数和条件的六格赋值数量"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#84",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 84,
+      "id": 84,
+      "decision": "accept",
+      "reason": "三个效率量明确为正值，三条以2为底的对数关系分别为1/2、1/3、1/4，分子分母对应原题x、y、z完全一致。SG对目标操作也完整保留四次、三次、二次幂的乘积、以2为底对数、绝对值及既约分数分子分母之和；不额外限制效率小于1。",
+      "required": [
+        "x、y、z为正实数。",
+        "log₂(x/(yz))=1/2，log₂(y/(xz))=1/3，log₂(z/(xy))=1/4。",
+        "|log₂(x⁴y³z²)|=m/n，其中m、n为互素正整数。"
+      ],
+      "target": "目标绝对对数值的既约分数m+n"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#85",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 85,
+      "id": 85,
+      "decision": "reject",
+      "reason": "SG保留六条道路等长、三对对边平行和AB、CD、EF所在直线构成三边200、240、300的三角形，但没有原题的convex条件。围绕枢纽的closed loop本身不保证六边形凸，物理布局名称不能代替凸性；因此遗漏决定允许几何配置的必要条件。",
+      "required": [
+        "ABCDEF按顶点顺序组成凸六边形，六边等长。",
+        "AB∥DE，BC∥EF，CD∥FA。",
+        "AB、CD、EF的所在直线围成三角形，其三边长度为200、240、300。"
+      ],
+      "target": "凸等边六边形的公共边长"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#86",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 86,
+      "id": 86,
+      "decision": "accept",
+      "reason": "批准ID集合A为正整数集合，Bob列出正整数非空集合且最大元素属于A，列出的不同集合总数2024，目标为A中ID之和，与原题一致。SG最终明确称document sets而非有序或可重复序列；存在最大正整数也使每个集合自动有限，不需补入额外边界。",
+      "required": [
+        "A⊆Z_{>0}；Bob的对象是非空有限集合B⊆Z_{>0}，不计顺序或重复。",
+        "B合法当且仅当max(B)∈A，全部合法B共有2024个。",
+        "所求为Σ_{a∈A}a。"
+      ],
+      "target": "批准集合A的元素和"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#87",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 87,
+      "id": 87,
+      "decision": "accept",
+      "reason": "SG保留最大的四位数、任意单个数字替换为1后均可被7整除的全称条件。把千位和剩余三位分别存储，正是除以1000的商和余数的等价目标投影；没有把条件改成存在某位替换即可，也没有要求替换前原数整除7。",
+      "required": [
+        "N为四位正整数，并在符合条件的数中取最大。",
+        "对十进制千、百、十、个位的每一个位置，将该位替换为1所得整数均满足模7为0。",
+        "N=1000Q+R，0≤R<1000；Q为千位数字，R为剩余三位的数值。"
+      ],
+      "target": "千位数值与剩余三位数值之和Q+R"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#88",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 88,
+      "id": 88,
+      "decision": "uncertain",
+      "reason": "冻结ori_question本身两次均写T rests on the outside of S且externally tangent，分别命名r_i和r_o，却未给出区分两次配置的条件。SG也把两次都放在球外，仅新增flipped及different orientation，不能明确给出两个不同接触圆的数学配置。圆半径3、轴距6、球半径11虽保留，不能借常见题本或图意自行把一次改成球内相切；该冻结源问题按uncertain保留。",
+      "required": [
+        "T由半径3的圆绕其所在平面内、距圆心6的轴旋转所得，S为半径11的球面。",
+        "原题两个配置均写T在S外且与S外切于圆，分别记圆半径r_i、r_o；文本缺少区别这两个配置的必要关系。",
+        "目标写作r_i−r_o=m/n，其中m、n为互素正整数，需两个接触半径的归属自足可定。"
+      ],
+      "target": "两接触圆半径差的既约分数分子分母之和"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#89",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 89,
+      "id": 89,
+      "decision": "reject",
+      "reason": "原题明确25枚白片彼此indistinguishable、25枚黑片彼此indistinguishable。SG只有25个each style，未说明同款原型不可区分；25 identical修饰的是booths，不是prototypes。按具体原型身份排列或只按两种样式的网格状态计数会有不同对象，遗漏不可区分条件使计数不自足。每格至多一个、同行同列同色及不可再添一个的极大性均保留。",
+      "required": [
+        "固定5×5网格，每色各有25个同色不可区分的对象；每格为空、白或黑且至多一个。",
+        "每行及每列的非空格均同色。",
+        "向任一空格添加任一颜色的一个对象都会违反前两条限制；按网格状态计数。"
+      ],
+      "target": "满足行列同色且不可再添对象的网格状态数量"
+    }
+  ]
+}

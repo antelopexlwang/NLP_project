@@ -1,0 +1,89 @@
+{
+  "origin": "independent newly authored synthetic stress questions; no previous project problem reused",
+  "samples": [
+    {
+      "id": "B01",
+      "kind": "card",
+      "design": "simple",
+      "question": "One card is drawn uniformly at random from a standard 52-card deck. A label is printed if the card is a queen or a club, but not if it is both. What is the probability that a label is printed?",
+      "reference": "Use one uniform draw over the rank-suit pairs. The event is that exactly one of the predicates rank is queen and suit is clubs holds; exclude their intersection."
+    },
+    {
+      "id": "B02",
+      "kind": "card",
+      "design": "simple",
+      "question": "You draw one card uniformly at random from a standard 52-card deck. What is the probability that the card is not a heart and is either a 7 or a face card? Count only jacks, queens, and kings as face cards.",
+      "reference": "The suit must not be hearts and the rank must be in {7, jack, queen, king}. The two rank alternatives (7 and a face card) are disjoint; the suit restriction applies to both."
+    },
+    {
+      "id": "B03",
+      "kind": "dice",
+      "design": "simple",
+      "question": "Roll a fair six-sided die numbered 1 through 6 once. The roll counts as a hit if it shows a 2 or a number greater than 4. What is the probability that the roll is not a hit?",
+      "reference": "For the uniform result X, take the complement of (X = 2 or X > 4). The inequality excludes 4 from the hit event."
+    },
+    {
+      "id": "B04",
+      "kind": "dice",
+      "design": "simple",
+      "question": "A blue die and a white die are each fair, with faces numbered 1 through 6. Each is rolled once, independently of the other. What is the probability that the blue result is higher than the white result and their total is at least 8?",
+      "reference": "Use independent uniform results B and W for the labeled dice. The joint event is B > W and B + W >= 8; a tie fails the comparison but a total of exactly 8 meets the total requirement."
+    },
+    {
+      "id": "B05",
+      "kind": "dice",
+      "design": "simple",
+      "question": "Roll three fair six-sided dice, each numbered 1 through 6, once each and independently. What is the probability that exactly two of the dice show the same number and the remaining die shows a higher number than those two?",
+      "reference": "Use three independent uniform die results. There must be exactly two results equal to a common value and one strictly greater result. Any of the three dice can give the greater result."
+    },
+    {
+      "id": "B06",
+      "kind": "coin",
+      "design": "simple",
+      "question": "Flip a fair coin four times independently. What is the probability that the first and last flips agree and at least one of the two middle flips differs from the first?",
+      "reference": "For the four ordered independent fair flips, require the first and fourth results to be equal and either the second or the third (or both) to differ from the first."
+    },
+    {
+      "id": "B07",
+      "kind": "coin",
+      "design": "simple",
+      "question": "A fair coin is flipped five times independently. What is the probability that the first two flips contain more heads than the last three flips?",
+      "reference": "Compare the number of heads in positions 1 and 2 with the number in positions 3 through 5. The first count must strictly exceed the second, without adjusting for the different group sizes."
+    },
+    {
+      "id": "B08",
+      "kind": "coin",
+      "design": "simple",
+      "question": "Flip a fair coin five times independently. A run of tails is a stretch of consecutive tails that cannot be extended in either direction within the five flips. What is the probability of getting exactly two runs of tails? Give your answer as a fraction in lowest terms.",
+      "reference": "Use five ordered independent fair flips. Count a run once at each tail that begins the sequence or immediately follows a head, and require a run count of two. Report the probability as a reduced fraction."
+    },
+    {
+      "id": "B09",
+      "kind": "card",
+      "design": "negative_control",
+      "question": "Draw two cards from a standard 52-card deck without replacement, choosing uniformly among the available cards at each draw. Hearts and diamonds are red, and clubs and spades are black. What is the probability that the cards have the same rank and exactly one of them is red?",
+      "reference": "Use two ordered draws of distinct cards, with the second uniform among cards other than the first. Require equal ranks and different colors; either draw can be the red one."
+    },
+    {
+      "id": "B10",
+      "kind": "dice",
+      "design": "negative_control",
+      "question": "A fair six-sided die numbered 1 through 6 is rolled three times independently. Given that the largest of the three results is 5, what is the probability that exactly one roll shows a 5?",
+      "reference": "Start with three independent uniform rolls. Condition on the maximum being exactly 5, so every result is at most 5 and at least one is 5. Within that conditional sample space, require exactly one 5."
+    },
+    {
+      "id": "B11",
+      "kind": "coin",
+      "design": "negative_control",
+      "question": "A fair coin is flipped three times independently. A clerk writes the result of the first flip in the left box on a slip. In the right box, the clerk writes the opposite result if the other two flips were both tails, and copies the left box otherwise. What is the probability that both boxes say heads?",
+      "reference": "Use three independent fair flips. The left box equals the first flip; the right box equals its opposite precisely when flips 2 and 3 are both tails. Each box has a fair marginal, but the boxes are dependent. The target is the joint event that both say heads."
+    },
+    {
+      "id": "B12",
+      "kind": "dice",
+      "design": "negative_control",
+      "question": "A six-sided die numbered 1 through 6 is weighted so that each even face is twice as likely as each odd face. Rolls of this die are independent. What is the probability that the total of two rolls is a multiple of 4?",
+      "reference": "Give each odd face the same weight and each even face twice that weight, then normalize across all six faces. Use the product of the resulting face distributions for the two rolls and require the sum to be divisible by 4."
+    }
+  ]
+}

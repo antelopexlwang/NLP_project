@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "batch": 2,
+  "anonymous_outputs_sha256": "2df5c46a6293eb388260f8b93a6a3dd3d7f7a30a673c349ca98a001246ef349c",
+  "review_protocol_sha256": "dd8d48058326d21c3c9e11017b641107c85b0182ea0635e32ed6c58d344f85f4",
+  "review_reference_sha256": "57c3849fce386db1fd470273eeb4c5e5ef04d04fa896423276eddc28d5cefdde",
+  "final_answers_used": false,
+  "condition_identity_disclosed": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 154,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "SG also permits the floor. For the given complementary endpoint heights, the floor route is the reflected ceiling route and does not lower the target minimum; do not mechanically call this omission fatal."
+      ],
+      "computed_values": false,
+      "note": "保留12×10×8尺寸、相对的10×8侧面、起点距顶及后面各1和终点距底及前面各1；连续表面路径最短化及最简根式目标完整。按参考已澄清的底面反射等价，允许整个表面不改变目标最小值。"
+    },
+    {
+      "source_id": 154,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": [
+        "SG also permits the floor. For the given complementary endpoint heights, the floor route is the reflected ceiling route and does not lower the target minimum; do not mechanically call this omission fatal.",
+        "给出题目特定的起点高度坐标z=7，这是由高度8及距顶1得到的中间数值；计算本身不导致失败。"
+      ],
+      "computed_values": true,
+      "note": "坐标系明确back y=0、front y=10，却把终点写成(x=12,y=1,z=1)，距前面为9而非要求的1；起点y=1正确，但终点应在y=9。不能用另一处正确的文字距离忽略矛盾坐标。"
+    },
+    {
+      "source_id": 154,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": [
+        "SG also permits the floor. For the given complementary endpoint heights, the floor route is the reflected ceiling route and does not lower the target minimum; do not mechanically call this omission fatal."
+      ],
+      "computed_values": false,
+      "note": "在顶面z=8、底面z=0、前面y=10的坐标定义下，P=(1,1,8)、Q=(1,1,0)分别位于顶和底而不是离顶/底1；Q的y=1也不是距前面1。两个端点的同一x=1亦不体现相对10×8侧面。这些附加坐标与正确的文字条件矛盾。"
+    },
+    {
+      "source_id": 466,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "omitted_condition", "wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "把多项式根G限制为positive real并强制G=1，未建立复根z=r exp(iθ)与角度的联系。单位模长不能替代复数根本身；G=1与交错多项式等于0矛盾，θ的稳定条件只是循环文字定义，未保留所需的根辐角集合。"
+    },
+    {
+      "source_id": 466,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "omitted_condition", "wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "将多项式变量G写成positive real，且θ stable iff G=1，没有z=r exp(iθ)。这将模长为1错误当成根值为1，并使θ完全脱离多项式；原题要求累加复根在[0,2π)内的所有可能辐角，而不是由G=1判断任意方向。"
+    },
+    {
+      "source_id": 466,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "omitted_condition", "wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "directional_gain_factor被限定在{1}并代入交错多项式；应为复根z，其正模长r可为1但z不是实数1。angular_orientation没有经z=r exp(iθ)进入多项式，故角度集合及累加目标所依赖的约束丢失且所写多项式条件矛盾。"
+    },
+    {
+      "source_id": 405,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确E含3名员工、R含5个不同房间，f:E→R且每人恰有一个房间、不同员工对应不同房间；目标为单射数，完整保留区分人员及房间的分配计数。"
+    },
+    {
+      "source_id": 405,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留3名不同员工和5个不同房间、每人恰有一间、每间至多一人及单射要求；目标计数f:E→R的单射，与不共享房间的有标号分配等价。"
+    },
+    {
+      "source_id": 405,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "给出3名不同员工、5个不同房间及一对一分配；每人恰一间且每间至多一人，计数从5间中选位置并分配给3人的不同单射。人数不超过房间数是已有数据的冗余真条件。"
+    },
+    {
+      "source_id": 349,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["由每边2槽和4边明确得到总槽数8；这是题目特定中间计数，不影响语义通过。"],
+      "computed_values": true,
+      "note": "8个不同模块各占8槽之一且每槽一模块；只按正方形90、180、270、360度旋转取等价，明确旋转群阶4，没有增加反射或任意八座位循环平移，目标是配置等价类数。"
+    },
+    {
+      "source_id": 349,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["由four sides与two slots得到eight slots，是题目特定中间计数；非据此判失败。"],
+      "computed_values": true,
+      "note": "保留正方形每边2槽、8个不同模块与不共享槽位；按90度旋转等价生成全部正方形旋转，未纳入反射或45度移位。identical slots描述槽的同型，不声明同边两位置可任意交换等价；目标仍为安装位置配置的旋转等价类。"
+    },
+    {
+      "source_id": 349,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["由每边2槽和4边明确得到总槽数8；这是题目特定中间计数，不影响语义通过。"],
+      "computed_values": true,
+      "note": "完整给出8个不同模块占据每边2槽的正方形，且每槽恰一模块；等价只含90、180、270、360度四种旋转，不是任意循环平移或反射，计数目标保持。"
+    },
+    {
+      "source_id": 250,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_objective", "omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "S和A先被定义为同一天同一生产方案且满足S/4+A/12=1，却直接写All-Steel Output is S、All-Aluminum Output is A及P=S+A+R。没有分别在A=0和S=0时取两个截距，因此求的是同一可变生产点两坐标之和加斜率，而非两个截距加斜率。"
+    },
+    {
+      "source_id": 250,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "方程S/4+A/12=1正确；O_s与O_a分别定义为只生产钢和只生产铝的输出，即两个坐标截距，R=dA/dS为铝随钢变化的斜率，I取三者之和。虽给生产变量加非负范围，两个截距均仍可取、线段内斜率与原直线相同，故目标投影真等价，而非仅答案巧合。"
+    },
+    {
+      "source_id": 250,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留线性资源方程、铝=0时的钢截距及钢=0时的铝截距、沿约束的导数d铝/d钢与三者相加目标。非负生产域和正截距限制不排除此方程两个截距，也不改变非空线段内的常斜率，因此所求目标与原直线截距及斜率的投影等价。"
+    },
+    {
+      "source_id": 277,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "wrong_relation"],
+      "warnings": ["SG的Standard Form故事未明确较小正方形面积须为整数；需主助手复核该源题措辞歧义，本项按原题及参考的最简根式目标核对。"],
+      "computed_values": false,
+      "note": "虽保留面积53及边长sqrt(53)，却把smaller_square_area定义为任意正实数，并明确断言sqrt(53)不能写成k sqrt(a)（k>1且正实数a非完全平方）。取a=53/k²即可分解，故这个附加断言错误；任意正实数面积的可分解性标准也不同于整数根式的最简形式，不能忽略它而仅凭正确目标根式判通过。"
+    },
+    {
+      "source_id": 277,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "wrong_relation"],
+      "warnings": ["SG的Standard Form故事未明确较小正方形面积须为整数；需主助手复核该源题措辞歧义，本项按原题及参考的最简根式目标核对。"],
+      "computed_values": false,
+      "note": "面积53和s=sqrt(53)保留，但s'、A'均允许任意正实数；以存在正整数k使s=k s'判非Standard Form，则任何正s取k>1及s'=s/k都可分解，没有最简标准形式。缺少整数根式所需的面积限制，改变了最简根式目标；所写正确边长不消除该矛盾标准。"
+    },
+    {
+      "source_id": 277,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "wrong_relation"],
+      "warnings": ["SG的Standard Form故事未明确较小正方形面积须为整数；需主助手复核该源题措辞歧义，本项按原题及参考的最简根式目标核对。"],
+      "computed_values": false,
+      "note": "保留正边长与面积53，却用任意正实数s'、A'及s=k s'定义是否标准。任何正边长均能取整数k>1及更小s'=s/k，所以定义没有不可进一步分解的标准形式；这不是原题整数根式的最简要求，即使同时出现s=sqrt(53)仍不能通过。"
+    },
+    {
+      "source_id": 300,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["把完整圆路径称作circular arcs；按明确的每对至多两个交点约束、且未限制弧长，最大交点数的目标投影保持，建议主助手复核该投影解释。"],
+      "computed_values": false,
+      "note": "保留4条圆形路径、交点为至少2条路径相交的点以及最大化；每对至多2点。虽称圆弧而非整圆，但可从一般位置的四个圆各删去不含任何有限交点的小开弧，保留全部交点，且每对上界未增，故其最大交点计数与整圆问题真等价。"
+    },
+    {
+      "source_id": 300,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "列出circular park、圆边界及每对至多2点并描述无三重交点，但所有四个字段中均没有路径/圆的数量为4。没有固定圆数的最大交点问题可随数量增长，不能靠一般最大化配置条件恢复原题四圆约束。"
+    },
+    {
+      "source_id": 300,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["把完整圆路径称作circular arcs；按明确的每对至多两个交点约束、且未限制弧长，最大交点数的目标投影保持，建议主助手复核该投影解释。"],
+      "computed_values": false,
+      "note": "明确4个大圆公园及各一条圆形路径，交点为至少2条相交路径的点，求最大值且每对至多2点。未限制弧长的圆弧可覆盖一般位置四圆的所有有限交点（各删去避开交点的小开弧），因此可达上界和最大交点计数与整圆目标等价。"
+    },
+    {
+      "source_id": 224,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留单位杆竖直投影h(θ)=sin(θ)、8个依次取20、40、60、80、100、120、140、160的角、初值1及8因子连乘。虽未逐项重复degrees，角域[0,180]和原题角度约定支持度数解释；[0,1]范围在给定角度下成立，目标S等价于八个正弦乘积。"
+    },
+    {
+      "source_id": 224,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "逐一保留8个指定度数、T_i=h_i=sin(A_i)、S_0=1和S=S_0乘8个T_i；单位杆的正弦竖直投影及最后信号强度目标均正确，[0,1]范围不排除这些给定角的因子。"
+    },
+    {
+      "source_id": 224,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确添加angles are measured from vertical及sin(theta) gives vertical height when theta is from vertical，与题面从水平面测角矛盾；从竖直方向测角的单位杆竖直投影应为cos而不是sin，不能忽略这个错误辅助关系。此外角域仅为8值集合，未规定8个滤镜各取题面列出的一个角，不能排除重复角配置。"
+    },
+    {
+      "source_id": 23,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "写出L=H+4和E=sqrt(M-2L)、M=11及E非负，却把平台高度H与计算出的有效高度E设成不同变量而没有H=E。故L只受根式实域约束，未保留原题L=sqrt(11-2L)+4的闭合方程及其全部实解目标。"
+    },
+    {
+      "source_id": 23,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "rod_length=platform_lifting_height+4及system_calculated_lifting_height=sqrt(11-2 rod_length)后，错误写成system_calculated_lifting_height <= platform_lifting_height而非相等；由根式等式任务变成根式不等式可行长度任务，扩大解集。正性本身不是本项失败原因。"
+    },
+    {
+      "source_id": 23,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "将rod length L、platform height H、effective height E分别列出；文字关系只给L=H+4、M=11、E=sqrt(M-2L)及E非负，未把H和E相等。没有这项必要连接就不是原方程L=sqrt(11-2L)+4，虽然目标措辞仍要求全部长度。"
+    },
+    {
+      "source_id": 383,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "x保持实数而非因extension length强加非负；S=x²-5x-4及S≤10完整，求全部满足不等式的x并以范围表示，保留原题实数解区间目标。meters只是名义单位标签，无数值换算。"
+    },
+    {
+      "source_id": 383,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "将extension length限制为non-negative real且再次写>=0；原题x为实数，存在满足x²-5x-4≤10的负值，新增非负限制删除该部分可行解。物理长度名称不足以支持截掉原题负解区间。"
+    },
+    {
+      "source_id": 383,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留实数x、S=x²-5x-4与S≤10及求所有可行x的范围目标；未从物理名称推入x≥0，故原题负值部分也仍被允许。名义单位meters未引入换算或额外数值约束。"
+    }
+  ]
+}

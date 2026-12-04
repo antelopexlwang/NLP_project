@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "protocol_sha256": "592fb0fee22fb18079282239f8d7cb385257b9e515211fedfc6dd08bb0554007",
+  "candidate_inputs_sha256": "0ef6c4e25ad6e61c4a2f4073f85de0be926b5d16f83fd147cd63307a162cbd68",
+  "model_outputs_used": false,
+  "source_solution_used": false,
+  "independent_human_gold": false,
+  "reviewed_candidates": 252,
+  "initial_quality_counts": {"accept":246,"reject":3,"uncertain":3},
+  "selected_originals_target": 100,
+  "checks": {
+    "old262_math_sg_and_aime_originals_excluded": true,
+    "source_ids_qualified_by_dataset_version_subject_and_row": true,
+    "numbers_only_template_groups_deduplicated_before_review": true,
+    "selected_canonical_duplicate_groups": [],
+    "selected_canonical_historical_matches": [],
+    "solution_column_decoded": false,
+    "student_outputs_seen": false
+  },
+  "additional_canonical_check": "For duplicate diagnostics only, remove LaTeX left/right/spacing markers and dollar delimiters, collapse whitespace, lowercase and mask numerical literals. Do not alter the input question. All selected100 are unique and have no match to historical originals under this conservative check.",
+  "reported_alias_boundaries": [
+    {"candidate_indices":[16,21],"reason":"Both are closely related root-ratio/maximum-parameter questions differing in constants and mathematical delimiter formatting. Candidate21 was already uncertain and is not selected; candidate16 is the only selected member. No paired variants are counted as two primary originals."},
+    {"candidate_indices":[133,134],"reason":"Closely related two-linear-remainder polynomial templates. Neither occurs in the frozen-order preliminary100, so no duplicate pair enters this test; retain the source review warning rather than rewriting either question."}
+  ],
+  "source_ambiguities_not_repaired": [
+    {"candidate_index":42,"reason":"Profit versus ticket revenue lacks a specified cost model; source review keeps uncertainty, and the candidate is not selected."},
+    {"candidate_index":218,"reason":"Biological child and age-defined child may refer to different population sets; source review keeps uncertainty, and the candidate is not selected."}
+  ],
+  "accepted_boundary_policy": "Positive-domain optimization, root-set/complex-domain questions, geometric definitions and base/sequence relations may be multi-condition mathematical formulations even when formulas occur. Pure finite single-expression evaluation/simplification without a meaningful modeling setup is excluded. This is the predeclared native-relational scope, not a claim of SG narrative identity.",
+  "preliminary_selected_style_counts": {"native_story":26,"geometric_description":30,"mathematical_relational":44},
+  "limits": ["This verifies available source text and known/canonical aliases, not exhaustive global semantic identity", "Public benchmark pretraining exposure unknown", "Source QA is assistant review, not independent expert gold", "Native original text is more explicit than SG and must be reported as such"],
+  "primary_test_questions_modified": false
+}

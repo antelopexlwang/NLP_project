@@ -1,0 +1,72 @@
+{
+  "candidates_sha256": "3c61447441762c0b5821b06b64e0699a1e9ef85b8b7be9fddf8d1e91d951ab60",
+  "source_answers_used": false,
+  "model_outputs_used": false,
+  "samples": [
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#74",
+      "status": "consistent",
+      "reason": "四座塔沿给定双曲线布置，组成以原点为中心的菱形；Eastgate 与 Westbay 明确是一条对角线的两端。题目要求在所有这类布置中都小于该对角线长度平方的最大实数，与共同严格下界的目标一致。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#60",
+      "status": "ambiguous",
+      "reason": "两次已知行程均为9公里，初速与提速2公里/小时分别对应4小时与2小时24分，且共用停留时间。末问的“now tuned … faster under normal conditions”没有明确说比原速快：可把半公里/小时看作相对初速的另一种调校，也可读成在刚描述的提速2之后再调快半公里/小时；“under normal conditions”亦可修饰行驶工况。两种目标速度不同，原参照只取初速加半公里/小时。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#27",
+      "status": "consistent",
+      "reason": "首台的数值为25/11，每个后续阶段取上一设置、其倒数与负一之和的三分之一；首台计入2025个阶段，最终取第2025项。要求的是最终最简正整数比分子、分母之和除以1000的余数。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#61",
+      "status": "consistent",
+      "reason": "三个地标同在圆上，按蝴蝶亭、玫瑰喷泉、禅门对应的三边直线距离分别为5、9、10。摄像机位于后两个地标处的切线交点，蝴蝶亭至摄像机的直线与圆再交；所求是蝴蝶亭至该再交点距离的既约分数分子分母之和。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#67",
+      "status": "consistent",
+      "reason": "把校准常数记为x、功率记为y，二者大于1；Lin的读数是以x为底对y的x次方取对数，Mateo的读数是以y为底对x的4y次方取对数。两读数均为10，待求的是同时满足条件的同一对数值之积xy。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#9",
+      "status": "consistent",
+      "reason": "三条各九站的装配线与三块3×3区域给出三行九列的布局；每行、每块都是九站且都须包含九种机器，因此各类型恰出现一次。对配置数作质因数分解后，题面要求把每个质因子乘对应指数再求和；质因子总数无需额外给定。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#1",
+      "status": "consistent",
+      "reason": "两条从Alpha出发的边界各自明确给出点的顺序和三段距离，分别是4、16、8与13、52、26。Mike和November分别是Delta关于Foxtrot、Golf关于Echo的点反射；面积288的四边形与所求七边形的顶点及顺序均对应。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#69",
+      "status": "consistent",
+      "reason": "Jen从同一批10个部件固定选4个，独立团队随机选4个，按随机组选取惯例是均匀的四元子集。普通认可门槛为重合至少2个，特别认可要求全重合；题面明确以后者为事件、以前者为条件，取既约概率的分子分母和。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#87",
+      "status": "consistent",
+      "reason": "最大四位数须满足四个位置任取其一改成1后所得数都能被7整除；这不是只需某一位满足。千位数字和后三位的数值恰是除以1000的商与余数，题面求这两者之和。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#11",
+      "status": "consistent",
+      "reason": "题面给定坐标和为75的平面，依次严格比较x−yz、y−zx、z−xy，并指定取三个区域中唯一有界的区域；垂直坐标的场景名称不等于额外的不等式。面积的表达式也明确要求正整数系数和平方自由的被开方数，取二者之和。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#83",
+      "status": "consistent",
+      "reason": "2×3固定格子各填一个0至9的数字，行按从左到右读数且和为999，列按从上到下读数且和为99。有效示例明确允许008和09这类前导零编码，因而目标确是满足两个和式的六格赋值数。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#25",
+      "status": "consistent",
+      "reason": "圆周上24个等距灯柱给定正24边形顶点；每柱恰接一根梁意味着选12条边配成不重用端点的匹配。统一长度规定同一方案内各梁等长，题面没有限定某个数值的梁长，也没有禁止相交或把旋转所得方案合并。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#80",
+      "status": "ambiguous",
+      "reason": "进制从2起、恰两位、数位和等于十进制数值的平方根、严格多于十个，这些都吻合。但题面问该建筑“in that building”里的和谐楼层，控制面板能显示至多两位不等于建筑实际拥有全部两位编号；实际楼层的上限或编号范围没有给出。若按所有可表示的两位正整数计数则对应参照，若按建筑实有楼层计数则未必。"
+    }
+  ]
+}

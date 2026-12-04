@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "batch": 2,
+  "source_solutions_sha256": "40b574f2ed123b64c8f8bbd2e81dab89d4f42293e73a2542298988542bde29ab",
+  "heldout_solutions_used": false,
+  "old_model_outputs_or_scores_used_as_gold": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 162,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "槽号恰为1至100；扫描器对应偶数，摄像头对应3的倍数，目标是偶数且非3的倍数。原解按50个偶数减16个6的倍数再除100，事件、样本空间和分数目标均一致，无外部依赖。",
+      "warnings": []
+    },
+    {
+      "source_id": 165,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "三名玩家初始8、10、6且每人减2，与三层书架同构；第二名玩家唯一对应初始10的中层数学书。剩余总数24减6与目标份额10减2都直接由SG给定，书与水晶仅为可明确绑定的实体重命名。",
+      "warnings": []
+    },
+    {
+      "source_id": 197,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "总材料体积为10!，全部分成边长为整数的相同立方体等价于正整数边长x满足x^3整除10!。原解因数分解2^8·3^4·5^2·7正确，允许的x指数分别为0至2、0至1、0、0，计数正确；正体积和非退化立方体已排除零或负边长。",
+      "warnings": []
+    },
+    {
+      "source_id": 202,
+      "decision": "uncertain",
+      "solution_correct": true,
+      "scenario_equivalent": null,
+      "standalone_variable_binding": true,
+      "note": "先行动、成功位1与后行动、成功位0的角色分别可绑定Alice与Bob；原解在通常的公平独立抛硬币解释下，按首项1/2、公比1/4求和正确。但SG仅写随机生成位，没有明确两位等概率及各回合独立，无法仅据其文字确认原解所有1/2因子和几何级数条件；不以原生结果补这些概率条件。",
+      "warnings": [
+        "需主助手核查是否已有明确且冻结的公平独立随机位语义约定；未确认前不直接复用。",
+        "若独立但每次位1概率为1/4，同一轮次规则给出不同概率，说明均匀性不是无关细节。"
+      ]
+    },
+    {
+      "source_id": 213,
+      "decision": "invalid_solution",
+      "solution_correct": false,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG首两年潜力均为1、其后两项相加，年度贡献为F_(n+1)/(F_n F_(n+2))，与源任务等价。原解首个恒等式正确，但随后求和左侧实写成Σ1/(F_n F_(n+2))，漏掉分子F_(n+1)，却把它等同于原贡献的望远镜和。n=2时该左项为1/3，而其右项1/F_2减1/F_4为2/3；实写的无分子级数极限为1而非该行所称2，故不能原样批准。",
+      "warnings": [
+        "正确的最终数不能消除推导中改变被求和对象的错误。",
+        "可能为原生文本漏字，但本轮不得改写；需另行修正与复核后才考虑辅助监督。"
+      ]
+    },
+    {
+      "source_id": 214,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "电源、数据、连接缺陷分别对应物理、微积分、化学；两两同时有缺陷的数量含三重交集，原解减15得到仅两类交集。八个互斥区域及总数360、无缺陷15、数据180、连接为电源两倍均完整保留，线性方程及各区域非负均正确，x角色由被询问类别明确绑定。",
+      "warnings": []
+    },
+    {
+      "source_id": 215,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "x对应基准温度的数值，SG明确x^2=x+1并询问x^3减2x加1。原解两次代入恒等式完全正确，对该方程的两个根均成立，不需擅自选择温度根或增加域条件。",
+      "warnings": []
+    },
+    {
+      "source_id": 216,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "Drinkets、Blinkets、Trinkets依次对应催化剂升数、锭数、能量核数，7升产生3锭以及4锭产生1核均明示。原解先乘8得到24锭，再换算6核，产量恰为整数，SG询问完整成品不会引入不同取整；只涉及名义单位重命名。",
+      "warnings": []
+    },
+    {
+      "source_id": 217,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG各十进制位只能贡献0或1，要求正的450倍数且最小，与原题一致。正数的数位和至少为9，末两位必须00；最短并最小的候选由九个1后接00组成，9与50互素，候选满足其最小公倍数450的整除性，必要性和充分性均给出。",
+      "warnings": []
+    },
+    {
+      "source_id": 231,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "Apex、Bedrock、Crest的当前指数分别绑定a、b、c；年增1对应年龄的时间平移。当前平均6、Crest四年前等于Apex现在、四年后Bedrock为Apex的3/5均保持原解时点，三式消元正确，目标仍是当前第三者c，无额外投资收益或指数单位假设。",
+      "warnings": []
+    },
+    {
+      "source_id": 241,
+      "decision": "uncertain",
+      "solution_correct": true,
+      "scenario_equivalent": null,
+      "standalone_variable_binding": false,
+      "note": "原解对原点与y=x^2/2减9的距离配方正确，求的也确是距离平方。但SG仅明确水平距离相对hub，没有明确竖直位置的零点相对hub，亦未明确hub在同一坐标系的竖直位置。原解使用sqrt(x^2+y^2)需要hub=(0,0)；若竖直位置为另一个基准，则距离应使用竖直差，最小值可能改变。不能从原题或最终值反向补hub的竖直定位。",
+      "warnings": [
+        "需主助手核查SG是否足以明确两轴均以hub为原点；若只依据意图补定位，不是无需修改的直接复用。",
+        "水平距离非负本身不改变该对称抛物线的最小距离；不确定性在竖直基准而不是左右分支。"
+      ]
+    },
+    {
+      "source_id": 249,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "23个位置0至22对应模23代表元，奇数条件自动排除0，与原题0<t<23的奇整数域一致。t是主码，t+2是次码；原解由4与6互逆转为17与19并验证乘积同余1，角色和目标一致。两题均明示唯一性，找到并核验该奇代表元已足以回答给定任务。",
+      "warnings": []
+    },
+    {
+      "source_id": 332,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "x、y、z按两两求和中唯一共享的Bravo及另两台Alpha、Charlie绑定；SG给定三输出为正且xyz(x+y+z)=1，目标是(x+y)(y+z)。原解展开为xz+y(x+y+z)后AM-GM界正确；所举x=z=1、y=√2减1为正且满足约束和等号条件，最小值可达。",
+      "warnings": []
+    },
+    {
+      "source_id": 346,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "x唯一对应调谐长度数值，SG的应力多项式和立方根等于16以及取正长度与原题均相同。立方后配方(x减2)^2=16^3，再取两平方根并排除负根的步骤正确，无单位换算或外部几何需求。",
+      "warnings": []
+    },
+    {
+      "source_id": 361,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG中央线与底部明确给出抛物线顶点原点，表面关系x^2=8y，三锚点构成非退化等边三角形且其中一个为顶点。原解定义O、A=(a,a^2/8)、B=(-a,a^2/8)，等长且同在抛物线上强制另两点等高反向，边长平方相等的代数正确。图代码只重复已定义坐标，移去渲染图仍可完整理解和验证，米仅是长度的名义单位。",
+      "warnings": [
+        "原生文本含[asy]绘图代码，但没有依赖外部图像的数值、标记或未定义关系，本项不要求修改或渲染图像。"
+      ]
+    },
+    {
+      "source_id": 371,
+      "decision": "invalid_solution",
+      "solution_correct": false,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "a、b、c与二次增益、线性增益、直流偏置一一对应，x可重命名为SG时间t，全区间[0,1]限制及实参数目标一致。原解插值关系正确，但三角不等式后的|2p|+|4q|+|2r|=8、|3p|+|4q|+|r|=8并非对所有可行参数成立；接着将总和无条件写成等于17。可行a=b=c=0立即反证这些等式。末尾多项式确实达到正确最大值，但不能掩盖原样推导中把上界误写成恒等值的问题。",
+      "warnings": [
+        "原生最大值与构造正确，错误是多处需写不等号的地方写了等号；本轮不修订标签。",
+        "需主助手核查并另行批准纠错文本，不能凭匹配最终值视为原生解全文正确。"
+      ]
+    },
+    {
+      "source_id": 380,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "x绑定以千RPM计的速度数值；SG分子|x^2减81|、分母x(x减36)和严格小于零均保留。分母只有在0<x<36为负，分子零点中的9需排除，端点0、36也已排除；即便物理速度仅取非负值，原不等式可行集本就全在正半轴，任务和区间目标不变。",
+      "warnings": []
+    },
+    {
+      "source_id": 495,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "x明确为以g/L计的浓度数值，SG完整给出2减x的分子及两层常用对数分母，并明确两个对数真数正和分母不为零。原解依次得到x>2、x<102和x不等于12，严格端点及中间排除点均正确，与有效运行域一致；数值化名义浓度单位不改变对数或阈值。",
+      "warnings": []
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "batch": 1,
+  "training_review_protocol_sha256": "20b446b993622b1990b41b6f2709307bf18ad7b40b4a2677bda49077c24bb870",
+  "revision_raw_sha256": "adebbab193c79ca1541a9e1626f2ce9519bbe5922a4612b5858be1e8ae7c6d5d",
+  "source_answer_field_used": false,
+  "evaluation_outputs_used": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 12,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留正确草稿，重写与草稿一致。两者均限定兼容额定值为正整数、整除当前电压且严格小于该电压，先对284的全部真因数求和，再以此和为新电压对全部真因数求和，对象、两层操作和最终目标与源题一致。将固定的284描述为正实数不产生额外可变电压；最终无已求因数、阶段和或答案。教师keep仅具体核对两阶段、正整数真因数与目标，未提供完整替代建模或数值解。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop。"
+    },
+    {
+      "source_id": 22,
+      "draft_semantic_status": "fail",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": false,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "unsupported_original_ratio_constraint",
+        "contradictory_added_constraint",
+        "task_specific_solved_intermediate"
+      ],
+      "warnings": [
+        "教师keep漏检实质错误，学生原样保留错误草稿，未真正纠错。",
+        "情景的remain unchanged措辞有歧义；ori_question明确要求两种新情景的收入比相等，而非各自等于原收入比，主审应核对该差异。"
+      ],
+      "note": "正确的局部表达应比较(16+4g)/12与(16+g)/(12-g)，但草稿和最终同时附加两者各自等于original ratio，且写original ratio=16/12=4/3。第一条附加等式已迫使g为零，与g>0及源题g≠0冲突；末尾另有正确的‘两个比相等’不能抵消此无依据限制。最终还计算并写出了题目特定中间收入比4/3，不是源题给定数字或通常单位换算，故无答案/完整解法门槛也失败。教师keep只作局部肯定、未给成品或新求解数字，teacher_no_answer_or_complete_model仍为true，但其等价判断错误。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop；契约通过不能替代语义检查。"
+    },
+    {
+      "source_id": 24,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留正确草稿，最终与草稿一致。每年末投入20000，第三次投入时核算，第一、第二、第三次投入分别按同一年增长因子1+r增长两年、一年、零年，总额为各笔复利后的和且至少66200；要求最小年增长率并以不带百分号的百分数表达，保持了源题的时点、复利操作、不等式和最小化目标。零及正增长率的域与资金增长情景一致；未给解得利率或额外题目特定中间数值。教师只具体肯定给定投入、年末时点、复利期限及目标，没有完整四部分代写或求解。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop。"
+    },
+    {
+      "source_id": 34,
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [
+        "draft_wrong_operation_repaired"
+      ],
+      "warnings": [
+        "教师关于原objective中‘不依赖边长的分量’的第三条挑错不是独立实质错误；真正的纠错是单元内乘法改为减法。"
+      ],
+      "note": "真正修好错误草稿。草稿将单元内的10倍体积与0.5/单面面积相乘后取五次方，改变了源题的减法。教师引用该错误并局部提示先相减、再对五个相同单元取乘积，没有给成品四部分、求得常数项或中间数值。最终明确体积=x^3、单面面积=x^2、每单元状态=10x^3-0.5/x^2、总状态=(每单元状态)^5，并以展开式常数项为目标；正边长是立方体情景的自然域，不改变所求Laurent展开常数项。最终仅建模，未展开求系数。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop；依据冻结协议仅以最终语义为接受门槛，草稿fail不排除已修复监督。"
+    },
+    {
+      "source_id": 41,
+      "draft_semantic_status": "fail",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "incorrect_parallelogram_position_vector_relation",
+        "contradictory_added_constraint",
+        "revision_new_erroneous_strengthening"
+      ],
+      "warnings": [
+        "教师keep漏检草稿中第四点位置向量直接等于另两点之和的错误；重写又改成any two opposite corners，新增更强的错误关系。"
+      ],
+      "note": "已知三个角的南/西坐标(5,3)、(6,8)、(7,4)、第四角南坐标>7及求南/西坐标和均保留，但向量关系不等价。平行四边形正确关系是两对对角顶点的位置向量和相等，或第四点等于相邻两点之和减去它们共邻的第三点；草稿错误地省去该减项。最终明确写‘fourth corner's position vector equals the vector sum of any two opposite corners' position vectors’，把对角点之和等同单个顶点，不能与已有平行四边形关系并存，不能忽略此附加约束。坐标整数性质可由整数已知顶点和平行四边形关系推出，拒收不是因为整数措辞。最终无求得第四点或目标数值；教师只局部肯定、未代写成品或求解，但未纠错。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop。"
+    },
+    {
+      "source_id": 44,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留正确草稿，最终与草稿一致。将起点设为(0,0)、原航向设为正x、垂直段设为正y只是坐标旋转/必要时反射；相较源题南/东方向和情景未指定的转向，保持位移长度这一目标。三段长度0.5、0.75、0.5均为源题分数的等价表示，第三段恢复原航向，终点为三位移之和，目标为欧氏范数并取最近百分位小数。没有求出终点坐标、距离或其他题目特定中间数值。教师具体说明坐标选择、直角转向、向量和与范数正确，未给成品或数值解。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop。"
+    },
+    {
+      "source_id": 50,
+      "draft_semantic_status": "fail",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "initial_final_total_conflation",
+        "objective_wrong_temporal_quantity"
+      ],
+      "warnings": [
+        "教师keep漏检把找到额外53之前的原总量与之后总量混同；学生原样保留错误草稿。"
+      ],
+      "note": "草稿与最终都写total_initial_bolts=7*bolts_per_container_initial+53、total_initial_bolts=total_final_bolts，再以最小total_initial_bolts为目标。源题原总量是七个原容器的总数7b，发现之后才是7b+53=8c且大于200。即使将变量total_initial_bolts重命名为发现后的总量，当前objective仍求发现后总量，而未投影回发现之前的7b，故不是允许的变量改名或等价目标投影。模型保留整除和阈值但改变了所求时间点/数量，不能仅凭这些正确关系通过。最终无解得库存数，教师只是局部肯定，未代写成品或求解，然而没有真实纠错。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop。"
+    },
+    {
+      "source_id": 55,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留正确草稿，最终与草稿一致。接收信号的五项系数和幂次逐项保留为3x^4+x^3-25x^2+38x-17；滤波后的信号等于原信号乘(x-1)，接收信号等于滤波结果，原信号为多项式，复杂度定义为最高指数，目标为原信号的次数。实数频率与实值多项式建模不改变给定恒等式与所求次数。输出没有给次数答案、商多项式或已求中间量，所有数字均是题面系数/指数。教师对对象、域、关系、次数目标作局部肯定，未给完整替代模型或求解。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop。"
+    }
+  ]
+}

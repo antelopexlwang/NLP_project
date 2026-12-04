@@ -1,0 +1,1805 @@
+{
+  "mapping": [
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/231",
+      "source_id": "geometry/test/231",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/231",
+      "source_id": "geometry/test/231",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/231",
+      "source_id": "geometry/test/231",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/236",
+      "source_id": "number_theory/test/236",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/236",
+      "source_id": "number_theory/test/236",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/236",
+      "source_id": "number_theory/test/236",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/369",
+      "source_id": "algebra/test/369",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/369",
+      "source_id": "algebra/test/369",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/369",
+      "source_id": "algebra/test/369",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/320",
+      "source_id": "number_theory/test/320",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/320",
+      "source_id": "number_theory/test/320",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/320",
+      "source_id": "number_theory/test/320",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/655",
+      "source_id": "intermediate_algebra/test/655",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/655",
+      "source_id": "intermediate_algebra/test/655",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/655",
+      "source_id": "intermediate_algebra/test/655",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1186",
+      "source_id": "algebra/test/1186",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1186",
+      "source_id": "algebra/test/1186",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1186",
+      "source_id": "algebra/test/1186",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/756",
+      "source_id": "prealgebra/test/756",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/756",
+      "source_id": "prealgebra/test/756",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/756",
+      "source_id": "prealgebra/test/756",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/808",
+      "source_id": "algebra/test/808",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/808",
+      "source_id": "algebra/test/808",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/808",
+      "source_id": "algebra/test/808",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/41",
+      "source_id": "number_theory/test/41",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/41",
+      "source_id": "number_theory/test/41",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/41",
+      "source_id": "number_theory/test/41",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/73",
+      "source_id": "intermediate_algebra/test/73",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/73",
+      "source_id": "intermediate_algebra/test/73",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/73",
+      "source_id": "intermediate_algebra/test/73",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/584",
+      "source_id": "prealgebra/test/584",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/584",
+      "source_id": "prealgebra/test/584",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/584",
+      "source_id": "prealgebra/test/584",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/90",
+      "source_id": "precalculus/test/90",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/90",
+      "source_id": "precalculus/test/90",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/90",
+      "source_id": "precalculus/test/90",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/180",
+      "source_id": "intermediate_algebra/test/180",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/180",
+      "source_id": "intermediate_algebra/test/180",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/180",
+      "source_id": "intermediate_algebra/test/180",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/652",
+      "source_id": "algebra/test/652",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/652",
+      "source_id": "algebra/test/652",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/652",
+      "source_id": "algebra/test/652",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/64",
+      "source_id": "number_theory/test/64",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/64",
+      "source_id": "number_theory/test/64",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/64",
+      "source_id": "number_theory/test/64",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/399",
+      "source_id": "number_theory/test/399",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/399",
+      "source_id": "number_theory/test/399",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/399",
+      "source_id": "number_theory/test/399",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/416",
+      "source_id": "algebra/test/416",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/416",
+      "source_id": "algebra/test/416",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/416",
+      "source_id": "algebra/test/416",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/249",
+      "source_id": "algebra/test/249",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/249",
+      "source_id": "algebra/test/249",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/249",
+      "source_id": "algebra/test/249",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/779",
+      "source_id": "intermediate_algebra/test/779",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/779",
+      "source_id": "intermediate_algebra/test/779",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/779",
+      "source_id": "intermediate_algebra/test/779",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/105",
+      "source_id": "prealgebra/test/105",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/105",
+      "source_id": "prealgebra/test/105",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/105",
+      "source_id": "prealgebra/test/105",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/680",
+      "source_id": "algebra/test/680",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/680",
+      "source_id": "algebra/test/680",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/680",
+      "source_id": "algebra/test/680",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/399",
+      "source_id": "geometry/test/399",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/399",
+      "source_id": "geometry/test/399",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/399",
+      "source_id": "geometry/test/399",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/293",
+      "source_id": "intermediate_algebra/test/293",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/293",
+      "source_id": "intermediate_algebra/test/293",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/293",
+      "source_id": "intermediate_algebra/test/293",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/125",
+      "source_id": "geometry/test/125",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/125",
+      "source_id": "geometry/test/125",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/125",
+      "source_id": "geometry/test/125",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/466",
+      "source_id": "prealgebra/test/466",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/466",
+      "source_id": "prealgebra/test/466",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/466",
+      "source_id": "prealgebra/test/466",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/821",
+      "source_id": "intermediate_algebra/test/821",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/821",
+      "source_id": "intermediate_algebra/test/821",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/821",
+      "source_id": "intermediate_algebra/test/821",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/855",
+      "source_id": "prealgebra/test/855",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/855",
+      "source_id": "prealgebra/test/855",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/855",
+      "source_id": "prealgebra/test/855",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/684",
+      "source_id": "prealgebra/test/684",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/684",
+      "source_id": "prealgebra/test/684",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/684",
+      "source_id": "prealgebra/test/684",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/413",
+      "source_id": "precalculus/test/413",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/413",
+      "source_id": "precalculus/test/413",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/413",
+      "source_id": "precalculus/test/413",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/456",
+      "source_id": "prealgebra/test/456",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/456",
+      "source_id": "prealgebra/test/456",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/456",
+      "source_id": "prealgebra/test/456",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/295",
+      "source_id": "algebra/test/295",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/295",
+      "source_id": "algebra/test/295",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/295",
+      "source_id": "algebra/test/295",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/282",
+      "source_id": "number_theory/test/282",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/282",
+      "source_id": "number_theory/test/282",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/282",
+      "source_id": "number_theory/test/282",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/364",
+      "source_id": "number_theory/test/364",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/364",
+      "source_id": "number_theory/test/364",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/364",
+      "source_id": "number_theory/test/364",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/406",
+      "source_id": "algebra/test/406",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/406",
+      "source_id": "algebra/test/406",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/406",
+      "source_id": "algebra/test/406",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/470",
+      "source_id": "geometry/test/470",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/470",
+      "source_id": "geometry/test/470",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/470",
+      "source_id": "geometry/test/470",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/293",
+      "source_id": "number_theory/test/293",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/293",
+      "source_id": "number_theory/test/293",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/293",
+      "source_id": "number_theory/test/293",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/71",
+      "source_id": "number_theory/test/71",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/71",
+      "source_id": "number_theory/test/71",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/71",
+      "source_id": "number_theory/test/71",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/7",
+      "source_id": "algebra/test/7",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/7",
+      "source_id": "algebra/test/7",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/7",
+      "source_id": "algebra/test/7",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/16",
+      "source_id": "prealgebra/test/16",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/16",
+      "source_id": "prealgebra/test/16",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/16",
+      "source_id": "prealgebra/test/16",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/255",
+      "source_id": "algebra/test/255",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/255",
+      "source_id": "algebra/test/255",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/255",
+      "source_id": "algebra/test/255",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/313",
+      "source_id": "algebra/test/313",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/313",
+      "source_id": "algebra/test/313",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/313",
+      "source_id": "algebra/test/313",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/355",
+      "source_id": "intermediate_algebra/test/355",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/355",
+      "source_id": "intermediate_algebra/test/355",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/355",
+      "source_id": "intermediate_algebra/test/355",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/226",
+      "source_id": "counting_and_probability/test/226",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/226",
+      "source_id": "counting_and_probability/test/226",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/226",
+      "source_id": "counting_and_probability/test/226",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/21",
+      "source_id": "algebra/test/21",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/21",
+      "source_id": "algebra/test/21",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/21",
+      "source_id": "algebra/test/21",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/530",
+      "source_id": "algebra/test/530",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/530",
+      "source_id": "algebra/test/530",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/530",
+      "source_id": "algebra/test/530",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/258",
+      "source_id": "counting_and_probability/test/258",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/258",
+      "source_id": "counting_and_probability/test/258",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/258",
+      "source_id": "counting_and_probability/test/258",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1102",
+      "source_id": "algebra/test/1102",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1102",
+      "source_id": "algebra/test/1102",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1102",
+      "source_id": "algebra/test/1102",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/107",
+      "source_id": "algebra/test/107",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/107",
+      "source_id": "algebra/test/107",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/107",
+      "source_id": "algebra/test/107",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/370",
+      "source_id": "prealgebra/test/370",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/370",
+      "source_id": "prealgebra/test/370",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/370",
+      "source_id": "prealgebra/test/370",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/899",
+      "source_id": "intermediate_algebra/test/899",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/899",
+      "source_id": "intermediate_algebra/test/899",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/899",
+      "source_id": "intermediate_algebra/test/899",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/426",
+      "source_id": "number_theory/test/426",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/426",
+      "source_id": "number_theory/test/426",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/426",
+      "source_id": "number_theory/test/426",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/400",
+      "source_id": "number_theory/test/400",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/400",
+      "source_id": "number_theory/test/400",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/400",
+      "source_id": "number_theory/test/400",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1177",
+      "source_id": "algebra/test/1177",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1177",
+      "source_id": "algebra/test/1177",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1177",
+      "source_id": "algebra/test/1177",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/311",
+      "source_id": "counting_and_probability/test/311",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/311",
+      "source_id": "counting_and_probability/test/311",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/311",
+      "source_id": "counting_and_probability/test/311",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/392",
+      "source_id": "intermediate_algebra/test/392",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/392",
+      "source_id": "intermediate_algebra/test/392",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/392",
+      "source_id": "intermediate_algebra/test/392",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/158",
+      "source_id": "geometry/test/158",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/158",
+      "source_id": "geometry/test/158",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/158",
+      "source_id": "geometry/test/158",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/719",
+      "source_id": "algebra/test/719",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/719",
+      "source_id": "algebra/test/719",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/719",
+      "source_id": "algebra/test/719",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/185",
+      "source_id": "geometry/test/185",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/185",
+      "source_id": "geometry/test/185",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/185",
+      "source_id": "geometry/test/185",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/704",
+      "source_id": "algebra/test/704",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/704",
+      "source_id": "algebra/test/704",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/704",
+      "source_id": "algebra/test/704",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/397",
+      "source_id": "algebra/test/397",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/397",
+      "source_id": "algebra/test/397",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/397",
+      "source_id": "algebra/test/397",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/666",
+      "source_id": "intermediate_algebra/test/666",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/666",
+      "source_id": "intermediate_algebra/test/666",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/666",
+      "source_id": "intermediate_algebra/test/666",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/998",
+      "source_id": "algebra/test/998",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/998",
+      "source_id": "algebra/test/998",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/998",
+      "source_id": "algebra/test/998",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/109",
+      "source_id": "prealgebra/test/109",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/109",
+      "source_id": "prealgebra/test/109",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/109",
+      "source_id": "prealgebra/test/109",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/262",
+      "source_id": "number_theory/test/262",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/262",
+      "source_id": "number_theory/test/262",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/262",
+      "source_id": "number_theory/test/262",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/810",
+      "source_id": "intermediate_algebra/test/810",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/810",
+      "source_id": "intermediate_algebra/test/810",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/810",
+      "source_id": "intermediate_algebra/test/810",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/167",
+      "source_id": "prealgebra/test/167",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/167",
+      "source_id": "prealgebra/test/167",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/167",
+      "source_id": "prealgebra/test/167",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/86",
+      "source_id": "intermediate_algebra/test/86",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/86",
+      "source_id": "intermediate_algebra/test/86",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/86",
+      "source_id": "intermediate_algebra/test/86",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/288",
+      "source_id": "prealgebra/test/288",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/288",
+      "source_id": "prealgebra/test/288",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/288",
+      "source_id": "prealgebra/test/288",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/546",
+      "source_id": "intermediate_algebra/test/546",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/546",
+      "source_id": "intermediate_algebra/test/546",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/546",
+      "source_id": "intermediate_algebra/test/546",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/852",
+      "source_id": "prealgebra/test/852",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/852",
+      "source_id": "prealgebra/test/852",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/852",
+      "source_id": "prealgebra/test/852",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/193",
+      "source_id": "algebra/test/193",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/193",
+      "source_id": "algebra/test/193",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/193",
+      "source_id": "algebra/test/193",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/566",
+      "source_id": "intermediate_algebra/test/566",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/566",
+      "source_id": "intermediate_algebra/test/566",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/566",
+      "source_id": "intermediate_algebra/test/566",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/895",
+      "source_id": "algebra/test/895",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/895",
+      "source_id": "algebra/test/895",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/895",
+      "source_id": "algebra/test/895",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/617",
+      "source_id": "intermediate_algebra/test/617",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/617",
+      "source_id": "intermediate_algebra/test/617",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/617",
+      "source_id": "intermediate_algebra/test/617",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/241",
+      "source_id": "algebra/test/241",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/241",
+      "source_id": "algebra/test/241",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/241",
+      "source_id": "algebra/test/241",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1011",
+      "source_id": "algebra/test/1011",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1011",
+      "source_id": "algebra/test/1011",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1011",
+      "source_id": "algebra/test/1011",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/191",
+      "source_id": "intermediate_algebra/test/191",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/191",
+      "source_id": "intermediate_algebra/test/191",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/191",
+      "source_id": "intermediate_algebra/test/191",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/735",
+      "source_id": "intermediate_algebra/test/735",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/735",
+      "source_id": "intermediate_algebra/test/735",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/735",
+      "source_id": "intermediate_algebra/test/735",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/227",
+      "source_id": "intermediate_algebra/test/227",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/227",
+      "source_id": "intermediate_algebra/test/227",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/227",
+      "source_id": "intermediate_algebra/test/227",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/253",
+      "source_id": "counting_and_probability/test/253",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/253",
+      "source_id": "counting_and_probability/test/253",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/253",
+      "source_id": "counting_and_probability/test/253",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/593",
+      "source_id": "intermediate_algebra/test/593",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/593",
+      "source_id": "intermediate_algebra/test/593",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/593",
+      "source_id": "intermediate_algebra/test/593",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/525",
+      "source_id": "number_theory/test/525",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/525",
+      "source_id": "number_theory/test/525",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/525",
+      "source_id": "number_theory/test/525",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/179",
+      "source_id": "intermediate_algebra/test/179",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/179",
+      "source_id": "intermediate_algebra/test/179",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/179",
+      "source_id": "intermediate_algebra/test/179",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/382",
+      "source_id": "number_theory/test/382",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/382",
+      "source_id": "number_theory/test/382",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/382",
+      "source_id": "number_theory/test/382",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/356",
+      "source_id": "precalculus/test/356",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/356",
+      "source_id": "precalculus/test/356",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/356",
+      "source_id": "precalculus/test/356",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/417",
+      "source_id": "algebra/test/417",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/417",
+      "source_id": "algebra/test/417",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/417",
+      "source_id": "algebra/test/417",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/458",
+      "source_id": "algebra/test/458",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/458",
+      "source_id": "algebra/test/458",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/458",
+      "source_id": "algebra/test/458",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/169",
+      "source_id": "number_theory/test/169",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/169",
+      "source_id": "number_theory/test/169",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/169",
+      "source_id": "number_theory/test/169",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/378",
+      "source_id": "algebra/test/378",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/378",
+      "source_id": "algebra/test/378",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/378",
+      "source_id": "algebra/test/378",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/213",
+      "source_id": "intermediate_algebra/test/213",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/213",
+      "source_id": "intermediate_algebra/test/213",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/213",
+      "source_id": "intermediate_algebra/test/213",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/276",
+      "source_id": "precalculus/test/276",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/276",
+      "source_id": "precalculus/test/276",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/276",
+      "source_id": "precalculus/test/276",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/481",
+      "source_id": "algebra/test/481",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/481",
+      "source_id": "algebra/test/481",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/481",
+      "source_id": "algebra/test/481",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/284",
+      "source_id": "number_theory/test/284",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/284",
+      "source_id": "number_theory/test/284",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/284",
+      "source_id": "number_theory/test/284",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/744",
+      "source_id": "intermediate_algebra/test/744",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/744",
+      "source_id": "intermediate_algebra/test/744",
+      "model_label": "B",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/744",
+      "source_id": "intermediate_algebra/test/744",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/562",
+      "source_id": "algebra/test/562",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/562",
+      "source_id": "algebra/test/562",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/562",
+      "source_id": "algebra/test/562",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/259",
+      "source_id": "geometry/test/259",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/259",
+      "source_id": "geometry/test/259",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/259",
+      "source_id": "geometry/test/259",
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/238",
+      "source_id": "counting_and_probability/test/238",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/238",
+      "source_id": "counting_and_probability/test/238",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/238",
+      "source_id": "counting_and_probability/test/238",
+      "model_label": "C",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/351",
+      "source_id": "precalculus/test/351",
+      "model_label": "A",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/351",
+      "source_id": "precalculus/test/351",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/351",
+      "source_id": "precalculus/test/351",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/203",
+      "source_id": "counting_and_probability/test/203",
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/203",
+      "source_id": "counting_and_probability/test/203",
+      "model_label": "B",
+      "condition": "critique_sft"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/203",
+      "source_id": "counting_and_probability/test/203",
+      "model_label": "C",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/5",
+      "source_id": "geometry/test/5",
+      "model_label": "A",
+      "condition": "matched_teacher"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/5",
+      "source_id": "geometry/test/5",
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/5",
+      "source_id": "geometry/test/5",
+      "model_label": "C",
+      "condition": "critique_sft"
+    }
+  ],
+  "heldout_sha256": "04f5e3311668dddad3db5e5f04d36eadca82a3a1ed07ffc7090a5f6963413a5a"
+}

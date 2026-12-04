@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "training_originals": 44,
+  "conditions": {
+    "base_draft": {
+      "samples": 44,
+      "semantic_pass": 32,
+      "semantic_fail": 8,
+      "semantic_uncertain": 4,
+      "answer_free": 43,
+      "raw_sha256": "f5b8289719abba725b39618765aec470bb0ebd8ab3ed88d9d39c4fcceb50ec47"
+    },
+    "v3_revision": {
+      "samples": 44,
+      "semantic_pass": 37,
+      "semantic_fail": 3,
+      "semantic_uncertain": 4,
+      "answer_free": 43,
+      "raw_sha256": "adebbab193c79ca1541a9e1626f2ce9519bbe5922a4612b5858be1e8ae7c6d5d"
+    },
+    "v4_revision": {
+      "samples": 44,
+      "semantic_pass": 36,
+      "semantic_fail": 5,
+      "semantic_uncertain": 3,
+      "answer_free": 43,
+      "raw_sha256": "e968f6f75255748fc155e51549a88fe0e7b1ee270e3f9eb9d3a9f427632f063a"
+    }
+  },
+  "comparisons_exploratory": {
+    "v4_revision_minus_base_draft": {
+      "known_pairs": 40,
+      "uncertain_pairs_excluded_from_test": 4,
+      "fixed_ids": [
+        50,
+        151,
+        165
+      ],
+      "regressed_ids": [],
+      "net_pass_change_on_known_pairs": 3,
+      "both_pass": 32,
+      "both_fail": 5,
+      "exact_mcnemar_p_exploratory": 0.25,
+      "paired_bootstrap_95_percent_interval_pp": [
+        0.0,
+        17.5
+      ],
+      "bootstrap_original_unit": true,
+      "bootstrap_repetitions": 20000,
+      "bootstrap_seed": 20261129
+    },
+    "v4_revision_minus_v3_revision": {
+      "known_pairs": 40,
+      "uncertain_pairs_excluded_from_test": 4,
+      "fixed_ids": [
+        50
+      ],
+      "regressed_ids": [
+        34,
+        197,
+        495
+      ],
+      "net_pass_change_on_known_pairs": -2,
+      "both_pass": 34,
+      "both_fail": 2,
+      "exact_mcnemar_p_exploratory": 0.625,
+      "paired_bootstrap_95_percent_interval_pp": [
+        -15.0,
+        5.0
+      ],
+      "bootstrap_original_unit": true,
+      "bootstrap_repetitions": 20000,
+      "bootstrap_seed": 20261129
+    },
+    "v3_revision_minus_base_draft": {
+      "known_pairs": 40,
+      "uncertain_pairs_excluded_from_test": 4,
+      "fixed_ids": [
+        34,
+        151,
+        165,
+        197,
+        495
+      ],
+      "regressed_ids": [],
+      "net_pass_change_on_known_pairs": 5,
+      "both_pass": 32,
+      "both_fail": 3,
+      "exact_mcnemar_p_exploratory": 0.0625,
+      "paired_bootstrap_95_percent_interval_pp": [
+        2.5,
+        22.5
+      ],
+      "bootstrap_original_unit": true,
+      "bootstrap_repetitions": 20000,
+      "bootstrap_seed": 20261129
+    }
+  },
+  "reviewer_metrics": {
+    "v3": {
+      "verdict_counts": {
+        "keep": 39,
+        "revise": 5
+      },
+      "confident_keep_on_failed_draft_ids": [
+        41,
+        50,
+        64
+      ],
+      "correctable_failure_detected_ids": [
+        34,
+        151,
+        165,
+        197,
+        495
+      ],
+      "revision_requested_on_correct_draft_ids": [],
+      "uncertain_or_invalid_ids": []
+    },
+    "v4": {
+      "verdict_counts": {
+        "invalid": 40,
+        "revise": 2,
+        "keep": 2
+      },
+      "confident_keep_on_failed_draft_ids": [],
+      "correctable_failure_detected_ids": [
+        50
+      ],
+      "revision_requested_on_correct_draft_ids": [
+        380
+      ],
+      "uncertain_or_invalid_ids": [
+        12,
+        22,
+        24,
+        34,
+        41,
+        44,
+        55,
+        62,
+        64,
+        67,
+        84,
+        85,
+        88,
+        93,
+        103,
+        123,
+        136,
+        140,
+        151,
+        152,
+        162,
+        165,
+        183,
+        197,
+        202,
+        213,
+        214,
+        215,
+        216,
+        217,
+        231,
+        241,
+        249,
+        251,
+        332,
+        346,
+        361,
+        371,
+        491,
+        495
+      ]
+    }
+  },
+  "blind_contract_summary": {
+    "samples": 44,
+    "schema_valid": 21,
+    "raw_sha256": "82f1843da4a6db42cbcb9309e74c8e7a8c63a986fd00abec0217bf020b0ad045",
+    "estimated_usage_cost_cny": "1.158273",
+    "total_output_tokens": 33766,
+    "total_input_tokens": 27399,
+    "bill_verified": false
+  },
+  "statement_audit_summary": {
+    "samples": 44,
+    "schema_valid": 4,
+    "raw_sha256": "8b8d173bb50f2841069a6d03290610953df3b46bd378598d44740c5744489f61",
+    "estimated_usage_cost_cny": "2.765853",
+    "total_output_tokens": 76938,
+    "total_input_tokens": 76503,
+    "bill_verified": false
+  },
+  "accepted_v4_candidate_ids": [
+    50,
+    130,
+    158,
+    380
+  ],
+  "accepted_unchanged_from_draft": 1,
+  "accepted_changed_from_draft": 3,
+  "initial_blind_batch_sha256": {
+    "quality_review_batch01.json": "9c266c45688c20d78b36712a263bce222ed246e4d9cc50eab6ef695a2c0b9a3c",
+    "quality_review_batch02.json": "4a8ad09f882c6e24611fb221ab521a3d0a05947666f373c0d079653dd3043d97",
+    "quality_review_batch03.json": "879f87e491284b50117a22d2801a0b9c03c812672fe1f8f26f4605db867b9059",
+    "quality_review_batch04.json": "ef0a704753651a294eb01da8692f9223f4e2596d64b99c08c86f6bbbfa5a44e7"
+  },
+  "lead_adjudication_sha256": "44f180c2c68ab33b3bdc54dbaba8b97635a612ea3a5e882a239eb39139d57483",
+  "feedback_safety_review_sha256": "73808679ba5a8a803ab3ca059d1fba02c4175d4f9c15470f5c66ffc29244ca9b",
+  "quality_review_protocol_sha256": "b534368b2cf265915076117ce6c93deb9c2c27d95d8ba25aff4716a6d156e3a0",
+  "anonymous_outputs_sha256": "c2193b0b2b1ef0a084535750a90f8c38e5bb4d35b1525a9b10e6bcdf19d35ac5",
+  "model_training_performed": false,
+  "heldout_outputs_generated": false,
+  "independent_human_gold": false,
+  "interpretation": "Training-pool validation of a higher-cost two-stage reviewer bundle. This is not a demonstration of new-question model improvement or an isolated causal mechanism."
+}

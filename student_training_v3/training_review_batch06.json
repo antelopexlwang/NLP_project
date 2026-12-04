@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "batch": 6,
+  "training_review_protocol_sha256": "20b446b993622b1990b41b6f2709307bf18ad7b40b4a2677bda49077c24bb870",
+  "revision_raw_sha256": "adebbab193c79ca1541a9e1626f2ce9519bbe5922a4612b5858be1e8ae7c6d5d",
+  "source_answer_field_used": false,
+  "evaluation_outputs_used": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 332,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "独立核对后，draft与final均保留三个正实数输出、三者乘积再乘总和等于1的稳定约束，以及最小化(Alpha+Bravo)(Bravo+Charlie)的目标；final逐字保留正确draft，无纠错也未引新错。教师keep仅逐项确认现有约束和目标，没有给出四数组替代模型、答案或解法。final只列模型，未求出最小值。保存的重写strict_json/schema_valid/teacher_critique_valid均为true，truncated为false；独立解析四个字符串数组有效。"
+    },
+    {
+      "source_id": 346,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "teacher_cube_root_domain_rationale_imprecise"
+      ],
+      "note": "draft与final均以正调谐长度为未知量，保留stress=x^2-4x+4、harmonic=cube root(stress)、harmonic=16及求正长度的目标。额外stress>=0与harmonic>=0不改变任务：前者由平方式恒非负支持，后者也由给定harmonic=16支持。实立方根本身允许负被开方数，不能把教师所谓与开立方根一致当作必要域的依据；本题通过是独立检查冗余条件后得出。final逐字保留draft，没有输出长度或求解步骤。教师仅确认与提醒保留，没有代写；保存及独立四数组schema检查通过，无截断。"
+    },
+    {
+      "source_id": 361,
+      "draft_semantic_status": "uncertain",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "ambiguous_coordinate_domain"
+      ],
+      "warnings": [
+        "teacher_invalid_one_side_wlog_argument",
+        "unchanged_uncertain_draft"
+      ],
+      "note": "draft与final相同：写horizontal distance属于[0,infinity)、distance^2=8*height、三锚点在抛物面、一个在最低点及三边等长。若distance是绝对横向距离，非负域可以合法，但还需锚点的支侧/平面位置来确定两点间距离；文本只泛称anchor point position，未明确这些位置与非负distance如何配合。若把distance作为直接平面横坐标，则只剩一支，改变原题。不能据教师keep消除该歧义：教师声称三角形可在一侧无损一般性是错误的；从顶点到另两点的等长条件和抛物线关系可知它们绝对横向距离相等，非退化时必须在相反两支。尚不能确认最终模型完整保留这种几何关系，按协议uncertain拒收。final无数值边长或解法；教师是局部确认而非答案或完整替代模型，teacher_no_answer为true不代表其论证正确。重写schema及保存守卫均通过，无截断。"
+    },
+    {
+      "source_id": 371,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与final逐字相同且独立语义通过：三系数均为实数，Voltage(t)=a*t^2+b*t+c，对闭区间[0,1]中的所有t施加绝对值不超过1，并最大化三系数绝对值之和。全称量词、端点、绝对值及优化目标均未丢失。教师只说保持变量和结构，不给数值答案、求解或替代模型；final也不含已求结果。重写strict_json/schema_valid/teacher_critique_valid均为true，未截断，独立四数组解析有效。"
+    },
+    {
+      "source_id": 380,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "redundant_positive_domain",
+        "teacher_physical_justification_not_equivalence_proof"
+      ],
+      "note": "draft与final均保留abs(speed^2-81)/(speed*(speed-36))<0以及求全体满足速度的目标；final把domains中的定义改写为公式但数学内容未变。原题没有显式x>0，但该附加条件是冗余而非错误：分子非负，严格负比值要求分母speed*(speed-36)为负，已排除非正speed；比值公式也隐含分母不得为零。不依赖教师以现实速度正性作出的解释，而是按不等式本身验证等价。没有列出解集或任何已求临界数值。教师仅确认现有draft，无代写；保存守卫和独立四数组schema检查通过，无截断。"
+    },
+    {
+      "source_id": 491,
+      "draft_semantic_status": "fail",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "component_option_count_mismatch",
+        "teacher_missed_draft_error"
+      ],
+      "warnings": [
+        "unchanged_incorrect_draft"
+      ],
+      "note": "ori_question给定1 pair of googly eyes；场景对应unique pair of headlight arrangements，并明确成对组件不能混搭。draft却将headlights定义为{arrangement1,arrangement2}两个可选择的整组选项，增加一个本不存在的二选一维度，改变组合计数任务。final逐字保留该错误；可选屋顶三种加缺省、其余各二选一与配对不可混搭虽保留，但不能抵消眼睛/车灯选项数错误。教师keep及准确反映选项的陈述漏检了该数据错误。教师没有给最终计数或完整成品模型，final也未算出计数，所以两个非答案字段仍为true；语义fail导致拒收。重写schema有效、无截断且保存teacher_critique_valid=true，形式合格不等于内容正确。"
+    },
+    {
+      "source_id": 495,
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [
+        "draft_denominator_sign_overrestriction"
+      ],
+      "warnings": [
+        "teacher_mislabels_redundant_bounds_as_errors",
+        "domain_target_projection"
+      ],
+      "note": "draft把分母stability factor限制为>0，并称仅此时效率定义，错误排除了分母为负但非零的合法输入，故draft fail。final将所有该条件改为非零，保留offset=x-2>0、reaction=log10(offset)、balance=2-reaction>0、factor=log10(balance)，正确纠正分母域。final写x>2是原题offset>0的直接等价域表达，deviation属于(-infinity,0)也由已有域得到，没有输出完整定义域区间、数值边界计算或解法。教师对draft的x>0、deviation<2提出错误指责：它们是较宽但冗余的约束，不会独立改变可行域；真正需改的是分母的正性。教师给的是这些局部条件修正，未给四数组成品或最终域。final没有显式写效率等于分子/分母，但原题只求定义域，分子2-x对所有实数有定义，final列出的嵌套对数合法性与分母非零条件恰好保留目标定义域，属于可证明等价的目标投影，并非靠答案巧合通过。重写schema及保存守卫均有效，无截断，未引入新的语义错误。"
+    }
+  ]
+}

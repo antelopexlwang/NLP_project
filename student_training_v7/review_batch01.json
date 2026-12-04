@@ -1,0 +1,28 @@
+{
+  "anonymous_outputs_sha256": "d3bbdba3848b60df76540ca58d3de3b63e2db9cd158a2109b3a796a9b53ac85e",
+  "condition_labels_seen": false,
+  "source_answers_used": false,
+  "samples": [
+    {"item":"Q01","label":"A","status":"pass","reason":"正用量的乘积固定为2，最小化金属四次方、聚合物平方的4倍与催化剂四次方的4倍之和；若允许非零负数，分别取绝对值不改乘积或成本。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q01","label":"B","status":"pass","reason":"三个正用量正确对应各自的成本项，强度等于用量乘积并固定为2，目标为最小化总成本。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q01","label":"C","status":"pass","reason":"用量乘积等于2，三项总成本的次数和系数正确；附列的总成本非负由该公式推出，不另加限制。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q02","label":"A","status":"uncertain","reason":"题面的 between 未确定是否允许偏压 −2 和电阻 3，输出采用闭区间；这两个端点能否取到影响最大值是否存在。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q02","label":"B","status":"uncertain","reason":"乘积与电导定义保留，但输出采用闭区间；题面未说明偏压 −2 和电阻 3 是否可取，开放有利端点时只有上确界。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q02","label":"C","status":"uncertain","reason":"输出采用闭区间，但题面未明确边界能否取到；乘积在偏压 −2、电阻 3 的边界最有利，排除任一端点即影响最大值的存在。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q03","label":"A","status":"uncertain","reason":"把四次项系数设为1，但题面也可读作次数至多四且实际最高次项首一，因而允许以1、2、3为根的首一三次式。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q03","label":"B","status":"uncertain","reason":"保留了次数至多四与实际最高次项首一，但题面也可读作恰为四次；两种理解对两点评估之和未必等价。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q03","label":"C","status":"uncertain","reason":"指定恰为四次且四次项系数为1；题面未排除首一三次式，而这一读法会改变两点评估之和。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q04","label":"A","status":"pass","reason":"求0至999范围内的整数，使其与997的乘积模1000同余于1，域、逆元关系和目标一致。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q04","label":"B","status":"pass","reason":"规范代表元的范围和997的模1000逆元条件正确；互素性支持题中给定的唯一性。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q04","label":"C","status":"pass","reason":"将加扰和解扰分别写为模1000乘法，乘子乘积取模为1恰好使复合映射还原循环内任意原数。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q05","label":"A","status":"uncertain","reason":"输出保留三对已测力及两场的线性组合，但题面没给足交互规则，无法据三个测量确定复合场的交互。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q05","label":"B","status":"uncertain","reason":"题面没有规定如何由三对已测交互推导新交互；输出另设复合场交互为两场相加，这不由已测力或场定义推出。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q05","label":"C","status":"uncertain","reason":"题面未定义足以外推的交互运算，输出擅设为两场相加；南北应为同轴的相反方向，不是三元组中两个独立分量。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q06","label":"A","status":"pass","reason":"第n天的铺设量为从1至n的数位串联，先对八天求和再取模9的规范余数，未误取最后一天。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q06","label":"B","status":"pass","reason":"连续数位拼接规定八天每日铺设量，累计和对每组9块取余，符号目标足以确定该余数。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q06","label":"C","status":"pass","reason":"连续数位拼接规定每日正整数铺设量，八天累计铺设量取模9，余数限定在0至8。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q07","label":"A","status":"uncertain","reason":"三个严格三角不等式正确，但从0至3米的库存随机选取并未规定均匀性或两件长度的联合分布。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q07","label":"B","status":"uncertain","reason":"矩形域和严格三角不等式只确定可成三角形的事件；题面未给联合抽样分布，不能仅由域求概率。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q07","label":"C","status":"uncertain","reason":"题面只给库存长度范围，并未保证各长度连续均匀；即便两边各自均匀，仍需联合分布才能求事件概率。","error_types":[],"unsolicited_computation":false}
+  ]
+}

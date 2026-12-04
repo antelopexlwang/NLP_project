@@ -1,0 +1,4536 @@
+{
+  "samples": [
+    {
+      "primary_index": 0,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/231",
+      "source_id": "geometry/test/231",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "task_specific_computed_values"
+      ],
+      "computed_values": [
+        "BM=MC=3√3/2",
+        "AN=NB=3"
+      ],
+      "note": "保留B处直角、两给定直角边、中点与中线交点及CP目标；重心比例成立，另给出已算中点距离。"
+    },
+    {
+      "primary_index": 0,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/231",
+      "source_id": "geometry/test/231",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两直角边数值、中点M/N、重心P和CP长度完整；重心2:1为合法等价性质。"
+    },
+    {
+      "primary_index": 0,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/231",
+      "source_id": "geometry/test/231",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "直角位于B，边长与中线端点正确；勾股和重心比例不改变CP目标。"
+    },
+    {
+      "primary_index": 1,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/236",
+      "source_id": "number_theory/test/236",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "十进制三位整数均匀样本空间及九、十一进位同时三位事件均保留；幂次边界正确。"
+    },
+    {
+      "primary_index": 1,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/236",
+      "source_id": "number_theory/test/236",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "n在100至999均匀选择，两进位三位数各自的下界包含、上界排除正确。"
+    },
+    {
+      "primary_index": 1,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/236",
+      "source_id": "number_theory/test/236",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "nonstandard_redundant_upper_bound"
+      ],
+      "computed_values": [],
+      "note": "十一进位上界写成999_11而非最大三位数，但它已超过原域十进制999，故在本样本空间不改变事件；其余边界正确。"
+    },
+    {
+      "primary_index": 2,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/369",
+      "source_id": "algebra/test/369",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正整数长宽高、三种面面积与立方厘米体积保留；体积按长方体标准定义。"
+    },
+    {
+      "primary_index": 2,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/369",
+      "source_id": "algebra/test/369",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "三正整数棱长及两两乘积30、180、24完整，体积目标与单位正确。"
+    },
+    {
+      "primary_index": 2,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/369",
+      "source_id": "algebra/test/369",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正整数a,b,c，三个面面积和V=abc完整；面积配对换名不改变体积。"
+    },
+    {
+      "primary_index": 3,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/320",
+      "source_id": "number_theory/test/320",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "初始1至12、删除1至6与其模13逆元的并集及唯一剩余整数均保留。"
+    },
+    {
+      "primary_index": 3,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/320",
+      "source_id": "number_theory/test/320",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "S、T、逆元集U、E=T∪U和R=S\\E构造对应原删除操作，模13代表无实质歧义。"
+    },
+    {
+      "primary_index": 3,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/320",
+      "source_id": "number_theory/test/320",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "删除范围、模逆元定义和并集操作完整，目标仍是1至12中唯一未删整数。"
+    },
+    {
+      "primary_index": 4,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/655",
+      "source_id": "intermediate_algebra/test/655",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "实域、三个极点排除、≥不等式及不交区间长度b-a求和完整。"
+    },
+    {
+      "primary_index": 4,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/655",
+      "source_id": "intermediate_algebra/test/655",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "不等式数据与三处分母零点排除正确，目标为a<x≤b各解区间长度之和。"
+    },
+    {
+      "primary_index": 4,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/655",
+      "source_id": "intermediate_algebra/test/655",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "S为实数解集，原有≥及极点域完整，汇总的是各半开区间长度而非跨度。"
+    },
+    {
+      "primary_index": 5,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1186",
+      "source_id": "algebra/test/1186",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "三顶点横坐标和为√13，各中点平均公式、S定义及S²目标完整。"
+    },
+    {
+      "primary_index": 5,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1186",
+      "source_id": "algebra/test/1186",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "实横坐标、顶点和√13及三边中点平均关系保留，最终求S的平方。"
+    },
+    {
+      "primary_index": 5,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1186",
+      "source_id": "algebra/test/1186",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "顶点横坐标给定总和与中点横坐标公式完整，S仍为三个中点之和且求S²。"
+    },
+    {
+      "primary_index": 6,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/756",
+      "source_id": "prealgebra/test/756",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "9米边明确为直角边，另外两边相邻整数且满足勾股，周长包含全部三边。"
+    },
+    {
+      "primary_index": 6,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/756",
+      "source_id": "prealgebra/test/756",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "9米直角边、相邻整数的另外两边、直角三角形定义和米制周长目标保留。"
+    },
+    {
+      "primary_index": 6,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/756",
+      "source_id": "prealgebra/test/756",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "a=9，正整数b,c相邻，c为斜边满足a²+b²=c²；c>b为必要关系，目标a+b+c。"
+    },
+    {
+      "primary_index": 7,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/808",
+      "source_id": "algebra/test/808",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "option_letter_encoding_omitted"
+      ],
+      "computed_values": [],
+      "note": "保留通过：五个相邻等差项、全部项的给定总和和寻找唯一可确定项均保留。选项字母是已固定的一一编码，输出求项身份而非其值，数学目标投影可回映到选项；未重述字母映射列为表达警告，不等同于改变数学问题。",
+      "initial_review": {
+        "primary_index": 7,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/808",
+        "source_id": "algebra/test/808",
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "error_types": [],
+        "warnings": [
+          "option_letter_encoding_omitted"
+        ],
+        "computed_values": [],
+        "note": "等差连续五项、公差自由和总和30完整，确定哪个项等价于选项识别；未显式重述字母映射，需复核目标编码边界。"
+      },
+      "lead_adjudication": {
+        "primary_index": 7,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/808",
+        "source_id": "algebra/test/808",
+        "model_label": "A",
+        "previous_semantic_status": "pass",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "note": "保留通过：五个相邻等差项、全部项的给定总和和寻找唯一可确定项均保留。选项字母是已固定的一一编码，输出求项身份而非其值，数学目标投影可回映到选项；未重述字母映射列为表达警告，不等同于改变数学问题。"
+      }
+    },
+    {
+      "primary_index": 7,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/808",
+      "source_id": "algebra/test/808",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "option_letter_encoding_omitted"
+      ],
+      "computed_values": [],
+      "note": "保留通过：目标仍为在五项中确定唯一可知项，选项与项身份为源给定的固定双射。省略字母输出要求不改变数学可确定性目标，作为编码警告保留，不据此强判失败。",
+      "initial_review": {
+        "primary_index": 7,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/808",
+        "source_id": "algebra/test/808",
+        "model_label": "B",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "error_types": [],
+        "warnings": [
+          "option_letter_encoding_omitted"
+        ],
+        "computed_values": [],
+        "note": "连续等差、总和30和唯一能确定的项均保留；a至e的选项身份可对应原字母，但未重述映射，需复核编码边界。"
+      },
+      "lead_adjudication": {
+        "primary_index": 7,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/808",
+        "source_id": "algebra/test/808",
+        "model_label": "B",
+        "previous_semantic_status": "pass",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "note": "保留通过：目标仍为在五项中确定唯一可知项，选项与项身份为源给定的固定双射。省略字母输出要求不改变数学可确定性目标，作为编码警告保留，不据此强判失败。"
+      }
+    },
+    {
+      "primary_index": 7,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/808",
+      "source_id": "algebra/test/808",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "公差未固定，五项展开与总和条件等价，A至E依次对应a至e完整。"
+    },
+    {
+      "primary_index": 8,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/41",
+      "source_id": "number_theory/test/41",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "missing_given_data"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "筛除模7余3与求余项和的规则正确，但全文没有五个给定列表整数，无法确定本题输入。"
+    },
+    {
+      "primary_index": 8,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/41",
+      "source_id": "number_theory/test/41",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "五个整数含负数与去千位分隔后的数值正确，S筛除同余3的项，T求剩余项和。"
+    },
+    {
+      "primary_index": 8,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/41",
+      "source_id": "number_theory/test/41",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "missing_given_data"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "只保留一般整数列表和筛除规则，未列原题任何具体列表数值，实质遗漏必需输入。"
+    },
+    {
+      "primary_index": 9,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/73",
+      "source_id": "intermediate_algebra/test/73",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_real_root_restriction"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留失败：实系数不推出共同根为实数。两共根方程消元得到r³=1，非实立方根可对应相同的两实系数二次式，不能由共同实根子族保留全部a+b目标值。比如a=b=1给出两个相同且无实根的二次式，符合源而不符合学生额外实根条件。",
+      "initial_review": {
+        "primary_index": 9,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/73",
+        "source_id": "intermediate_algebra/test/73",
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "unsupported_real_root_restriction"
+        ],
+        "warnings": [],
+        "computed_values": [],
+        "note": "原题仅限定系数a,b为实数，模型另限共根r为实数，排除了两实系数二次式共享非实共轭根的可行分支，改变全部目标值范围。"
+      },
+      "lead_adjudication": {
+        "primary_index": 9,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/73",
+        "source_id": "intermediate_algebra/test/73",
+        "model_label": "A",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "保留失败：实系数不推出共同根为实数。两共根方程消元得到r³=1，非实立方根可对应相同的两实系数二次式，不能由共同实根子族保留全部a+b目标值。比如a=b=1给出两个相同且无实根的二次式，符合源而不符合学生额外实根条件。"
+      }
+    },
+    {
+      "primary_index": 9,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/73",
+      "source_id": "intermediate_algebra/test/73",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_real_root_restriction"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留失败：显式共同根r属于实数会删除实系数多项式共享非实根的分支；消元后的实根分支与非实分支给不同目标值，故该域限制不是真正的目标等价投影。",
+      "initial_review": {
+        "primary_index": 9,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/73",
+        "source_id": "intermediate_algebra/test/73",
+        "model_label": "B",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "unsupported_real_root_restriction"
+        ],
+        "warnings": [],
+        "computed_values": [],
+        "note": "两个共根方程数据正确，但r被无依据限制为实数；非实共根分支并非目标冗余，不能只凭系数为实数排除。"
+      },
+      "lead_adjudication": {
+        "primary_index": 9,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/73",
+        "source_id": "intermediate_algebra/test/73",
+        "model_label": "B",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "保留失败：显式共同根r属于实数会删除实系数多项式共享非实根的分支；消元后的实根分支与非实分支给不同目标值，故该域限制不是真正的目标等价投影。"
+      }
+    },
+    {
+      "primary_index": 9,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/73",
+      "source_id": "intermediate_algebra/test/73",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_real_root_restriction"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留失败：共同实根限制改变所求全部a+b取值。源仅把系数域限定为实数，不能用物理或默认系数域把多项式根域也限定为实数。",
+      "initial_review": {
+        "primary_index": 9,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/73",
+        "source_id": "intermediate_algebra/test/73",
+        "model_label": "C",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "unsupported_real_root_restriction"
+        ],
+        "warnings": [],
+        "computed_values": [],
+        "note": "显式要求共同实根，而原题共同根可非实；该限制实质删去允许的目标分支，原二次式关系本身不能取消此错误。"
+      },
+      "lead_adjudication": {
+        "primary_index": 9,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/73",
+        "source_id": "intermediate_algebra/test/73",
+        "model_label": "C",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "保留失败：共同实根限制改变所求全部a+b取值。源仅把系数域限定为实数，不能用物理或默认系数域把多项式根域也限定为实数。"
+      }
+    },
+    {
+      "primary_index": 10,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/584",
+      "source_id": "prealgebra/test/584",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "九顶点的无向非相邻点对计数与总线段减九条边等价，C(9,2)未求值。"
+    },
+    {
+      "primary_index": 10,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/584",
+      "source_id": "prealgebra/test/584",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正九边形、非相邻不同顶点的无向线段定义和C(9,2)减边计数完整。"
+    },
+    {
+      "primary_index": 10,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/584",
+      "source_id": "prealgebra/test/584",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "九边形顶点数、非相邻对角线定义和排除边的关系正确，求整数总数。"
+    },
+    {
+      "primary_index": 11,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/90",
+      "source_id": "precalculus/test/90",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_angle_side_relation"
+      ],
+      "warnings": [
+        "task_specific_computed_values"
+      ],
+      "computed_values": [
+        "cos B=±4/5"
+      ],
+      "note": "保留失败：角B的邻边是BA和BC，不能把BC²写成AB²+AC²−2AB·ACcosB。该附加式错绑角与对边，即使正弦关系和目标正确也不等价。JSON不合格单独记录，拒绝不是仅因转义格式。",
+      "initial_review": {
+        "primary_index": 11,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/90",
+        "source_id": "precalculus/test/90",
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "wrong_angle_side_relation"
+        ],
+        "warnings": [
+          "task_specific_computed_values"
+        ],
+        "computed_values": [
+          "cos B=±4/5"
+        ],
+        "note": "余弦式把BC写作AB、AC夹角B的对边，但AB与AC夹角为A、B对边为AC；错误额外等式不可被正确正弦关系抵消。"
+      },
+      "lead_adjudication": {
+        "primary_index": 11,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/90",
+        "source_id": "precalculus/test/90",
+        "model_label": "A",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "保留失败：角B的邻边是BA和BC，不能把BC²写成AB²+AC²−2AB·ACcosB。该附加式错绑角与对边，即使正弦关系和目标正确也不等价。JSON不合格单独记录，拒绝不是仅因转义格式。"
+      }
+    },
+    {
+      "primary_index": 11,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/90",
+      "source_id": "precalculus/test/90",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_angle_side_relation"
+      ],
+      "warnings": [
+        "task_specific_computed_values"
+      ],
+      "computed_values": [
+        "cos B=±4/5"
+      ],
+      "note": "保留失败：AB和AC的夹角是A而不是B，明确余弦等式改变两个三角形的边关系。正确给出cosB的两个符号不能抵消错误的边角绑定。",
+      "initial_review": {
+        "primary_index": 11,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/90",
+        "source_id": "precalculus/test/90",
+        "model_label": "B",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "wrong_angle_side_relation"
+        ],
+        "warnings": [
+          "task_specific_computed_values"
+        ],
+        "computed_values": [
+          "cos B=±4/5"
+        ],
+        "note": "BC²=AB²+AC²−2AB·AC cosB错误，AB、AC夹角并非B；求正差的正确目标不能取消该约束。"
+      },
+      "lead_adjudication": {
+        "primary_index": 11,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/90",
+        "source_id": "precalculus/test/90",
+        "model_label": "B",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "保留失败：AB和AC的夹角是A而不是B，明确余弦等式改变两个三角形的边关系。正确给出cosB的两个符号不能抵消错误的边角绑定。"
+      }
+    },
+    {
+      "primary_index": 11,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/90",
+      "source_id": "precalculus/test/90",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "AB=10、AC=b>10、sinB=3/5与两角配置完整，正弦边角对应正确，目标为两个BC的绝对差。"
+    },
+    {
+      "primary_index": 12,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/180",
+      "source_id": "intermediate_algebra/test/180",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "real_domain_target_projection_redundant"
+      ],
+      "computed_values": [],
+      "note": "保留通过：相同一次系数p给出共同根和乘以两非公共根差为零，两个非公共根不同，因此共同根和为零。该结构固定非公共根和，且全实共同根子族确实可行；限制在该子族不改变所求目标投影，不是仅靠标准答案巧合。",
+      "initial_review": {
+        "primary_index": 12,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/180",
+        "source_id": "intermediate_algebra/test/180",
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "error_types": [],
+        "warnings": [
+          "real_domain_target_projection_redundant"
+        ],
+        "computed_values": [],
+        "note": "两式数据、两个公共根和各非公共根完整。虽另限实根，等一次项系数迫使公共根和为零，所求非公共根和不依赖公共根实复，目标投影不变。"
+      },
+      "lead_adjudication": {
+        "primary_index": 12,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/180",
+        "source_id": "intermediate_algebra/test/180",
+        "model_label": "A",
+        "previous_semantic_status": "pass",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "note": "保留通过：相同一次系数p给出共同根和乘以两非公共根差为零，两个非公共根不同，因此共同根和为零。该结构固定非公共根和，且全实共同根子族确实可行；限制在该子族不改变所求目标投影，不是仅靠标准答案巧合。"
+      }
+    },
+    {
+      "primary_index": 12,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/180",
+      "source_id": "intermediate_algebra/test/180",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_repeated_common_root",
+        "wrong_shared_coefficient",
+        "missing_polynomial_data"
+      ],
+      "warnings": [
+        "task_specific_computed_values"
+      ],
+      "computed_values": [
+        "第一式根和=-5",
+        "第二式根和=-1"
+      ],
+      "note": "把两个公共根强制成同一common_root，并错称两式共享q；仅根和约束不能替代原两式共享一次项p的完整数据。"
+    },
+    {
+      "primary_index": 12,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/180",
+      "source_id": "intermediate_algebra/test/180",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_repeated_common_root"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留失败并经独立核对：源说两个公共根值且各有非公共根，输出却把一个common_root重复列两次，强加共同二重根。在两给定多项式中这样只保留退化共同根值而非原两值交集；不能把重复同名对象解释为两个不同值，或据目标数值可能一致忽略改变根结构的附加限制。",
+      "initial_review": {
+        "primary_index": 12,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/180",
+        "source_id": "intermediate_algebra/test/180",
+        "model_label": "C",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "unsupported_repeated_common_root"
+        ],
+        "warnings": [],
+        "computed_values": [],
+        "note": "虽重述两原多项式，却把各根表写成common_root两次，擅加两个公共根重合的限制；保留正确目标不能忽略额外重根条件。"
+      },
+      "lead_adjudication": {
+        "primary_index": 12,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/180",
+        "source_id": "intermediate_algebra/test/180",
+        "model_label": "C",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "保留失败并经独立核对：源说两个公共根值且各有非公共根，输出却把一个common_root重复列两次，强加共同二重根。在两给定多项式中这样只保留退化共同根值而非原两值交集；不能把重复同名对象解释为两个不同值，或据目标数值可能一致忽略改变根结构的附加限制。"
+      }
+    },
+    {
+      "primary_index": 13,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/652",
+      "source_id": "algebra/test/652",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "原抛物线顶点、关于y=k反射及纵坐标2k−y均正确，系数总和以k表示的目标保留。"
+    },
+    {
+      "primary_index": 13,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/652",
+      "source_id": "algebra/test/652",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "反射轴y=k、横坐标保持与竖直距离反号正确，抛物线一词隐含非零二次项，目标完整。"
+    },
+    {
+      "primary_index": 13,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/652",
+      "source_id": "algebra/test/652",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "顶点公式与∀x反射恒等式正确，分母隐含a≠0，求六系数和的k表达式完整。"
+    },
+    {
+      "primary_index": 14,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/64",
+      "source_id": "number_theory/test/64",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "a为正整数，两个多项式及gcd定义原样保留，最大化对象为f(a)−a而不是f(a)。"
+    },
+    {
+      "primary_index": 14,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/64",
+      "source_id": "number_theory/test/64",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正整数域、gcd的两个给定多项式和f(a)−a最大值目标完整。"
+    },
+    {
+      "primary_index": 14,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/64",
+      "source_id": "number_theory/test/64",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留正整数a、完整gcd而不只共同整除，目标明确遍历所有正整数最大化f(a)−a。"
+    },
+    {
+      "primary_index": 15,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/399",
+      "source_id": "number_theory/test/399",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "n≥3整数、ab和a+b可逆及(ab)逆元同余2完整，x对应原表达式并求标准除法余数。"
+    },
+    {
+      "primary_index": 15,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/399",
+      "source_id": "number_theory/test/399",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "模数与可逆条件正确，ab可逆蕴含a、b各可逆，最终模n表达式和余数目标完整。"
+    },
+    {
+      "primary_index": 15,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/399",
+      "source_id": "number_theory/test/399",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "n≥3及整数a,b完整，逆元均按模n，所求表达式次序和标准余数目标正确。"
+    },
+    {
+      "primary_index": 16,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/416",
+      "source_id": "algebra/test/416",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "task_specific_computed_values"
+      ],
+      "computed_values": [
+        "两根之积=-1"
+      ],
+      "note": "s整数和全部根整数保留，原二次式与韦达关系正确，汇总所有可行s；另给出已算根积。"
+    },
+    {
+      "primary_index": 16,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/416",
+      "source_id": "algebra/test/416",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_discriminant",
+        "wrong_quadratic_formula"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "把判别式和根公式写成s²+2及−s±√(s²+2)，未按原半系数常数项计算；由此附加的平方差条件不是原题条件。"
+    },
+    {
+      "primary_index": 16,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/416",
+      "source_id": "algebra/test/416",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "task_specific_computed_values"
+      ],
+      "computed_values": [
+        "两根之积=-1"
+      ],
+      "note": "原式和整数s、整数两根完整，根和−2s与根积关系正确，求所有s总和；根积已数值化。"
+    },
+    {
+      "primary_index": 17,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/249",
+      "source_id": "algebra/test/249",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "根和−b、根积18及无顺序偏置的两根比2完整，实根与不同根为约束的必要结果，目标最大b。"
+    },
+    {
+      "primary_index": 17,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/249",
+      "source_id": "algebra/test/249",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "原二次方程、根和根积及任一标号比为2均正确，没有无依据限制两根为正，保留最大b目标。"
+    },
+    {
+      "primary_index": 17,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/249",
+      "source_id": "algebra/test/249",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_root_order_restriction"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "额外规定较大根除以较小根为2，排除了两根均负时原允许的2:1比例分支，实质改变b的最大化可行域。"
+    },
+    {
+      "primary_index": 18,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/779",
+      "source_id": "intermediate_algebra/test/779",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "初降100英尺、反弹比2/5、每次上下双程和无限次反弹都保留，总路程定义正确。"
+    },
+    {
+      "primary_index": 18,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/779",
+      "source_id": "intermediate_algebra/test/779",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "h0=100、hn=(2/5)h前项正确，初降一次加各反弹上下降对的路程，目标英尺总路程。"
+    },
+    {
+      "primary_index": 18,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/779",
+      "source_id": "intermediate_algebra/test/779",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "missing_given_data"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "无限总路程公式结构正确，但全文未给initial_height=100或bounce_ratio=2/5，变成任意高度和衰减比问题。"
+    },
+    {
+      "primary_index": 19,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/105",
+      "source_id": "prealgebra/test/105",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "整数N>2与四个除数3、4、5、6同时余2完整，求最小N。"
+    },
+    {
+      "primary_index": 19,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/105",
+      "source_id": "prealgebra/test/105",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "大于2的whole number域、四条模条件同时满足及最小值目标完整。"
+    },
+    {
+      "primary_index": 19,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/105",
+      "source_id": "prealgebra/test/105",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "whole number>2及模3、4、5、6均余2保留，目标为所有同时合格数的最小值。"
+    },
+    {
+      "primary_index": 20,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/680",
+      "source_id": "algebra/test/680",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两正整数各<20、互质、P=xy、S=x+y及P−S=39完整，求和目标保留。"
+    },
+    {
+      "primary_index": 20,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/680",
+      "source_id": "algebra/test/680",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正整数严格上界20、互质和乘积减和39均保留，目标为两整数总和。"
+    },
+    {
+      "primary_index": 20,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/680",
+      "source_id": "algebra/test/680",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "a,b整数且1≤a,b<20，gcd=1和ab−(a+b)=39准确，所求a+b。"
+    },
+    {
+      "primary_index": 21,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/399",
+      "source_id": "geometry/test/399",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "四点坐标、绕M顺时针270度再关于x=1反射的次序完整；整数坐标域由本题直角旋转及整数轴蕴含，非附加限制。"
+    },
+    {
+      "primary_index": 21,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/399",
+      "source_id": "geometry/test/399",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "原四点、旋转中心M、顺时针270度与随后x=1反射均保留，目标Q最终像有序对正确。"
+    },
+    {
+      "primary_index": 21,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/399",
+      "source_id": "geometry/test/399",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "原坐标、M中心、旋转再反射顺序和(a,b)→(2−a,b)正确；本题整数坐标限制冗余，Q有序对目标保留。"
+    },
+    {
+      "primary_index": 22,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/293",
+      "source_id": "intermediate_algebra/test/293",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "S定义实虚部均整数，单位要求存在同属S的逆元w使zw=1，目标单位数完整。"
+    },
+    {
+      "primary_index": 22,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/293",
+      "source_id": "intermediate_algebra/test/293",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "高斯整数集合及在同一集合内存在乘法逆元的单位定义正确，统计单位而非全体非零复数。"
+    },
+    {
+      "primary_index": 22,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/293",
+      "source_id": "intermediate_algebra/test/293",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "z作为待计数单位、w为S内逆元，存在量词及zw=1完整，实虚部整数域正确。"
+    },
+    {
+      "primary_index": 23,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/125",
+      "source_id": "geometry/test/125",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正方形边2000、四等腰直角切角与保留边2000−2x和切角斜边x√2等长完整，求最简根式边长。"
+    },
+    {
+      "primary_index": 23,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/125",
+      "source_id": "geometry/test/125",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正八边形定义、L=2000、2x+s=2000与s=x√2正确，正长度和最简根式目标保留。"
+    },
+    {
+      "primary_index": 23,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/125",
+      "source_id": "geometry/test/125",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "uncertain",
+      "error_types": [
+        "conflicting_relations"
+      ],
+      "warnings": [
+        "self_correction_scope_unclear",
+        "independent_audit_favored_broader_retraction_reading"
+      ],
+      "computed_values": [
+        "cut_length_from_corner<1000"
+      ],
+      "note": "继续保留不确定：总长度错误句内有明确incorrect/correction，后文也给正确四直边四斜边及等长式；但前一条每边由两x和保留段组成的断言未直接撤回，后续又说每端减少2x却写保留2000−2x。可以读成全段修正，也可能留下相互冲突的关系。独立审核偏向广义撤回而判pass，主审记录该分歧，不补改原文本或按方法身份择解释。",
+      "initial_review": {
+        "primary_index": 23,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/125",
+        "source_id": "geometry/test/125",
+        "model_label": "C",
+        "source_status": "consistent",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "conflicting_relations"
+        ],
+        "warnings": [
+          "self_correction_scope_unclear",
+          "task_specific_computed_values"
+        ],
+        "computed_values": [
+          "cut_length_from_corner<1000"
+        ],
+        "note": "末尾正确列出四保留边与四斜边及等长式，但前文误称每个八边形边由两x和保留段组成、每端减2x；局部明确纠错是否撤回全部错误关系不清，需复核。"
+      },
+      "lead_adjudication": {
+        "primary_index": 23,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/125",
+        "source_id": "geometry/test/125",
+        "model_label": "C",
+        "previous_semantic_status": "uncertain",
+        "source_status": "consistent",
+        "semantic_status": "uncertain",
+        "warnings": [
+          "self_correction_scope_unclear",
+          "independent_audit_favored_broader_retraction_reading"
+        ],
+        "note": "继续保留不确定：总长度错误句内有明确incorrect/correction，后文也给正确四直边四斜边及等长式；但前一条每边由两x和保留段组成的断言未直接撤回，后续又说每端减少2x却写保留2000−2x。可以读成全段修正，也可能留下相互冲突的关系。独立审核偏向广义撤回而判pass，主审记录该分歧，不补改原文本或按方法身份择解释。"
+      }
+    },
+    {
+      "primary_index": 24,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/466",
+      "source_id": "prealgebra/test/466",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "unused_auxiliary_definition"
+      ],
+      "computed_values": [],
+      "note": "有序三位字母、首位五元音与后两位26字母独立可重复完整；另设未使用的辅音集记法粗略，不参与可行串或计数目标。"
+    },
+    {
+      "primary_index": 24,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/466",
+      "source_id": "prealgebra/test/466",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "首位五元音及第二、三位各26字母独立选择完整；虽称combinations，显式位置保留有序字符串计数。"
+    },
+    {
+      "primary_index": 24,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/466",
+      "source_id": "prealgebra/test/466",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "三个位置独立，首位元音、后两位任意标准字母且不禁止重复，目标为有效三字母串整数数量。"
+    },
+    {
+      "primary_index": 25,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/821",
+      "source_id": "intermediate_algebra/test/821",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "原直线系数a、b与平移后直线的角色明确；向左3、向下2正确写成y=a(x+3)+b-2，保留两给定点及原系数a-b目标。"
+    },
+    {
+      "primary_index": 25,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/821",
+      "source_id": "intermediate_algebra/test/821",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "平移公式a(x+3)+b-2方向正确，两点代入式分别保留8和14、原横坐标5和7；目标仍为原直线的a-b，未求出系数。"
+    },
+    {
+      "primary_index": 25,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/821",
+      "source_id": "intermediate_algebra/test/821",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "l与l_1区分清楚，l_1=a(x+3)+(b-2)与题面平移等价，保留两点及a-b目标。平面直线系数用实数不增加限制。"
+    },
+    {
+      "primary_index": 26,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/855",
+      "source_id": "prealgebra/test/855",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "四个分数原样保留，以集合最大值减最小值并化最简；差非负的陈述由最大减最小蕴含，不将正差改为另一个目标。"
+    },
+    {
+      "primary_index": 26,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/855",
+      "source_id": "prealgebra/test/855",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "明确集合恰含3/7、4/3、11/8、6/16，极大极小比较及减法方向完整，目标为最简正差；正有理数域由给定分数蕴含。"
+    },
+    {
+      "primary_index": 26,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/855",
+      "source_id": "prealgebra/test/855",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "S的四成员、a=max S、b=min S和d=a-b完整；集合不全相等使d>0冗余，目标保留最简形式。"
+    },
+    {
+      "primary_index": 27,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/684",
+      "source_id": "prealgebra/test/684",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "给出题目特定已算中间数量；仅记录警告，不据此判断语义。"
+      ],
+      "computed_values": [
+        "每夜睡眠动物数8"
+      ],
+      "note": "十只动物、每夜两只、每对恰一次及总夜数等于无序配对数C(10,2)保留，睡眠为总夜数减本人值守夜数；人数对称性由完整配对蕴含。另已写出每夜八只睡眠。"
+    },
+    {
+      "primary_index": 27,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/684",
+      "source_id": "prealgebra/test/684",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "给出题目特定已算中间数量；仅记录警告，不据此判断语义。"
+      ],
+      "computed_values": [
+        "每夜睡眠动物数8",
+        "总值守配对数及总夜数45"
+      ],
+      "note": "每对动物恰一起值守一次，每配对对应一夜，睡眠夜数按总夜数减本人值守夜数定义，目标正确。输出将C(10,2)求成45并给出八只睡眠，不属于单纯保留源数字。"
+    },
+    {
+      "primary_index": 27,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/684",
+      "source_id": "prealgebra/test/684",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留十只、每夜两只、每对恰一次及睡眠等于总夜数减本人值守夜数。每只值守夜数相同是配对条件的直接结果，目标未误成总夜数。"
+    },
+    {
+      "primary_index": 28,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/413",
+      "source_id": "precalculus/test/413",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "给定球坐标、半径3及ρ、θ、φ范围完整，对径点位置向量为原向量的负向且同球面，足以定义目标；无需提前算角度。"
+    },
+    {
+      "primary_index": 28,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/413",
+      "source_id": "precalculus/test/413",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "conflicting_objective"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "虽有对径点位置向量取负的正确关系，目标另要求对径点θ仍为源角3π/8；φ=π/5不是极点，取负必须改变方位方向，保持θ不能与对径关系同时成立。源角重复不当作已计算泄漏。"
+    },
+    {
+      "primary_index": 28,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/413",
+      "source_id": "precalculus/test/413",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "明确θ为方位角、φ为极角，却断言对径点的θ等于P的θ模2π。非极点的对径向量在xy平面方向相反，不能同方位；保留正确φ反射不能抵消错误θ关系。"
+    },
+    {
+      "primary_index": 29,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/456",
+      "source_id": "prealgebra/test/456",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "A/B人数占比0.8/0.2、糖果占比0.4/0.6及各组均分的人均表达完整，比例明确A人均除B人均并求普通分数。小数为源百分比重写。"
+    },
+    {
+      "primary_index": 29,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/456",
+      "source_id": "prealgebra/test/456",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "集合人数比例和糖果总量C区分正确，a=0.4C/|A|、b=0.6C/|B|、r=a/b保留人均及方向。正糖果量是原比例问题非零总量的必要约定。"
+    },
+    {
+      "primary_index": 29,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/456",
+      "source_id": "prealgebra/test/456",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "人数占比、糖果占比和人均除法完整，ratio明确为A人均/B人均，common_fraction仍可识别。未明确人数整数不改变该固定比例的目标投影。"
+    },
+    {
+      "primary_index": 30,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/295",
+      "source_id": "algebra/test/295",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "missing_optimization"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "年复利6%、五年及终值至少100000保留，但目标仅找任何满足门槛的initial_investment并取最近美元，未取所需最低本金；所有更大的本金也满足该输出，目标不再唯一。本金>0由正终值蕴含，不是失败原因。"
+    },
+    {
+      "primary_index": 30,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/295",
+      "source_id": "algebra/test/295",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "future_value=P(1+0.06)^5及≥100000保留，目标明确minimum初始本金并round to nearest dollar，未把取最近整数误改为向上取整。"
+    },
+    {
+      "primary_index": 30,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/295",
+      "source_id": "algebra/test/295",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "P非负、年复利n=1、r=0.06、t=5及A≥100000完整，目标smallest P然后最近美元；附加r非负、t/n正整数由固定源值蕴含。"
+    },
+    {
+      "primary_index": 31,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/282",
+      "source_id": "number_theory/test/282",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "1至9整数域、AA=11A及三等式完整。虽未单列互异，A+B=C和正性使C异于A/B；若A=B，第二式与C=2A相冲突，故互异已蕴含，无须求出题目数字。"
+    },
+    {
+      "primary_index": 31,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/282",
+      "source_id": "number_theory/test/282",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "AA由重复数字定义为11A而非平方，三个等式和A+B+C目标保留。互异虽未重复写出，但C>A/B且A=B会使前两式矛盾，属冗余条件，不靠答案匹配判定。"
+    },
+    {
+      "primary_index": 31,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/282",
+      "source_id": "number_theory/test/282",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "三个互异1至9数字、重复数字AA定义及三式原样完整，目标A+B+C。AA的11至99列举是重复数字域定义，非求出的任务数值。"
+    },
+    {
+      "primary_index": 32,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/364",
+      "source_id": "number_theory/test/364",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "同页原编号i与倒序编号51-i的配对、1至50整数域及个位比较保留，统计页面数。51-i是必要倒序索引定义，不是求出的页数答案。"
+    },
+    {
+      "primary_index": 32,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/364",
+      "source_id": "number_theory/test/364",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "S按i mod10=(51-i) mod10定义，完整保留同页倒序配对与计数域。末句reverse在已明确51-i的上下文中指倒序页号，不是将十进制数字翻转。"
+    },
+    {
+      "primary_index": 32,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/364",
+      "source_id": "number_theory/test/364",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "编号域、倒序51-i及个位取模10定义完整，目标在1至50页面中计对应个位相同者，未统计不同个位数。"
+    },
+    {
+      "primary_index": 33,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/406",
+      "source_id": "algebra/test/406",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_subtraction_direction",
+        "contradictory_constraint"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "单利x与复利y公式正确，但固定z=y-x且z>0。只比较增长因子即可验证(1.06)^5<1+0.07·5，故复利较小，该方向与正差要求相反并矛盾；未计算题目最终差值。"
+    },
+    {
+      "primary_index": 33,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/406",
+      "source_id": "algebra/test/406",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两套还款公式、本金10000、年数5及7%/6%完整。目标是difference between两还款且域要求正差，可按两量的正差理解；未像A/C写定复利减单利，保留最近美元要求。"
+    },
+    {
+      "primary_index": 33,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/406",
+      "source_id": "algebra/test/406",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "double_counted_principal",
+        "wrong_subtraction_direction"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "把principal(1+rate)^time称为compound interest后，又令复利总还款=principal+compound interest，重复计入本金；另外固定复利减单利而非较贵减较便宜。目标正差与舍入不能抵消错误还款关系。"
+    },
+    {
+      "primary_index": 34,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/470",
+      "source_id": "geometry/test/470",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "给出题目特定已算中间长度；仅记录警告。"
+      ],
+      "computed_values": [
+        "每段线材长度36厘米"
+      ],
+      "note": "72厘米二等分、每段为圆周长、周长2πr及面积πr²关系和两面积和目标完整。每段36已计算，另行警告而非判失败。"
+    },
+    {
+      "primary_index": 34,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/470",
+      "source_id": "geometry/test/470",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "总长72、二等分、各段形成圆且长度等于周长完整，A定义为两圆面积和。圆面积的普通定义可隐式使用，不要求必须写πr²；正半径由正周长蕴含。"
+    },
+    {
+      "primary_index": 34,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/470",
+      "source_id": "geometry/test/470",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "给出题目特定已算中间长度；仅记录警告。"
+      ],
+      "computed_values": [
+        "每段线材及每圆周长36厘米"
+      ],
+      "note": "两段等长以36的等价关系表达，各段为周长、面积公式及求和完整。半径非负不容许零，因为正周长关系已排除；给出的36为中间数值。"
+    },
+    {
+      "primary_index": 35,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/293",
+      "source_id": "number_theory/test/293",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正整数m恰四正约数、约数和=n及只对2010至2019中nice的n各计一次保留。将四约数写1,d,m/d,m且1<d<√m是合法互补约数表达，不遗漏素数立方类型。"
+    },
+    {
+      "primary_index": 35,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/293",
+      "source_id": "number_theory/test/293",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "nice的存在量词、m恰四约数、含1和m以及约数和=n保留；约数递增排序是合法编号，目标为给定十个整数中nice数之和而非所有见证m的和。"
+    },
+    {
+      "primary_index": 35,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/293",
+      "source_id": "number_theory/test/293",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "四正约数与约数和条件及n目标集合完整；恰四约数的正整数是两互异素数积或素数立方，附加分类是真等价关系，不排除源可行见证。"
+    },
+    {
+      "primary_index": 36,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/71",
+      "source_id": "number_theory/test/71",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "给出题目特定已算样本空间大小；仅记录警告。"
+      ],
+      "computed_values": [
+        "三位回文总数90"
+      ],
+      "note": "三位回文写101a+10b，a=1..9、b=0..9完整，总空间明确为全部三位回文，目标仍为随机回文被3整除概率；must be divisible按所求事件条件理解而非另一个随机抽样域。90是已算中间计数。"
+    },
+    {
+      "primary_index": 36,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/71",
+      "source_id": "number_theory/test/71",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "给出题目特定已算样本空间大小；仅记录警告。"
+      ],
+      "computed_values": [
+        "三位回文总数90"
+      ],
+      "note": "回文数字域、全部回文的总空间及随机选择概率目标完整；整除3关系在目标和总数上下文中定义有利事件，未明确将抽样限定为倍数。数字和整除判据等价，90另计警告。"
+    },
+    {
+      "primary_index": 36,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/71",
+      "source_id": "number_theory/test/71",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "P全部三位回文、M为其中3倍数、X均匀取自P，概率|M|/|P|明确区分样本与事件；a/b范围及数字和2a+b判据完整，未提前计数。"
+    },
+    {
+      "primary_index": 37,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/7",
+      "source_id": "algebra/test/7",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "percentage_decimal_unit_mismatch"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "annual_interest_rate被明确定义为0至100的百分数，却直接写增长因子1+annual_interest_rate而没有百分数除以100；以该变量直接求百分数会改变利率尺度。区间限制本身不是失败依据。"
+    },
+    {
+      "primary_index": 37,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/7",
+      "source_id": "algebra/test/7",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "r明确定义为小数，A=P(1+r)^3、1000与1225及百分数舍入目标完整。r∈[0,1]虽未直接给出，但增长比在1与2³之间使实数r必在该区间，是冗余而非限制目标。"
+    },
+    {
+      "primary_index": 37,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/7",
+      "source_id": "algebra/test/7",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "单一利率的年复利公式、初值1000、三年终值1225及百分数最近整数目标完整；实数利率非负由增长与三年幂关系蕴含，未误把公式内小数定义成百分数变量。"
+    },
+    {
+      "primary_index": 38,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/16",
+      "source_id": "prealgebra/test/16",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "missing_directed_subtraction"
+      ],
+      "warnings": [
+        "给出题目特定已算集合上界；仅记录警告。"
+      ],
+      "computed_values": [
+        "两类小于20的正倍数的最大值18"
+      ],
+      "note": "两个计数域正确，但目标只称3倍数计数与6倍数计数的difference between，未保留明确的6倍数个数减3倍数个数；普通正差或按列举顺序相减均不等价于源有向差。与B全文同字节，保持同判。"
+    },
+    {
+      "primary_index": 38,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/16",
+      "source_id": "prealgebra/test/16",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "missing_directed_subtraction"
+      ],
+      "warnings": [
+        "给出题目特定已算集合上界；仅记录警告。"
+      ],
+      "computed_values": [
+        "两类小于20的正倍数的最大值18"
+      ],
+      "note": "两个计数域正确，但目标只称3倍数计数与6倍数计数的difference between，未保留明确的6倍数个数减3倍数个数；普通正差或按列举顺序相减均不等价于源有向差。与A全文同字节，保持同判。"
+    },
+    {
+      "primary_index": 38,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/16",
+      "source_id": "prealgebra/test/16",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_subtraction_direction"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "A为正3倍数集合、B为正6倍数集合，定义正确；源要求从6倍数个数中减3倍数个数，即N_B-N_A，输出却明确Compute N_A-N_B，反转目标。"
+    },
+    {
+      "primary_index": 39,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/255",
+      "source_id": "algebra/test/255",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "函数((x-2)²-9)/3、所有横截点f(x)=0及纵截点f(0)完整，平面上这些轴截点连接为多边形并求面积。未增加原点或遗漏第二横截点。"
+    },
+    {
+      "primary_index": 39,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/255",
+      "source_id": "algebra/test/255",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "原函数、f(x)=0的全部横截点和f(0)纵截点及面积目标完整；截点互异由给定函数蕴含，不须借标准答案验证。各截点的实数表述按坐标截距常规理解。"
+    },
+    {
+      "primary_index": 39,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/255",
+      "source_id": "algebra/test/255",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_vertex",
+        "contradictory_constraint"
+      ],
+      "warnings": [
+        "给出题目特定已识别的顶点数量；仅记录警告。"
+      ],
+      "computed_values": [
+        "轴截点多边形有三个顶点"
+      ],
+      "note": "domains额外断言多边形顶点含the origin；原函数f(0)非零，原点不是轴截点。后面正确写两横截点加纵截点的三顶点及正确面积目标，不能抵消这个冲突的原点约束。"
+    },
+    {
+      "primary_index": 40,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/313",
+      "source_id": "algebra/test/313",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "Z=(x,y)同时位于5y=2x和3x-4y=7，目标x+y。交点唯一由两线系数非平行蕴含，没有新增限制或提前求坐标。"
+    },
+    {
+      "primary_index": 40,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/313",
+      "source_id": "algebra/test/313",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "实平面交点Z、两条原方程及横纵坐标之和x+y目标完整，未只求单个坐标。"
+    },
+    {
+      "primary_index": 40,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/313",
+      "source_id": "algebra/test/313",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留Z是两原直线交点、实坐标域和坐标和目标；无需显式另写x+y即可唯一识别所求。"
+    },
+    {
+      "primary_index": 41,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/355",
+      "source_id": "intermediate_algebra/test/355",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "fixed_original_cross_section"
+      ],
+      "warnings": [
+        "给出题目特定已算初始体积；仅记录警告。"
+      ],
+      "computed_values": [
+        "原奶酪体积1820立方厘米"
+      ],
+      "note": "C被定义为原10×13×14块，随后明确每个A_i都是a face of C的面积，强制所有切片用原块面面积；跨方向先切后，当前横截面积会缩小，不能仍使用原面面积。最大化目标和正确原体积不能补回顺序缩小关系。"
+    },
+    {
+      "primary_index": 41,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/355",
+      "source_id": "intermediate_algebra/test/355",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "原三边长、十次1厘米切片及每次减少所选方向一边1厘米明确，切次数的整数性和总减量十由十片蕴含；各方向不超过原边保证可行。最大化余体积仍完整，额外要求表达分配函数不改变所求极大值。"
+    },
+    {
+      "primary_index": 41,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/355",
+      "source_id": "intermediate_algebra/test/355",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "原尺寸、十个1厘米厚度切片、可用不同面方向及余体积=初体积-各实际切片体积保留，最小切除体积等价最大余体积。area_of_face按实际当前切片所对应面理解，未像A明定为原块固定面面积。"
+    },
+    {
+      "primary_index": 42,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/226",
+      "source_id": "counting_and_probability/test/226",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "输出把目标域函数化为题目特定已解恒值；仅记录警告。"
+      ],
+      "computed_values": [
+        "f(n)=1（推广至目标域的恒值，不仅题给f(2)=1）"
+      ],
+      "note": "0起始行号、当前行和减0至n-1行全部元素及整数n≥2015最小化完整。二项式行和与几何和关系等价；已经自行化出恒值1，另行警告，不从数值是否像标准答案判语义。"
+    },
+    {
+      "primary_index": 42,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/226",
+      "source_id": "counting_and_probability/test/226",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "输出把目标域函数化为题目特定已解恒值；仅记录警告。"
+      ],
+      "computed_values": [
+        "f(n)=1（推广至目标域的恒值，不仅题给f(2)=1）"
+      ],
+      "note": "行有n+1项、前行0..n-1全部求和及目标整数域n≥2015完整，行和/几何和表达等价。源泛称all integers不影响非负目标域投影；输出恒值1作为已解量警告。"
+    },
+    {
+      "primary_index": 42,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/226",
+      "source_id": "counting_and_probability/test/226",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "输出把目标域函数化为题目特定已解恒值；仅记录警告。"
+      ],
+      "computed_values": [
+        "f(n)=1（推广至目标域的恒值，不仅题给f(2)=1）"
+      ],
+      "note": "当前行减全部前行、0起始以及整数n≥2015最小值保留，行和2^k与前行和2^k-1为等价表达。已求得目标域恒值1，不因源例中曾给1而漏记推广后的已解值。"
+    },
+    {
+      "primary_index": 43,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/21",
+      "source_id": "algebra/test/21",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_time_origin",
+        "wrong_objective_state"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "t明确从三年前购入时计，当前报价时t=3；源问从现在再12年后的报价，输出却把未来定t=12并求P(12)，只从购入起12年而非从当前起12年，少一次翻倍阶段。"
+    },
+    {
+      "primary_index": 43,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/21",
+      "source_id": "algebra/test/21",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "初购入时1.25、当前是购入后三年、每三年翻倍及未来为当前再12年明确，目标从现在再12年报价。连续指数插值虽更强，但在目标整周期点不改变可行报价投影。"
+    },
+    {
+      "primary_index": 43,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/21",
+      "source_id": "algebra/test/21",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "关系明确future time is 12 years after current time且当前为购入后三年，初始1.25与三年翻倍完整；目标in 12 more years在这些关系下仍指当前再12年，未像A改时间原点。"
+    },
+    {
+      "primary_index": 44,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/530",
+      "source_id": "algebra/test/530",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "四个正实数按a,b,c,d严格递增等差，a,b,d按所列顺序等比及a/d目标完整；不强制展开普通数列定义。"
+    },
+    {
+      "primary_index": 44,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/530",
+      "source_id": "algebra/test/530",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正实数严格次序、连续公差相等和b²=ad完整，正性保证b²=ad与a,b,d等比等价，目标a/d。与C全文同字节，保持同判。"
+    },
+    {
+      "primary_index": 44,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/530",
+      "source_id": "algebra/test/530",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正实数严格次序、连续公差相等和b²=ad完整，正性保证b²=ad与a,b,d等比等价，目标a/d。与B全文同字节，保持同判。"
+    },
+    {
+      "primary_index": 45,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/258",
+      "source_id": "counting_and_probability/test/258",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "四珠互异、相对结定向且不能过结及仅反射等同保留；knot breaks rotational symmetry明确不以循环移动珠子顺序取商。rotations of bracelet不另算可指连结一起整体转动，不改变结相对顺序。"
+    },
+    {
+      "primary_index": 45,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/258",
+      "source_id": "counting_and_probability/test/258",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "四珠互异及带结排列保留，关系明确rotational symmetry is not allowed与not freely rotatable，反射等同，目标仅以反射识别。域笼统提旋转/反射对称由后续明确的禁旋转限定，不实际采用旋转取商。"
+    },
+    {
+      "primary_index": 45,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/258",
+      "source_id": "counting_and_probability/test/258",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_symmetry_quotient",
+        "changed_knot_constraint"
+      ],
+      "warnings": [
+        "给出题目特定已算排列空间大小；仅记录警告。"
+      ],
+      "computed_values": [
+        "珠子位置排列数4!=24中的已算值24"
+      ],
+      "note": "输出按D_4全旋转和反射取轨道，明确旋转也视同，忽略结提供的位置界限；还将不能过结改述不能滑过彼此。原题只有带结顺序的反射等同，旋转取商改变计数对象。D_4阶8为标准群定义，不按答案泄漏处理。"
+    },
+    {
+      "primary_index": 46,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1102",
+      "source_id": "algebra/test/1102",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "b正实数、m实数及对所有x的多项式恒等明确，常数项1=m²-63和一次系数b=2m为等价系数比较，目标仍b；未算m或b数值。"
+    },
+    {
+      "primary_index": 46,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1102",
+      "source_id": "algebra/test/1102",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "polynomial_identity_quantifier_implicit"
+      ],
+      "computed_values": [],
+      "note": "改判通过并经独立核对：源明确把一个二次式通过配方改写为另一个式子，输出未知对象只有系数b,m、给b>0且保留两式相等。该语境中的x是多项式不定元，等式可按R[x]中的通常恒等意义读；不需要额外显式forallx。没有把x当成待求数或把等式限定为某个x处，按普通数学定义接受，而非补入题外信息。",
+      "initial_review": {
+        "primary_index": 46,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1102",
+        "source_id": "algebra/test/1102",
+        "model_label": "B",
+        "source_status": "consistent",
+        "semantic_status": "uncertain",
+        "error_types": [
+          "unconfirmed_identity_quantifier"
+        ],
+        "warnings": [
+          "需要主审复核等式究竟是多项式恒等还是单个x处的方程。"
+        ],
+        "computed_values": [],
+        "note": "b>0、m实数及两表达式的等式保留，但没有quadratic rewrite、equivalent或for all x，x也未定义。若是恒等式则等价；若只要求某个x满足，x=0处即可使一次系数不受约束。无法从该短输出确认必需恒等量词，保留uncertain。"
+      },
+      "lead_adjudication": {
+        "primary_index": 46,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1102",
+        "source_id": "algebra/test/1102",
+        "model_label": "B",
+        "previous_semantic_status": "uncertain",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "error_types": [],
+        "warnings": [
+          "polynomial_identity_quantifier_implicit"
+        ],
+        "note": "改判通过并经独立核对：源明确把一个二次式通过配方改写为另一个式子，输出未知对象只有系数b,m、给b>0且保留两式相等。该语境中的x是多项式不定元，等式可按R[x]中的通常恒等意义读；不需要额外显式forallx。没有把x当成待求数或把等式限定为某个x处，按普通数学定义接受，而非补入题外信息。"
+      }
+    },
+    {
+      "primary_index": 46,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1102",
+      "source_id": "algebra/test/1102",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "x实变量、b正实数、m实数，以及原二次式和配方式对所有实x等价明确，保留恒等量词和b目标。"
+    },
+    {
+      "primary_index": 47,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/107",
+      "source_id": "algebra/test/107",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "number_of_bounces=6的名称可指触地事件；应结合明确五段反弹路径复核，不能理解为六段已走反弹。"
+      ],
+      "computed_values": [],
+      "note": "保留通过：完整模型明确第六次触地发生在第五次反弹完整双程之后，总路程只含初次落下和前五次上行/下行。number_of_bounces=6可作触地事件计数名，而非另要求六段已经走完的反弹路径；不能仅凭变量名推翻明确的时点与总和范围。",
+      "initial_review": {
+        "primary_index": 47,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/107",
+        "source_id": "algebra/test/107",
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "error_types": [],
+        "warnings": [
+          "number_of_bounces=6的名称可指触地事件；应结合明确五段反弹路径复核，不能理解为六段已走反弹。"
+        ],
+        "computed_values": [],
+        "note": "16英尺首落、每次半高、第六触地是在五次已完成反弹后，以及总路程=首落+两倍前五反弹高之和明确；number_of_bounces=6可按六次触地事件命名，未加入第六次上行到实际路径。目标端点及路径完整。"
+      },
+      "lead_adjudication": {
+        "primary_index": 47,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/107",
+        "source_id": "algebra/test/107",
+        "model_label": "A",
+        "previous_semantic_status": "pass",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "note": "保留通过：完整模型明确第六次触地发生在第五次反弹完整双程之后，总路程只含初次落下和前五次上行/下行。number_of_bounces=6可作触地事件计数名，而非另要求六段已经走完的反弹路径；不能仅凭变量名推翻明确的时点与总和范围。"
+      }
+    },
+    {
+      "primary_index": 47,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/107",
+      "source_id": "algebra/test/107",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "初落16、每次反弹为上次落高一半以及截至第六次触地的路径总和完整；每次fall/bounce语境给出递推，无需显式列出所有高度。目标时间端点排除第六触地后的路程。"
+    },
+    {
+      "primary_index": 47,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/107",
+      "source_id": "algebra/test/107",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "number_of_bounces=6的名称可指触地事件；应结合明确五段反弹路径复核，不能理解为六段已走反弹。"
+      ],
+      "computed_values": [],
+      "note": "保留通过：明确五次上行与第六次触地，总路程的反弹和上界为第五次，时点正确。粗略的bounces数量名称作为事件计数警告保留，没有额外将第六次上行双程算入实际目标。",
+      "initial_review": {
+        "primary_index": 47,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/107",
+        "source_id": "algebra/test/107",
+        "model_label": "C",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "error_types": [],
+        "warnings": [
+          "number_of_bounces=6的名称可指触地事件；应结合明确五段反弹路径复核，不能理解为六段已走反弹。"
+        ],
+        "computed_values": [],
+        "note": "明确sixth floor hit对应five bounces upward及第六落地，实际路径公式只加初落和前五反弹高的双程；六的计数标签可指触地事件，不强制六段上行。半高递推与目标端点保留，未算总距离。"
+      },
+      "lead_adjudication": {
+        "primary_index": 47,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/107",
+        "source_id": "algebra/test/107",
+        "model_label": "C",
+        "previous_semantic_status": "pass",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "note": "保留通过：明确五次上行与第六次触地，总路程的反弹和上界为第五次，时点正确。粗略的bounces数量名称作为事件计数警告保留，没有额外将第六次上行双程算入实际目标。"
+      }
+    },
+    {
+      "primary_index": 48,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/370",
+      "source_id": "prealgebra/test/370",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "将七边形内角和公式算为题目特定常数；仅记录警告。"
+      ],
+      "computed_values": [
+        "七边形内角和900度"
+      ],
+      "note": "七个角及各自在0与180之间完整，总和7x+4与内角和公式关系等价，最大角为x+4是真等价目标投影。900为代入七边形后已算常数，未算x或最大角。"
+    },
+    {
+      "primary_index": 48,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/370",
+      "source_id": "prealgebra/test/370",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "给出题目特定已算内角总和；仅记录警告。"
+      ],
+      "computed_values": [
+        "七边形内角和900度"
+      ],
+      "note": "题给七角及凸性0<角<180完整，内角和900与七边形公式等价，目标求最大角并算度数。900另计计算值警告，未把x加无据整数域。"
+    },
+    {
+      "primary_index": 48,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/370",
+      "source_id": "prealgebra/test/370",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "给出题目特定已算内角总和；仅记录警告。"
+      ],
+      "computed_values": [
+        "七边形内角和900度"
+      ],
+      "note": "七个角、严格凸角范围及求最大角目标完整，七边形总角和900等价于标准公式在此题的代入；900是已算中间量警告，不据此判模型正确。"
+    },
+    {
+      "primary_index": 49,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/899",
+      "source_id": "intermediate_algebra/test/899",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正整数1≤n<1000、底2对数取整和正偶整数条件及计数目标完整。正偶整数至少2是一般整数域定义，非题目求出的计数；与B同字节同判。"
+    },
+    {
+      "primary_index": 49,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/899",
+      "source_id": "intermediate_algebra/test/899",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正整数1≤n<1000、底2对数取整和正偶整数条件及计数目标完整。正偶整数至少2是一般整数域定义，非题目求出的计数；与A同字节同判。"
+    },
+    {
+      "primary_index": 49,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/899",
+      "source_id": "intermediate_algebra/test/899",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正整数n严格小于1000、floor的最大不超出整数定义、floor(log₂n)为正偶整数及计数目标完整。k=2m且m正整数是一般正偶数定义，未列出已求出的可行n或总数。"
+    },
+    {
+      "primary_index": 50,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/426",
+      "source_id": "number_theory/test/426",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留1至12各自的模13乘法逆元及总和取余，代表范围0至12；逆元构成排列是逆映射的一般性质，未替代目标或添加不成立约束。"
+    },
+    {
+      "primary_index": 50,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/426",
+      "source_id": "number_theory/test/426",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "域条目已将每个逆元限定为1至12，乘积同余1以及先求和再模13均保留；总和在0至12模13的措辞按余数表示理解。"
+    },
+    {
+      "primary_index": 50,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/426",
+      "source_id": "number_theory/test/426",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "逐项k·a_k≡1、S为12个逆元之和、r≡S且r∈{0,…,12}完整；将逆元写成模13类不改变最后余数。"
+    },
+    {
+      "primary_index": 51,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/400",
+      "source_id": "number_theory/test/400",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "unsolicited_computed_value"
+      ],
+      "computed_values": [
+        "8! = 40320"
+      ],
+      "note": "保留N²整除8!及最大化N；把N限为正整数不改变最大整数目标，因为非零合格N的相反数同样合格且存在正者。额外给出8!已算数值，单独记录而不据此判对错。"
+    },
+    {
+      "primary_index": 51,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/400",
+      "source_id": "number_theory/test/400",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "N²整除8!、最大化N均保留；虽然源只说整数，平方整除对N与−N对称，取正域对该最大值投影等价。"
+    },
+    {
+      "primary_index": 51,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/400",
+      "source_id": "number_theory/test/400",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "unsolicited_computed_value"
+      ],
+      "computed_values": [
+        "8! = 40320"
+      ],
+      "note": "最大化对象仍为N而非N²，正整数域对最大N等价；关系中的40320为输出自行计算的阶乘值，另列计算警告。"
+    },
+    {
+      "primary_index": 52,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1177",
+      "source_id": "algebra/test/1177",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "t按首次发现之后天数定义，14天、每日乘1.05、今天452厘米与两周前h_0的目标全部保留；未写合并方程不构成内容遗漏。"
+    },
+    {
+      "primary_index": 52,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1177",
+      "source_id": "algebra/test/1177",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "time_orientation_error",
+        "conflicting_relation"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "最后关系把h(t)明确定义为t天前的高度，却写h(t)=h_0·1.05^t，且目标将h_0定义为两周前初始高度；这令t=0的今天高度等于初始高度，并把往过去的方向写成增长。不能用前面的正确增长描述抵消这个冲突。"
+    },
+    {
+      "primary_index": 52,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1177",
+      "source_id": "algebra/test/1177",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "明确今天高度等于初始高度乘1.05^14且今天为452厘米；正高度由该关系推出，保留十分位小数目标。"
+    },
+    {
+      "primary_index": 53,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/311",
+      "source_id": "counting_and_probability/test/311",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两次出场、每次概率2/5、恰一次事件及普通分数目标齐全；独立二项试验是题面普通重复试验惯例，不是额外限制。"
+    },
+    {
+      "primary_index": 53,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/311",
+      "source_id": "counting_and_probability/test/311",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留两次独立出场、单次2/5、恰一次而非至少一次，并要求普通分数。"
+    },
+    {
+      "primary_index": 53,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/311",
+      "source_id": "counting_and_probability/test/311",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "answer_representation_omitted"
+      ],
+      "computed_values": [],
+      "note": "X∈{0,1,2}、n=2、p=2/5及P(X=1)目标正确；二项概率公式属于标准定义而非题目已算值。未重述普通分数是表示要求遗漏，不改变概率事件或精确目标。"
+    },
+    {
+      "primary_index": 54,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/392",
+      "source_id": "intermediate_algebra/test/392",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "a、b已分别定义为log_n x与log_m x，替换后的8ab−7a−6b−2013保持系数；m,n>1整数、x>0、解的乘积为最小可能整数及m+n目标均保留。"
+    },
+    {
+      "primary_index": 54,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/392",
+      "source_id": "intermediate_algebra/test/392",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "原对数方程逐项完整，底数为大于1的整数，正x域必要；最小化的是方程解的乘积且乘积须整数，目标为m+n。"
+    },
+    {
+      "primary_index": 54,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/392",
+      "source_id": "intermediate_algebra/test/392",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "四项方程、m,n整数且>1、x>0以及最小整数乘积条件齐全；简短objective仍明确m+n。"
+    },
+    {
+      "primary_index": 55,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/158",
+      "source_id": "geometry/test/158",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "S明确为四个原不等式的共同实平面解集，最长边按该四边形选择；整数a,b及无平方因子b表达最简根式，目标a+b保留。"
+    },
+    {
+      "primary_index": 55,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/158",
+      "source_id": "geometry/test/158",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "全部四个不等式方向和常数正确，目标是解集四边形最长边的最简a√b及a+b；平面区域和边长通常定义已提供实坐标与欧氏距离语义。"
+    },
+    {
+      "primary_index": 55,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/158",
+      "source_id": "geometry/test/158",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "与B为字节相同输出，同判pass：四个不等式齐全，最长实际边、最简根式及a+b目标保留。"
+    },
+    {
+      "primary_index": 56,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/719",
+      "source_id": "algebra/test/719",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "coefficient_sign_error",
+        "conflicting_relation"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "同时写原恒等式x²+kx+15=(x+a)(x+b)、ab=15和k=−(a+b)；原恒等式的x系数应是k=a+b。正负因子均允许也不能消除同一a,b上的符号冲突，不能以乘积可能巧合相同判pass。"
+    },
+    {
+      "primary_index": 56,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/719",
+      "source_id": "algebra/test/719",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正确展开(x+a)(x+b)，保留a,b为整数、ab=15、k=a+b及所有合格k的乘积；未排除负因子或按因子排列重复计数。"
+    },
+    {
+      "primary_index": 56,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/719",
+      "source_id": "algebra/test/719",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "coefficient_sign_error",
+        "conflicting_relation"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留失败：同一a,b在目标中用于(x+a)(x+b)，其一次项系数必须a+b=k，而关系列a+b=−k。与ab=15联立不能把该符号错当无害重命名；不能只因为全部k集合可能有正负对称而忽略同一绑定上的矛盾。",
+      "initial_review": {
+        "primary_index": 56,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/719",
+        "source_id": "algebra/test/719",
+        "model_label": "C",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "coefficient_sign_error",
+          "conflicting_relation"
+        ],
+        "warnings": [],
+        "computed_values": [],
+        "note": "关系a+b=−k与objective中用同一a,b将x²+kx+15因式分解为(x+a)(x+b)冲突；该因式分解的系数关系应为a+b=k。目标句正确不能抵消错误关系，未用最终乘积匹配作判断。"
+      },
+      "lead_adjudication": {
+        "primary_index": 56,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/719",
+        "source_id": "algebra/test/719",
+        "model_label": "C",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "保留失败：同一a,b在目标中用于(x+a)(x+b)，其一次项系数必须a+b=k，而关系列a+b=−k。与ab=15联立不能把该符号错当无害重命名；不能只因为全部k集合可能有正负对称而忽略同一绑定上的矛盾。"
+      }
+    },
+    {
+      "primary_index": 57,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/185",
+      "source_id": "geometry/test/185",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正半径和高为几何定义，h=2.5r与总表面积2πr²+2πrh=112π完整；目标仍是厘米半径而非高或侧面积。"
+    },
+    {
+      "primary_index": 57,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/185",
+      "source_id": "geometry/test/185",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "r、h由半径、高的普通简写绑定，2πr(r+h)等价于包含两底的总表面积；112π、h=2.5r及厘米半径目标正确。"
+    },
+    {
+      "primary_index": 57,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/185",
+      "source_id": "geometry/test/185",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "总表面积公式2πr(r+h)、高与半径比2.5及112π平方厘米保留；目标是半径，单位厘米，cm²字形不改变内容。"
+    },
+    {
+      "primary_index": 58,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/704",
+      "source_id": "algebra/test/704",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "A_k=5−2(k−1)=7−2k和B_k=2^(A_k)为等价符号表达，k从1开始的无限求和齐全；未给题目已算级数值。"
+    },
+    {
+      "primary_index": 58,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/704",
+      "source_id": "algebra/test/704",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正整数k、首项5、公差−2、以2为底指数及从k=1起的无限和完整；附带检查收敛性与给实数和不改变原目标。"
+    },
+    {
+      "primary_index": 58,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/704",
+      "source_id": "algebra/test/704",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "关系条目明确逐项A_k=5−2(k−1)、B_k=2^(5−2(k−1))，不只给值域集合；无限数列全部项之和保留。"
+    },
+    {
+      "primary_index": 59,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/397",
+      "source_id": "algebra/test/397",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "分别用a和c代入两条抛物线，两个交点的纵坐标一致性、c≥a与分数c−a目标完整；两个实交点为该给定二次相交关系的性质。"
+    },
+    {
+      "primary_index": 59,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/397",
+      "source_id": "algebra/test/397",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "coordinate_role_confusion",
+        "unsupported_coupling_constraint"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留失败：对象中另有实数x，同时给b=−x²−x+1及d=2x²−1，确实把两个不同交点的纵坐标耦合到一个数x，非普通曲线记号。用源交点关系核对，这个额外单x约束没有共同可行值；两个坐标应分别绑定到横坐标a,c。",
+      "initial_review": {
+        "primary_index": 59,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/397",
+        "source_id": "algebra/test/397",
+        "model_label": "B",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "coordinate_role_confusion",
+          "unsupported_coupling_constraint"
+        ],
+        "warnings": [],
+        "computed_values": [],
+        "note": "虽然说(a,b),(c,d)都在两抛物线上，但另加b=−x²−x+1、d=2x²−1，把两个不同交点的纵坐标绑到同一个未绑定x，而不是分别用a、c。共同交点方程给a+c=−1/3、ac=−2/3；这些正确根关系与所添共享x约束不能同时成立，正确目标句不能抵消错误耦合。"
+      },
+      "lead_adjudication": {
+        "primary_index": 59,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/397",
+        "source_id": "algebra/test/397",
+        "model_label": "B",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "保留失败：对象中另有实数x，同时给b=−x²−x+1及d=2x²−1，确实把两个不同交点的纵坐标耦合到一个数x，非普通曲线记号。用源交点关系核对，这个额外单x约束没有共同可行值；两个坐标应分别绑定到横坐标a,c。"
+      }
+    },
+    {
+      "primary_index": 59,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/397",
+      "source_id": "algebra/test/397",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "(a,b)与(c,d)各自满足两方程，a,c为相交二次方程的两实根，排序c≥a；目标为普通分数c−a，无错误角色替换。"
+    },
+    {
+      "primary_index": 60,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/666",
+      "source_id": "intermediate_algebra/test/666",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "同焦点(3,−28)、准线y=0与x=0按分别对应保留；到焦点距离等于到准线距离是抛物线定义，共弦连接共同交点并取斜率正确。"
+    },
+    {
+      "primary_index": 60,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/666",
+      "source_id": "intermediate_algebra/test/666",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两个抛物线的焦点、准线和等距定义完整，共弦是二者交点连线而非任意弦；目标为这条线的斜率。"
+    },
+    {
+      "primary_index": 60,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/666",
+      "source_id": "intermediate_algebra/test/666",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "P、Q只是分别在各抛物线上的点，未误把PQ规定为共弦；共弦仍明确由两个共同交点连接，固定焦点与两准线及其斜率m目标均保留。"
+    },
+    {
+      "primary_index": 61,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/998",
+      "source_id": "algebra/test/998",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留实坐标、5x−9y=42和加法逆元x+y=0；目标是有序对(x,y)，不是和或单个坐标。"
+    },
+    {
+      "primary_index": 61,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/998",
+      "source_id": "algebra/test/998",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "x=−y与加法逆元等价，直线5x−9y=42及有序坐标对目标完整。"
+    },
+    {
+      "primary_index": 61,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/998",
+      "source_id": "algebra/test/998",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "P=(x,y)在原直线上且x+y=0，实数域和(x,y)顺序保留，无题外约束或已算坐标。"
+    },
+    {
+      "primary_index": 62,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/109",
+      "source_id": "prealgebra/test/109",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "四类非负整数人数、右男=4左男、左女=2左男、左女为女生总数一半及四类总和36完整；分类之和按互不重叠的左右手分组，目标右手男生。"
+    },
+    {
+      "primary_index": 62,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/109",
+      "source_id": "prealgebra/test/109",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "三条人数比例均保留，四类非负整数相加为36表明分类不重叠；所求为右手男生，不是所有右手学生。"
+    },
+    {
+      "primary_index": 62,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/109",
+      "source_id": "prealgebra/test/109",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "变量角色明确，R=4B、G=2B、G=(G+H)/2和B+G+R+H=36正确；非负整数域及目标R完整。"
+    },
+    {
+      "primary_index": 63,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/262",
+      "source_id": "number_theory/test/262",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "currency_precision_implicit"
+      ],
+      "computed_values": [],
+      "note": "购买x、找零y满足和10、不同、各至少1及数字重排，计数对象为不同y。美元购买与找零的普通整美分及两位小数写法可隐含使用；辅助A、B虽称集合，但未用集合相等替代数字重排，因此未丢重数。"
+    },
+    {
+      "primary_index": 63,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/262",
+      "source_id": "number_theory/test/262",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "digit_notation_wording_imprecise"
+      ],
+      "computed_values": [],
+      "note": "整美分、金额和10、不同、各至少1、数字多重集相等及不同找零计数完整；9.99上界在另一金额至少1时冗余。前导零的例外措辞不清，但未强制任何额外补零，且明确按写出的1.00计[1,0,0]，按通常货币表示可保留原任务；建议主审复核该表示措辞。"
+    },
+    {
+      "primary_index": 63,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/262",
+      "source_id": "number_theory/test/262",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "currency_fixed_decimal_representation_implicit"
+      ],
+      "computed_values": [],
+      "note": "最多两位小数提供整美分域，通常货币固定两位小数表示可隐含；x+y=10、x≠y、各≥1及数字多重集一致完整，y≤9是另一金额≥1的必要结果，目标是不同y个数。"
+    },
+    {
+      "primary_index": 64,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/810",
+      "source_id": "intermediate_algebra/test/810",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "A,B实常数、x≠−3,1与原两分式之和等于B/(x−1)的恒等要求保留；原分母正确分解，约简且无共同因子描述与该给定任务相容，目标A正确。"
+    },
+    {
+      "primary_index": 64,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/810",
+      "source_id": "intermediate_algebra/test/810",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两个分式、A,B实常数、原分母零点排除与化成B/(x−1)均保留；约去因子后未放回x=−3，目标仍是添加项系数A。"
+    },
+    {
+      "primary_index": 64,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/810",
+      "source_id": "intermediate_algebra/test/810",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "f、g、h按原分式定义，f+g=h明确对g定义域全部x成立；x≠−3,1没有因约分丢失，目标A且A,B实数正确。"
+    },
+    {
+      "primary_index": 65,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/167",
+      "source_id": "prealgebra/test/167",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "十位1至9、个位0至9、两位整数10至99及一位为另一位三倍齐全；没有只允许某个方向，目标为所有整数数值之和。"
+    },
+    {
+      "primary_index": 65,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/167",
+      "source_id": "prealgebra/test/167",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "数字整数域、非零十位、任一位为另一位三倍及对全部合格两位数求和保留；未把目标换成计数。"
+    },
+    {
+      "primary_index": 65,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/167",
+      "source_id": "prealgebra/test/167",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "x=10a+b，a∈{1,…,9},b∈{0,…,9}，a=3b或b=3a正确覆盖两个方向；求所有合格x之和保持计数单位。"
+    },
+    {
+      "primary_index": 66,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/86",
+      "source_id": "intermediate_algebra/test/86",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "P=(−1,0)、Q在4x²+y²=4与欧氏距离公式完整，最大化后求d²；允许Q=P虽未重述another，但加入的零距离候选不改变存在非零距离的最大值投影。"
+    },
+    {
+      "primary_index": 66,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/86",
+      "source_id": "intermediate_algebra/test/86",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "Q实平面椭圆点与sqrt((x+1)²+y²)距离正确，目标为最大距离的平方；未排除P本身只新增距离0候选，不改变最大值。"
+    },
+    {
+      "primary_index": 66,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/86",
+      "source_id": "intermediate_algebra/test/86",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "椭圆、固定点及距离完整；在非负距离下最大化(x+1)²+y²与最大化距离等价，最终明确d²。Q=P是否纳入不改变该最大投影。"
+    },
+    {
+      "primary_index": 67,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/288",
+      "source_id": "prealgebra/test/288",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "route_length_role_error",
+        "wrong_distance_relation"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "把Kelly的实际先北9再东12的总路程写成两直角边的斜边，并把Brenda路程也等同该长度；源中Kelly须用9+12，只有Brenda用直线斜边，故Kelly用时及时间差改变。"
+    },
+    {
+      "primary_index": 67,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/288",
+      "source_id": "prealgebra/test/288",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "unsolicited_computed_values"
+      ],
+      "computed_values": [
+        "Kelly总路程 9+12 = 21 miles",
+        "t_K = 21/42 = 0.5 hours",
+        "9² = 81",
+        "12² = 144",
+        "81+144 = 225",
+        "Brenda直线路程 sqrt(225) = 15 miles",
+        "t_B = 15/45 = 1/3 hours",
+        "t_diff = 0.5−1/3 = 1/6 hours"
+      ],
+      "note": "正确区分Kelly折线路程与Brenda直线路程，速度42、45、Kelly减Brenda和乘60换分钟齐全；列出的多个题目特定中间数值是输出已计算内容，单独警告，未依赖答案匹配判pass。"
+    },
+    {
+      "primary_index": 67,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/288",
+      "source_id": "prealgebra/test/288",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "route_length_role_error",
+        "wrong_distance_relation"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "total distance driven by Kelly=sqrt(9²+12²)且Brenda路程与Kelly相等，混淆了折线走过路程和同起终点直线距离；即使差的方向和分钟目标正确，也已改变时间关系。"
+    },
+    {
+      "primary_index": 68,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/546",
+      "source_id": "intermediate_algebra/test/546",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "f的非负整数定义域和正整数值域、f(0)=f(1)=1、所有n,m≥0且n≥m+1的完整关系及严格大于10⁶的最小非负n均保留；分母正且下标非负由已有域推出。"
+    },
+    {
+      "primary_index": 68,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/546",
+      "source_id": "intermediate_algebra/test/546",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "n,m的非负整数域及m≤n−1正确表达关系适用范围，函数值正整数保证分母非零；原两项分式与最小n、严格>10⁶目标齐全。"
+    },
+    {
+      "primary_index": 68,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/546",
+      "source_id": "intermediate_algebra/test/546",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留f非负整数到正整数、两个初值、全称n≥m+1下的完整等式以及最小非负n的严格阈值；无错下标或额外求值。"
+    },
+    {
+      "primary_index": 69,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/852",
+      "source_id": "prealgebra/test/852",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "5×7图片、四边各0.5英寸和红纸矩形及图片外可见区域完整；居中是四侧等宽边框的必要几何结果，不是任意附加条件，目标平方英寸面积。"
+    },
+    {
+      "primary_index": 69,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/852",
+      "source_id": "prealgebra/test/852",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "外宽和外高均加两倍0.5边宽，红边面积为外矩形乘积减5×7图片面积，原数字和平方英寸目标完整。"
+    },
+    {
+      "primary_index": 69,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/852",
+      "source_id": "prealgebra/test/852",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两侧边框均计入外尺寸，图片面积和红纸面积使用矩形面积定义并相减；没有只算一侧或把整个红纸当可见红边。"
+    },
+    {
+      "primary_index": 70,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/193",
+      "source_id": "algebra/test/193",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "长宽正实、乘积180和2(长+宽)=54及对角线平方=长²+宽²完整；求平方而非对角线本身，未强行添加整数边长。"
+    },
+    {
+      "primary_index": 70,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/193",
+      "source_id": "algebra/test/193",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "uv=180、2(u+v)=54及对角线平方u²+v²正确；正实长度为矩形通常定义，目标未取平方根。"
+    },
+    {
+      "primary_index": 70,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/193",
+      "source_id": "algebra/test/193",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "L,W为英尺长度、面积180、周长54及D²=L²+W²齐全；D²的平方英尺单位和正域合理，未替换目标。"
+    },
+    {
+      "primary_index": 71,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/566",
+      "source_id": "intermediate_algebra/test/566",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "a,b,c正实语义由>0保留，两个原四次式分别等于某实二次多项式的平方；次数降为二次是平方次数的必要结果，全部系数和a+b+c目标正确。"
+    },
+    {
+      "primary_index": 71,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/566",
+      "source_id": "intermediate_algebra/test/566",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两个多项式恒等平方分别使用p,q,r和s,t,u，未误要求相同平方因子；a,b,c>0及第二式的三项系数加倍完整，目标为三者之和。"
+    },
+    {
+      "primary_index": 71,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/566",
+      "source_id": "intermediate_algebra/test/566",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正实a,b,c、P和Q的完整原式及各自是多项式平方均保留；首项与常数项1只是源式性质，未将平方条件弱化为几个x点的值。"
+    },
+    {
+      "primary_index": 72,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/895",
+      "source_id": "algebra/test/895",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "answer_separator_omitted"
+      ],
+      "computed_values": [],
+      "note": "四个互异整数与六个数对全部列出，并有恰好覆盖16,19,20,21,22,25的约束；目标递增顺序保留。未重复逗号加空格的表示要求，单独标记，不改变数学四元组。"
+    },
+    {
+      "primary_index": 72,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/895",
+      "source_id": "algebra/test/895",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "answer_separator_omitted"
+      ],
+      "computed_values": [],
+      "note": "明确六个无序数对和恰为给定六值，互异整数域以及递增输出目标完整；逗号空格格式未重述但非数学目标改变。"
+    },
+    {
+      "primary_index": 72,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/895",
+      "source_id": "algebra/test/895",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "answer_separator_omitted"
+      ],
+      "computed_values": [],
+      "note": "六项两两和须互异并恰覆盖原集合，防止只约束每项属于集合而允许重复；四个互异整数及递增顺序保留，分隔符仅表示遗漏。"
+    },
+    {
+      "primary_index": 73,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/617",
+      "source_id": "intermediate_algebra/test/617",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_real_root_restriction",
+        "inconsistent_added_domain"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留失败：源实系数不要求三根全实。rst=1且若根全实则每个1+r²≥2|r|，三式相乘至少为8；g(−1)=−5却要求同一乘积为5，附加根域直接造成矛盾。这个不等式证据无需求b的目标最终值。",
+      "initial_review": {
+        "primary_index": 73,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/617",
+        "source_id": "intermediate_algebra/test/617",
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "unsupported_real_root_restriction",
+          "inconsistent_added_domain"
+        ],
+        "warnings": [],
+        "computed_values": [],
+        "note": "源只规定a,b实数，不规定三根全实；输出额外令r,s,t实数。由常数项可得rst=1，实根时∏(1+r²)≥8，而g(−1)=−5要求该乘积为5，故新增实根域与给定条件矛盾并改变最大b任务。未求b最终值。"
+      },
+      "lead_adjudication": {
+        "primary_index": 73,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/617",
+        "source_id": "intermediate_algebra/test/617",
+        "model_label": "A",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "保留失败：源实系数不要求三根全实。rst=1且若根全实则每个1+r²≥2|r|，三式相乘至少为8；g(−1)=−5却要求同一乘积为5，附加根域直接造成矛盾。这个不等式证据无需求b的目标最终值。"
+      }
+    },
+    {
+      "primary_index": 73,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/617",
+      "source_id": "intermediate_algebra/test/617",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "允许r,s,t为实或复根，保留f的全部根及g的对应平方根、g(−1)=−5与最大b；m,n,p实数由实系数f的对称平方根集合推出，非额外排除。"
+    },
+    {
+      "primary_index": 73,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/617",
+      "source_id": "intermediate_algebra/test/617",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_real_root_restriction",
+        "inconsistent_added_domain"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "与A相同字节同判失败。全部根为实数会使由g(−1)确定的乘积小于其必要下界，原题允许非实根，不能将系数域直接替代根域。",
+      "initial_review": {
+        "primary_index": 73,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/617",
+        "source_id": "intermediate_algebra/test/617",
+        "model_label": "C",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "unsupported_real_root_restriction",
+          "inconsistent_added_domain"
+        ],
+        "warnings": [],
+        "computed_values": [],
+        "note": "与A为字节相同输出，同判fail。新增r,s,t全实域使rst=1下的∏(1+r²)≥8，与g(−1)=−5要求乘积5冲突；源允许复根，不可凭a,b实数把根全限定为实数。"
+      },
+      "lead_adjudication": {
+        "primary_index": 73,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/617",
+        "source_id": "intermediate_algebra/test/617",
+        "model_label": "C",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "与A相同字节同判失败。全部根为实数会使由g(−1)确定的乘积小于其必要下界，原题允许非实根，不能将系数域直接替代根域。"
+      }
+    },
+    {
+      "primary_index": 74,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/241",
+      "source_id": "algebra/test/241",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "unstated_integer_age_domain_target_equivalent"
+      ],
+      "computed_values": [],
+      "note": "两条年龄和关系完整；由D=8C与A≤6C得D≥A，故B=D−A−2与非负年龄差等价。整数年龄未原给，但这些关系等价约束2C=2，并可取A=B=3C、D=8C同时满足整数域，因此未改变所求C的可行投影；不因未声明但目标等价的域自动fail。"
+    },
+    {
+      "primary_index": 74,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/241",
+      "source_id": "algebra/test/241",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "strict_positive_ages_target_equivalent"
+      ],
+      "computed_values": [],
+      "note": "D=8C且A≤6C保证Danielle不少于Alex，因此有向差D−A正确表达年龄差。全正年龄比非负域更窄，但C的投影不变：约束推出2C=2，可用A=B=3C、D=8C选全正年龄，不需要新补年龄条件。"
+    },
+    {
+      "primary_index": 74,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/241",
+      "source_id": "algebra/test/241",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "strict_positive_ages_target_equivalent"
+      ],
+      "computed_values": [],
+      "note": "保留两条和关系与Bob比Danielle和Alex的差少2年；D≥A由非负原年龄及D=8C、A≤6C推出。所加全正域虽不覆盖所有A,B边界值，但同一C可取A=B=3C、D=8C，故Camille年龄目标投影等价。"
+    },
+    {
+      "primary_index": 75,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1011",
+      "source_id": "algebra/test/1011",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "经过(4,365)、截距闭区间[1,9]及斜率最小化均保留；m=(b-365)/(-4)为等价点斜关系。两点斜率公式按分母非零的隐式公式域理解，不把固定点自身代入商式。"
+    },
+    {
+      "primary_index": 75,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1011",
+      "source_id": "algebra/test/1011",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留点(4,365)、b∈[1,9]、y=mx+b及最小斜率目标；闭区间端点未遗漏。"
+    },
+    {
+      "primary_index": 75,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1011",
+      "source_id": "algebra/test/1011",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "直线经过给定点，截距含1和9两端，实斜率及y=mx+b的最小化关系完整。"
+    },
+    {
+      "primary_index": 76,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/191",
+      "source_id": "intermediate_algebra/test/191",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "path_endpoint_confusion",
+        "unsupported_additional_constraint"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "虽末项保留总路线长√2012，前两项又要求从z到z^2013、从1到z^2012的点间距离各为√2012。题定约束是按次序相邻路段的长度和，附加首尾直线距离等于总长强迫路线不折返，非冗余。"
+    },
+    {
+      "primary_index": 76,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/191",
+      "source_id": "intermediate_algebra/test/191",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "path_endpoint_confusion",
+        "wrong_relation"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "明确声称总行程是起点和最后一站的Euclidean distance，把两条按幂次顺序访问的折线路程替换为首尾弦长；即使访问顺序仍列出，距离约束已改变。"
+    },
+    {
+      "primary_index": 76,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/191",
+      "source_id": "intermediate_algebra/test/191",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "path_endpoint_confusion",
+        "material_omission"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "用|z^2013-z|=√2012和|z^2012-1|=√2012作为条件，未保留相邻访问段长度之和等于√2012；直走仅指每两相邻站之间，不是整日首尾直线。"
+    },
+    {
+      "primary_index": 77,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/735",
+      "source_id": "intermediate_algebra/test/735",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留f(-2)=3和b=f(2a+1)+3，要求实数有序对(a,b)位于变换图像，足以利用已知输入构造该点；未擅自规定完整函数域。"
+    },
+    {
+      "primary_index": 77,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/735",
+      "source_id": "intermediate_algebra/test/735",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "unsolicited_computed_value"
+      ],
+      "computed_values": [
+        "6（变换后纵坐标，输出写3+3=6）"
+      ],
+      "note": "2a+1=-2把目标点接回唯一已知输入，函数值再加3的顺序正确，有序对目标保留；输出已计算纵坐标6，单独记录不据此判成功。"
+    },
+    {
+      "primary_index": 77,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/735",
+      "source_id": "intermediate_algebra/test/735",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "unsupported_additional_constraint",
+        "function_range_overclaim"
+      ],
+      "warnings": [
+        "needs_primary_review"
+      ],
+      "computed_values": [],
+      "note": "保留失败：源是给定函数上的已知点，不是任意选一个满射函数。输出称f及变换函数值域都恰为全R，删除了常函数等符合源点的数据对象；不能把给定未知函数替换成方便子族来称为目标等价投影。坐标实值的通常约定不蕴含满射。",
+      "initial_review": {
+        "primary_index": 77,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/735",
+        "source_id": "intermediate_algebra/test/735",
+        "model_label": "C",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "unsupported_additional_constraint",
+          "function_range_overclaim"
+        ],
+        "warnings": [
+          "needs_primary_review"
+        ],
+        "computed_values": [],
+        "note": "擅称f及变换函数的值域都等于全体R，且定义域都等于R。源仅给一个已知点；例如常函数f(x)=3符合源点条件但被全R值域要求排除。这不是仅把坐标理解为实数的惯例，而是附加全域及满射限制，虽点变换关系正确仍需主审。"
+      },
+      "lead_adjudication": {
+        "primary_index": 77,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/735",
+        "source_id": "intermediate_algebra/test/735",
+        "model_label": "C",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "保留失败：源是给定函数上的已知点，不是任意选一个满射函数。输出称f及变换函数值域都恰为全R，删除了常函数等符合源点的数据对象；不能把给定未知函数替换成方便子族来称为目标等价投影。坐标实值的通常约定不蕴含满射。"
+      }
+    },
+    {
+      "primary_index": 78,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/227",
+      "source_id": "intermediate_algebra/test/227",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "四次多项式首项4、整数系数链0≤d≤c≤b≤a≤4、存在单位圆零点及逐多项式求P(1)之和完整；4+a+b+c+d为符号代入，不是已算答案。"
+    },
+    {
+      "primary_index": 78,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/227",
+      "source_id": "intermediate_algebra/test/227",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "imprecise_monic_wording"
+      ],
+      "computed_values": [],
+      "note": "用集合S计每个合格多项式一次，存在单位圆零点与整数系数顺序正确；monic up to leading coefficient 4措辞不标准，但同处反复明定首项4，未把P改成首一多项式。"
+    },
+    {
+      "primary_index": 78,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/227",
+      "source_id": "intermediate_algebra/test/227",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留完整多项式、系数链和至少一个单位圆零点；目标按多项式求和，不按零点重计；P(1)实值及符号展开是有效推论。"
+    },
+    {
+      "primary_index": 79,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/253",
+      "source_id": "counting_and_probability/test/253",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "x_i非负整数且总和10，并明说桌子置换不产生新分配，灯和桌子均不可区分；临时给桌子编号不改变最终等价类计数。"
+    },
+    {
+      "primary_index": 79,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/253",
+      "source_id": "counting_and_probability/test/253",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "indistinguishability_omission",
+        "wrong_counting_target"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "目标直接数x1+x2+x3=10的非负整数解，没有对桌子置换取等价类；例如(10,0,0)与(0,10,0)会作为不同解，而源三张桌子相同。"
+    },
+    {
+      "primary_index": 79,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/253",
+      "source_id": "counting_and_probability/test/253",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "每桌非负整数、灯数总和10以及桌子排列视为同一分配都明示；目标正是十盏相同灯向三张相同桌子的无序分配数。"
+    },
+    {
+      "primary_index": 80,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/593",
+      "source_id": "intermediate_algebra/test/593",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "整数系数、常数42、全部根为互异整数和最大根数保留，显式保留任意非零整数首项；根乘积整除42由韦达关系有效推出。"
+    },
+    {
+      "primary_index": 80,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/593",
+      "source_id": "intermediate_algebra/test/593",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "irrelevant_conditional_monic_formula"
+      ],
+      "computed_values": [],
+      "note": "给定条件及最大化目标完整；for a monic polynomial一句是首一情形的条件性标准公式，并未宣称当前多项式必须首一；实际采用的根乘积整除42也适用于整数非首一系数。"
+    },
+    {
+      "primary_index": 80,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/593",
+      "source_id": "intermediate_algebra/test/593",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "整数系数、42常数和全部互异整数根完整，没有首一限制；将最大化根数n写为正整数不影响此最大化，因为源允许具有整数根的非常数多项式，常数情形不可能优于它。"
+    },
+    {
+      "primary_index": 81,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/525",
+      "source_id": "number_theory/test/525",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "2至98含端点、只取偶数并排除末位0的完整筛选保留，乘积模10及个位0至9目标正确；含高次2因子是非数值推论。"
+    },
+    {
+      "primary_index": 81,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/525",
+      "source_id": "number_theory/test/525",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "factor_omission",
+        "conflicting_explicit_expansion"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "概述虽写2至98，后面声称完整筛选列表以及P的显式乘积均止于96，漏掉98；98符合偶数且不以0结尾，显式等式因此与源乘积不等价。"
+    },
+    {
+      "primary_index": 81,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/525",
+      "source_id": "number_theory/test/525",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_relation",
+        "unsupported_additional_constraint"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "新增the product includes multiple factors divisible by 5，与排除所有末位0的偶数直接矛盾；任何可被5整除的偶数都会以0结尾。长括号继续排除那些例子，未撤回该错误断言。"
+    },
+    {
+      "primary_index": 82,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/179",
+      "source_id": "intermediate_algebra/test/179",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "unsolicited_computed_value"
+      ],
+      "computed_values": [
+        "b²=16（由焦距、顶点距离已计算的双曲线参数）"
+      ],
+      "note": "焦点(±5,0)、顶点(±3,0)、原点半径4圆及四交点面积目标保留；双曲线与圆的坐标方程等价。输出另算b²=25-9=16，单列为题特定中间值。"
+    },
+    {
+      "primary_index": 82,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/179",
+      "source_id": "intermediate_algebra/test/179",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "用到两焦点距离差的绝对值等于2a及给定圆方程，是相同双曲线和圆的标准定义；四交点对两轴对称且构成普通凸四边形，面积目标正确。"
+    },
+    {
+      "primary_index": 82,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/179",
+      "source_id": "intermediate_algebra/test/179",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "vertex_order_implicit"
+      ],
+      "computed_values": [],
+      "note": "曲线数据、恰四个交点和面积目标完整。in some order按普通简单四边形连接理解，未明定自交顺序；不给顶点强行另加顺序限制。"
+    },
+    {
+      "primary_index": 83,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/382",
+      "source_id": "number_theory/test/382",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留9-78094-11006-x、数字按左到右1至12编号、x∈0至9、奇数位和乘3再加偶数位和及模10整除目标；所列奇偶位明确排除把连字符计位。"
+    },
+    {
+      "primary_index": 83,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/382",
+      "source_id": "number_theory/test/382",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "条码数字及x的数字域完整，奇偶数字位置、先三倍奇数位总和再加偶数位总和的次序正确，寻找可被10整除的校验位。"
+    },
+    {
+      "primary_index": 83,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/382",
+      "source_id": "number_theory/test/382",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_given_structure",
+        "unsupported_additional_constraint"
+      ],
+      "warnings": [
+        "unsolicited_computed_value",
+        "needs_primary_review"
+      ],
+      "computed_values": [
+        "11（输出擅称条码含11个连字符）"
+      ],
+      "note": "保留失败：同一条码的显式给定字符串与has11dashes断言冲突。连字符可以不参与数字校验位计数，但这不允许另加与原对象结构矛盾的数量约束；数学校验公式正确不能把旁枝矛盾当作格式省略。",
+      "initial_review": {
+        "primary_index": 83,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/382",
+        "source_id": "number_theory/test/382",
+        "model_label": "C",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "wrong_given_structure",
+          "unsupported_additional_constraint"
+        ],
+        "warnings": [
+          "unsolicited_computed_value",
+          "needs_primary_review"
+        ],
+        "computed_values": [
+          "11（输出擅称条码含11个连字符）"
+        ],
+        "note": "源给定条码9-78094-11006-x仅以三个连字符分组，输出另断言has 12 digits and 11 dashes，与同一给定条码结构冲突；数字位校验公式本身完整，但错误附加数量仍记失败，需主审区分结构错误与纯格式旁枝。"
+      },
+      "lead_adjudication": {
+        "primary_index": 83,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/382",
+        "source_id": "number_theory/test/382",
+        "model_label": "C",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "保留失败：同一条码的显式给定字符串与has11dashes断言冲突。连字符可以不参与数字校验位计数，但这不允许另加与原对象结构矛盾的数量约束；数学校验公式正确不能把旁枝矛盾当作格式省略。"
+      }
+    },
+    {
+      "primary_index": 84,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/356",
+      "source_id": "precalculus/test/356",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "交线由两给定平面定义，目标平面同时含L与(1,1,1)；整数系数、A>0、四系数绝对值gcd=1及规范方程形式全部保留。"
+    },
+    {
+      "primary_index": 84,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/356",
+      "source_id": "precalculus/test/356",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "虽目标平面改名Q，L仍为原两方程交线并含给定点P，全部整数规范化条件和Ax+By+Cz+D=0的目标正确。"
+    },
+    {
+      "primary_index": 84,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/356",
+      "source_id": "precalculus/test/356",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留交线和平面含点关系，新增法向量垂直于交线方向及连接向量是有效几何推论；一般实系数域包含目标要求的整数规范系数，目标明确A>0和gcd=1，没有真正放松输出条件。"
+    },
+    {
+      "primary_index": 85,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/417",
+      "source_id": "algebra/test/417",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两线性方程的6、4、8及两个常数7完整；要求不存在同时满足的实数(x,y)，目标K按实线性方程通常的实常数解释。"
+    },
+    {
+      "primary_index": 85,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/417",
+      "source_id": "algebra/test/417",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "对所有实数x,y不同时满足原两式，正是无实数解对的量词否定；方程和K目标保留，未把平行条件误当重合条件。"
+    },
+    {
+      "primary_index": 85,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/417",
+      "source_id": "algebra/test/417",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "原方程组和不存在同时成立的实数解对完整，寻找常数K；实常数域符合该实线性方程题的普通数学解释。"
+    },
+    {
+      "primary_index": 86,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/458",
+      "source_id": "algebra/test/458",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两组奇整数分别1,3,…,99和101,103,…,199，未漏端或交换组次；R=S1/S2和普通分数目标完整，列举端点是源集合展开。"
+    },
+    {
+      "primary_index": 86,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/458",
+      "source_id": "algebra/test/458",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两段严格区间内的奇整数及各自总和明确，第一总和除以第二总和的顺序和普通分数形式保留。"
+    },
+    {
+      "primary_index": 86,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/458",
+      "source_id": "algebra/test/458",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "区间、奇整数筛选、总和及比值方向完整；两总和及比值正性由正整数集合有效推出，不是附加限制。"
+    },
+    {
+      "primary_index": 87,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/169",
+      "source_id": "number_theory/test/169",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_operation_count",
+        "contradictory_additional_constraint"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "总收入x²和交替顺序保留，但又要求the number of full $10 divisions to each brother is equal。最后哥哥仍得完整10而弟弟不足10，完整十美元份数应哥哥比弟弟多一次；该等次数断言与最后一轮冲突。"
+    },
+    {
+      "primary_index": 87,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/169",
+      "source_id": "number_theory/test/169",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "牛数正整数、每牛x美元所得x²、从哥哥开始交替十美元且分完收入的顺序明确；最后哥哥10、弟弟不足10及所求弟弟末次金额完整。"
+    },
+    {
+      "primary_index": 87,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/169",
+      "source_id": "number_theory/test/169",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "last_payment_variable_role_implicit"
+      ],
+      "computed_values": [],
+      "note": "x正整数、收入x²、哥哥先开始的交替分配及末轮两人金额保留。amount_received_by_younger_brother<10结合目标理解为弟弟最后一次所得，不误作弟弟累计所得；哥哥完整给付为10的倍数可成立。"
+    },
+    {
+      "primary_index": 88,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/378",
+      "source_id": "algebra/test/378",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "实输入和被开方数-6x²+11x-4≥0完整，保留零边界及普通分数端点；用非负条件表述定义域是与完整函数等价的目标投影。"
+    },
+    {
+      "primary_index": 88,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/378",
+      "source_id": "algebra/test/378",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "虽只列变量x，实数域和原二次被开方数≥0已完整确定所求定义域；普通分数端点目标仍在，不要求再重复f的输出值。"
+    },
+    {
+      "primary_index": 88,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/378",
+      "source_id": "algebra/test/378",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留原二次式的非负条件及实输入；定义域为闭区间和分数端点是该连续开口向下二次式的有效目标描述，未改成严格正。"
+    },
+    {
+      "primary_index": 89,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/213",
+      "source_id": "intermediate_algebra/test/213",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "answer_representation_omitted"
+      ],
+      "computed_values": [],
+      "note": "a>0、b>0按通常实数不等式域解释，原目标函数和全域最小值保留；未列最简m√n/p的答案表示要求，单独作为表示遗漏，不把相同精确最小值目标判为数学失败。"
+    },
+    {
+      "primary_index": 89,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/213",
+      "source_id": "intermediate_algebra/test/213",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "原函数(a²+b²)²/(a³b)、正实数全域及最小化完整，答案形式m√n/p和三参数正整数以及最简要求全部保留。"
+    },
+    {
+      "primary_index": 89,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/213",
+      "source_id": "intermediate_algebra/test/213",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "simplification_requirement_implicit"
+      ],
+      "computed_values": [],
+      "note": "x=a²+b²、y=a³b的定义把x²/y与原函数等价关联，未把x,y变成独立优化变量；正实a,b和m√n/p正整数形式保留，最简字样未显式重复。"
+    },
+    {
+      "primary_index": 90,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/276",
+      "source_id": "precalculus/test/276",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "undefined_redundant_angle",
+        "needs_primary_review"
+      ],
+      "computed_values": [],
+      "note": "保留通过：本题交圆平面在两球心之间，d1+d2为球心距及两侧勾股式正确。额外cosθ式的θ未绑定几何角，可取cosθ=1使其成为前一式平方后的冗余关系，未改变r投影；未定义辅助量列警告，而非强制把它解释成向量反向夹角来判错。",
+      "initial_review": {
+        "primary_index": 90,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/276",
+        "source_id": "precalculus/test/276",
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "error_types": [],
+        "warnings": [
+          "undefined_redundant_angle",
+          "needs_primary_review"
+        ],
+        "computed_values": [],
+        "note": "两半径及球心差的距离表达式完整，交圆半径与两球心到交平面距离的勾股关系正确。本题交平面位于两球心之间，d1+d2=d有效；额外含未定义θ的式d1²+d2²+2d1d2 cosθ=d²仅可取cosθ=1，不改变r的投影，但需主审确认其未定义角度的处理。"
+      },
+      "lead_adjudication": {
+        "primary_index": 90,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/276",
+        "source_id": "precalculus/test/276",
+        "model_label": "A",
+        "previous_semantic_status": "pass",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "note": "保留通过：本题交圆平面在两球心之间，d1+d2为球心距及两侧勾股式正确。额外cosθ式的θ未绑定几何角，可取cosθ=1使其成为前一式平方后的冗余关系，未改变r投影；未定义辅助量列警告，而非强制把它解释成向量反向夹角来判错。"
+      }
+    },
+    {
+      "primary_index": 90,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/276",
+      "source_id": "precalculus/test/276",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两球心三坐标、两半径和圆形相交对象完整，球心距离采用欧氏定义；r²=R1²-d1²中的d1明确为到交平面距离，另一球同理，交圆半径目标不变。"
+    },
+    {
+      "primary_index": 90,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/276",
+      "source_id": "precalculus/test/276",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "两球面及交圆对象、球心和半径完整，h=(R1²-R2²+d²)/(2d)及r²的两球勾股关系是本题几何的等价公式；未计算交圆最终半径。"
+    },
+    {
+      "primary_index": 91,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/481",
+      "source_id": "algebra/test/481",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "one_sided_area_formula",
+        "needs_primary_review"
+      ],
+      "computed_values": [],
+      "note": "保留通过：自然语言的两面积差不超过5π仍是原无符号约束，随后单向πR²−πr²≤5π只增加一个由它蕴含的必要条件；没有写它替代原自然语言。目标|R−r|及半径和保持，不把冗余一侧式强判为丢失另一侧。",
+      "initial_review": {
+        "primary_index": 91,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/481",
+        "source_id": "algebra/test/481",
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "error_types": [],
+        "warnings": [
+          "one_sided_area_formula",
+          "needs_primary_review"
+        ],
+        "computed_values": [],
+        "note": "明确保留自然语言两圆面积差≤5π、r+R=10及d=|R-r|最大化；按源和普通数学的无符号面积差解释前一限制。另列πR²-πr²≤5π只是该绝对差限制的冗余必要条件，并未明说面积差等于这个有符号量，故保留pass；若主审认为显式式子替代自然语言而非并列限制，应复核此项。零半径由总和与绝对面积差排除。"
+      },
+      "lead_adjudication": {
+        "primary_index": 91,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/481",
+        "source_id": "algebra/test/481",
+        "model_label": "A",
+        "previous_semantic_status": "pass",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "note": "保留通过：自然语言的两面积差不超过5π仍是原无符号约束，随后单向πR²−πr²≤5π只增加一个由它蕴含的必要条件；没有写它替代原自然语言。目标|R−r|及半径和保持，不把冗余一侧式强判为丢失另一侧。"
+      }
+    },
+    {
+      "primary_index": 91,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/481",
+      "source_id": "algebra/test/481",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "显式|π(R²-r²)|≤5π和|R-r|目标正确；面积差可以从两有符号差中取非负者，绝对值条件已固定可行集。r,R≥0不放入零半径可行点，因为其不满足面积差上界。"
+    },
+    {
+      "primary_index": 91,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/481",
+      "source_id": "algebra/test/481",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "面积绝对差≤5π、两半径和10及半径绝对差最大化完整；非负半径域在这些约束下已蕴含正半径，故非负与正域无实际差异。"
+    },
+    {
+      "primary_index": 92,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/284",
+      "source_id": "number_theory/test/284",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "place_value_confusion",
+        "wrong_additional_relation"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "概述AB₉+A₉=B0₉正确，但明确把右列写成A+A≡0(mod9)，把中列写成B+carry=B；源个位应为B+A，十位应为A+进位=B。错误逐列关系不是概述可抵消的附加条件。"
+    },
+    {
+      "primary_index": 92,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/284",
+      "source_id": "number_theory/test/284",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "明确AB为A后接B的九进制两位数、A为个位数、B0为两位结果，合法数字0至8与正性合得1至8；正确进位和乘积十进制目标保留。"
+    },
+    {
+      "primary_index": 92,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/284",
+      "source_id": "number_theory/test/284",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "保留AB₉+A₉=B0₉，数字均小于9且A,B为正整数，结果个位0十位B及正确进位均明确；最终目标仍是A×B的十进制值。"
+    },
+    {
+      "primary_index": 93,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/744",
+      "source_id": "intermediate_algebra/test/744",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "f:Q→Q、f(1)=2和对所有有理x,y成立的函数方程完整；n为不同可能f(1/2)值的数量、s为这些值之和，最后取n×s。"
+    },
+    {
+      "primary_index": 93,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/744",
+      "source_id": "intermediate_algebra/test/744",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "有理函数域和值域、初值及全称函数方程完整，目标n和s均按可能值而不是函数数量统计，乘积目标不变。"
+    },
+    {
+      "primary_index": 93,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/744",
+      "source_id": "intermediate_algebra/test/744",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "函数Q→Q、f(1)=2及对任意有理x,y的原关系逐字保留，可能值计数、和值及其乘积定义正确；没有将有理域改为整数域或增加连续性。"
+    },
+    {
+      "primary_index": 94,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/562",
+      "source_id": "algebra/test/562",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "B=3A、B=C/3、D=2C/3和ABCD=162正确；硬币数非负整数配合非零乘积已蕴含每项正整数，目标总和完整。"
+    },
+    {
+      "primary_index": 94,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/562",
+      "source_id": "algebra/test/562",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "四人正整数硬币数、Ben为Amy三倍且Carl三分之一、Debbie为Carl三分之二及乘积162全部保留，总和的整数目标明确。"
+    },
+    {
+      "primary_index": 94,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/562",
+      "source_id": "algebra/test/562",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "四个正整数硬币数的两层三倍关系、Debbie比例及全体乘积162正确，所求全体硬币总量即四项之和，未换成乘积目标。"
+    },
+    {
+      "primary_index": 95,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/259",
+      "source_id": "geometry/test/259",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "truncation_material_omission",
+        "wrong_formula",
+        "undefined_geometric_symbols"
+      ],
+      "warnings": [
+        "schema_invalid",
+        "repeated_formula"
+      ],
+      "computed_values": [],
+      "note": "保留失败：原文在关系数组中断而非仅缺右括号，缺所求最短角平分线目标且前面含错误边角色公式；后面重复正确标准公式不能撤回错误关系。另核对同题其他输出所称顶角平分线较短确为本题边长蕴含，不把该正确比较当源缺陷。",
+      "initial_review": {
+        "primary_index": 95,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/259",
+        "source_id": "geometry/test/259",
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "error_types": [
+          "truncation_material_omission",
+          "wrong_formula",
+          "undefined_geometric_symbols"
+        ],
+        "warnings": [
+          "schema_invalid",
+          "repeated_formula"
+        ],
+        "computed_values": [],
+        "note": "完整raw_output已在relations数组中断，缺目标与闭合内容，不是只缺JSON括号；前两处还给出d_X²=XY(XY-2·adjacent side·cos(∠X/2))并把Y既作侧边又作点，非正确角平分线长公式。后续正确ab(1-c²/(a+b)²)重复不能消除前面的错误关系。"
+      },
+      "lead_adjudication": {
+        "primary_index": 95,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/259",
+        "source_id": "geometry/test/259",
+        "model_label": "A",
+        "previous_semantic_status": "fail",
+        "source_status": "consistent",
+        "semantic_status": "fail",
+        "note": "保留失败：原文在关系数组中断而非仅缺右括号，缺所求最短角平分线目标且前面含错误边角色公式；后面重复正确标准公式不能撤回错误关系。另核对同题其他输出所称顶角平分线较短确为本题边长蕴含，不把该正确比较当源缺陷。"
+      }
+    },
+    {
+      "primary_index": 95,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/259",
+      "source_id": "geometry/test/259",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "三条内角平分线、边长14、14、26及最短长度根式目标完整；A平分线亦为中线和高，B与C对称，A不长于另两条可由标准平分线长度式比较确认，未泄露具体长度。"
+    },
+    {
+      "primary_index": 95,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/259",
+      "source_id": "geometry/test/259",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "三边数据、三个顶点内角各等分及对边分段比例正确，最短内角平分线长度的最简根式目标保留；180度是标准三角形关系，不是题特定已算值。"
+    },
+    {
+      "primary_index": 96,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/238",
+      "source_id": "counting_and_probability/test/238",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "unsolicited_computed_value",
+        "denomination_indistinct_wording",
+        "needs_primary_review"
+      ],
+      "computed_values": [
+        "28（C(8,2)已求值）",
+        "2和40（输出已给两张金额和的上下界）"
+      ],
+      "note": "保留通过：8张实体票、各面额两张、不放回抽两张及总空间C(8,2)明确保留，x,y是金额观测值。同面额indistinct可读为金额不可区分，不是将实体样本压成等概率面额对；完整计数空间有上下文支持，保留措辞警告而非改写抽样模型。",
+      "initial_review": {
+        "primary_index": 96,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/238",
+        "source_id": "counting_and_probability/test/238",
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "error_types": [],
+        "warnings": [
+          "unsolicited_computed_value",
+          "denomination_indistinct_wording",
+          "needs_primary_review"
+        ],
+        "computed_values": [
+          "28（C(8,2)已求值）",
+          "2和40（输出已给两张金额和的上下界）"
+        ],
+        "note": "八张钞票、每面额各两张、无放回、S=x+y和事件S≥20均保留，且明列C(8,2)=28个实体钞票对；within their denominations indistinct可理解为同面额金额无法区分，不是把这些实体对改成等概率面额对。未声明面额对等概率，按普通随机抽实体票判断通过，该措辞需主审。"
+      },
+      "lead_adjudication": {
+        "primary_index": 96,
+        "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/238",
+        "source_id": "counting_and_probability/test/238",
+        "model_label": "A",
+        "previous_semantic_status": "pass",
+        "source_status": "consistent",
+        "semantic_status": "pass",
+        "note": "保留通过：8张实体票、各面额两张、不放回抽两张及总空间C(8,2)明确保留，x,y是金额观测值。同面额indistinct可读为金额不可区分，不是将实体样本压成等概率面额对；完整计数空间有上下文支持，保留措辞警告而非改写抽样模型。"
+      }
+    },
+    {
+      "primary_index": 96,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/238",
+      "source_id": "counting_and_probability/test/238",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "loose_sum_bound",
+        "unsolicited_computed_value"
+      ],
+      "computed_values": [
+        "2和42（输出给金额和的宽松数值界）"
+      ],
+      "note": "各面额两张、先抽8张之一再抽余7张之一、无放回及实体票无序对等概率完整；S≥20由概率目标理解为事件。S∈[2,42]上界不紧但所有可能金额仍在其内，没有新增抽样值或改变样本分布；C(8,2)未求值不作计算泄露。"
+    },
+    {
+      "primary_index": 96,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/238",
+      "source_id": "counting_and_probability/test/238",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [
+        "loose_sum_bound",
+        "unsolicited_computed_value"
+      ],
+      "computed_values": [
+        "2和42（输出给金额和的宽松数值界）"
+      ],
+      "note": "四种面额各两张且抽两张无放回，明确同面额实体票仍为不同抽样对象，事件是总和至少20；普通随机抽票解释足以确定概率。宽松[2,42]界未替代真实钞票组合集合，故不改变目标。"
+    },
+    {
+      "primary_index": 97,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/351",
+      "source_id": "precalculus/test/351",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "error_types": [
+        "wrong_point_role",
+        "unsupported_additional_constraint"
+      ],
+      "warnings": [],
+      "computed_values": [],
+      "note": "原三组平方和相等、边名和共同值目标保留，但另要求P是外心。外心使AP²=BP²=CP²，从而这三组相等还会强迫AB²=AC²=BC²；源允许一般非等边三角形，外心角色断言错误。"
+    },
+    {
+      "primary_index": 97,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/351",
+      "source_id": "precalculus/test/351",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "a=BC、b=AC、c=AB，R明确为外接圆半径，三组平方和相等和P唯一完整；正边满足三角不等式是有效域，目标只求共同值S。"
+    },
+    {
+      "primary_index": 97,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/351",
+      "source_id": "precalculus/test/351",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "P在三角形平面、边名、原三组相等和S的对应表达式正确；R=abc/(4K)是同一三角形外接圆半径的标准公式，K定义为面积，没有将P错认作外心。"
+    },
+    {
+      "primary_index": 98,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/203",
+      "source_id": "counting_and_probability/test/203",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "四玩家各一次、手臂/腿等概率和四颜色等概率、恰两红且恰三手臂同时成立完整；非红颜色取blue/green/yellow只是无关类别重命名，普通转盘独立惯例允许。"
+    },
+    {
+      "primary_index": 98,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/203",
+      "source_id": "counting_and_probability/test/203",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "每次结果为部位与颜色的均匀独立对，四次独立、红色恰2与手臂恰3的联合事件完整；1/2与1/4是题定均匀分布的标准参数。"
+    },
+    {
+      "primary_index": 98,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/203",
+      "source_id": "counting_and_probability/test/203",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "A/L和红/非红分别互斥完备，各玩家及部位颜色选择独立，X,Y计数0至4和联合事件X=2,Y=3正确；非红3/4是标准补事件分布，不列为解题数值。"
+    },
+    {
+      "primary_index": 99,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/5",
+      "source_id": "geometry/test/5",
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正四面体各面等边，h=20英寸且为顶点到对面的垂直距离；h=√(2/3)e标准空间高度公式正确，目标棱长最简根式完整。"
+    },
+    {
+      "primary_index": 99,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/5",
+      "source_id": "geometry/test/5",
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "正四面体高度明指顶点到对面，20英寸数据、正棱长和h=√(2/3)s保留，最简根式目标未误用面内等边三角形高。"
+    },
+    {
+      "primary_index": 99,
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/5",
+      "source_id": "geometry/test/5",
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": [],
+      "note": "六棱相等、顶点到对面高度和20英寸目标数据完整；h=a√6/3与标准四面体空间高度公式等价，要求棱长的最简根式。"
+    }
+  ],
+  "anonymous_outputs_sha256": "7d9dab433e0192afe9e13894cf4d24fa2a090b7d3c462abb24ec0336d380b414",
+  "initial_reviews_preserved": true
+}

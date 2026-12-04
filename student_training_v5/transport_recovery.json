@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "event": "Client SSH returned exit status -1. A read-only check found no remaining V5 process and 107 saved successful responses for all 107 attempted units, with no teacher failure record. The original process exit cause is unconfirmed.",
+  "saved_units": 107,
+  "raw_prefix_bytes": 291843,
+  "raw_prefix_sha256": "5642f5db563c36edfc45170db0dc522faa7fc332c786fd73984e31fba26e9411",
+  "attempt_prefix_bytes": 46719,
+  "attempt_prefix_sha256": "6b1df32920a93b9db9e35f76589b4c07867d087cdabf4451454daf5662f3c0c2",
+  "original_run_attempt_sha256": "520fbc5be878acadf9a8a83f0a23bd7686ba9adc5a7b8e818a4593a215903bb7",
+  "protocol_sha256": "0640f6f736f17ec1c571f9b75a1dbbab634891a5b72ea11230ac47339f33259c",
+  "all_attempted_units_have_successful_response": true,
+  "automatic_retries": 0,
+  "resume_policy": "Use the predeclared explicit continue-missing mode. Reuse all completed responses unchanged, preserve the original run witness, and issue only previously unattempted source/stage/block requests. An attempted unit without a saved response must stop for review, not be resent.",
+  "math_or_protocol_edits_allowed": false,
+  "new_training_performed": false,
+  "new60_predictions_generated": false
+}

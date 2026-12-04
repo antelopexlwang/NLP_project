@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "batch": 2,
+  "anonymous_outputs_sha256": "c2193b0b2b1ef0a084535750a90f8c38e5bb4d35b1525a9b10e6bcdf19d35ac5",
+  "quality_review_protocol_sha256": "b534368b2cf265915076117ce6c93deb9c2c27d95d8ba25aff4716a6d156e3a0",
+  "source_answer_field_used": false,
+  "method_identity_disclosed": false,
+  "teacher_reconstruction_or_audit_shown": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 84,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源的多项式乘积恒等关系等价；四次输出各系数、A/B角色及求和目标均保留，未解系数。"
+    },
+    {
+      "source_id": 84,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源的多项式乘积恒等关系等价；四次输出各系数、A/B角色及求和目标均保留，未解系数。"
+    },
+    {
+      "source_id": 84,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源的多项式乘积恒等关系等价；四次输出各系数、A/B角色及求和目标均保留，未解系数。"
+    },
+    {
+      "source_id": 85,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "圆柱挖掘与水位上升具有同一体积率=截面积×推进率关系；保留20π、4、正半径及最简根式目标，未求半径。"
+    },
+    {
+      "source_id": 85,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "圆柱挖掘与水位上升具有同一体积率=截面积×推进率关系；保留20π、4、正半径及最简根式目标，未求半径。"
+    },
+    {
+      "source_id": 85,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "圆柱挖掘与水位上升具有同一体积率=截面积×推进率关系；保留20π、4、正半径及最简根式目标，未求半径。"
+    },
+    {
+      "source_id": 88,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": ["positive_domain_target_projection_requires_review"],
+      "note": "两源的分段函数及覆盖每个实数目标一致。源未限a>0，但存在正可行值，故求最大值可等价限正域；分支边界和存在/全称量词均保留。"
+    },
+    {
+      "source_id": 88,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": ["positive_domain_target_projection_requires_review"],
+      "note": "两源的分段函数及覆盖每个实数目标一致。源未限a>0，但存在正可行值，故求最大值可等价限正域；分支边界和存在/全称量词均保留。"
+    },
+    {
+      "source_id": 88,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": ["positive_domain_target_projection_requires_review"],
+      "note": "两源的分段函数及覆盖每个实数目标一致。源未限a>0，但存在正可行值，故求最大值可等价限正域；分支边界和存在/全称量词均保留。"
+    },
+    {
+      "source_id": 93,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源的圆方程等价；保留x²−10x+y²+6y+c=0、实坐标和半径1条件，目标仍为调节常数且未计算。"
+    },
+    {
+      "source_id": 93,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源的圆方程等价；保留x²−10x+y²+6y+c=0、实坐标和半径1条件，目标仍为调节常数且未计算。"
+    },
+    {
+      "source_id": 93,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源的圆方程等价；保留x²−10x+y²+6y+c=0、实坐标和半径1条件，目标仍为调节常数且未计算。"
+    },
+    {
+      "source_id": 103,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源的λx(1−x)更新、λ∈[0,4]及非固定二周期一致；目标x限(0,1)等价，因为两端点均不满足非固定二周期，未给λ解集。"
+    },
+    {
+      "source_id": 103,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源的λx(1−x)更新、λ∈[0,4]及非固定二周期一致；目标x限(0,1)等价，因为两端点均不满足非固定二周期，重复非平凡条件无新限制。"
+    },
+    {
+      "source_id": 103,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源的λx(1−x)更新、λ∈[0,4]及非固定二周期一致；目标x限(0,1)等价，因为两端点均不满足非固定二周期，重复非平凡条件无新限制。"
+    },
+    {
+      "source_id": 123,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源的6×8直角三角形、两中线交点及四边形一致；原点/中点坐标为必要坐标定义，未求交点坐标或区域面积。"
+    },
+    {
+      "source_id": 123,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源的6×8直角三角形、两中线交点及四边形一致；原点/中点坐标为必要坐标定义，未求交点坐标或区域面积。"
+    },
+    {
+      "source_id": 123,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源的6×8直角三角形、两中线交点及四边形一致；原点/中点坐标为必要坐标定义，交点名称由上下文唯一确定，未求交点或面积。"
+    },
+    {
+      "source_id": 130,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源均求−11213141模18的标准剩余；保留起点0、倒退负方向、整数0至17域，未计算余数。"
+    },
+    {
+      "source_id": 130,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源均求−11213141模18的标准剩余；保留起点0、倒退负方向、整数0至17域，未计算余数。"
+    },
+    {
+      "source_id": 130,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源均求−11213141模18的标准剩余；保留起点0、倒退负方向、整数0至17域，未计算余数。"
+    },
+    {
+      "source_id": 136,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源同为正实数序列的前三次幂和问题；正整数源数、96/144/216及所有可能源数之和目标均保留，未求源数。"
+    },
+    {
+      "source_id": 136,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源同为正实数序列的前三次幂和问题；正整数源数、96/144/216及所有可能源数之和目标均保留，域栏重复数据无新约束。"
+    },
+    {
+      "source_id": 136,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源同为正实数序列的前三次幂和问题；正整数源数、96/144/216及所有可能源数之和目标均保留，域栏重复数据无新约束。"
+    },
+    {
+      "source_id": 140,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "整数杆长的无浪费最大实数段长等于gcd，故两源等价；实数s精确整除/最大化与gcd声明相容，保留n正整数、n+7/2n+1及最大目标。"
+    },
+    {
+      "source_id": 140,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "整数杆长的无浪费最大段长等于gcd，两源等价；将最优s写为正整数不改变最大段长，保留n+7、2n+1及遍历正整数n求最大值。"
+    },
+    {
+      "source_id": 140,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "整数杆长的无浪费最大段长等于gcd，两源等价；将最优s写为正整数不改变最大段长，保留n+7、2n+1及遍历正整数n求最大值。"
+    },
+    {
+      "source_id": 151,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "源距离未配对可经节点重命名对齐，行列式平方不变；[1,x,y]为[x,y,1]循环移列，展开正确，保留9/16/25及平方目标，未求数值。"
+    },
+    {
+      "source_id": 151,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": ["incorrect_determinant_formula", "contradictory_added_relation"],
+      "warnings": [],
+      "note": "两源经节点重命名等价，但新增行列式展开错误：−x1项重复x2*y3−x3*y2，+y1项也非对应余子式；正确平方目标不能抵消错误等式。"
+    },
+    {
+      "source_id": 151,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "源距离未配对可经节点重命名对齐，行列式平方不变；保留实坐标、9/16/25、[x,y,1]矩阵及正确标准展开，平方目标未算数值。"
+    },
+    {
+      "source_id": 152,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源均为面积144三角形的重心平行线配置；保留三中线、重心、对底边平行及同一侧中点/交点构成的小三角形，未算面积。"
+    },
+    {
+      "source_id": 152,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源均为面积144三角形的重心平行线配置；保留三中线、重心、对底边平行及同一侧中点/交点构成的小三角形，未算面积。"
+    },
+    {
+      "source_id": 152,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两源均为面积144三角形的重心平行线配置；保留三中线、重心、对底边平行及同一侧中点/交点构成的小三角形，未算面积。"
+    }
+  ]
+}

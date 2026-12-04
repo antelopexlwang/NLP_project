@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "parent_protocol_sha256": "c9a6056840becb15a52266bd7d74891824470787d6097ccc878c13ad53a9bc77",
+  "scope": "All 44 original training scenarios, each with the one saved base draft, V3 revision and V4 revision, anonymized by original as A/B/C.",
+  "source_answer_field_used": false,
+  "method_identity_disclosed": false,
+  "teacher_reconstruction_or_audit_shown_to_quality_reviewer": false,
+  "independent_human_gold": false,
+  "criteria": {
+    "source_status": "First compare the SG and reference source texts without using any teacher reconstruction or response. consistent means the scenario retains a self-contained equivalent mathematical task or a provably equivalent target projection. Ambiguous or mismatching source pairs remain visible and are uncertain for all three outputs. References may identify missing information but never supply hidden conditions to make a label correct.",
+    "pass": "The output preserves the scenario's mathematical objects, necessary domains, numeric data, relations, quantifiers, operation order and exact requested target/state. Permit variable renaming, implicit formula domains, ordinary units, standard distribution conventions and provably equivalent target projection; do not use final-answer coincidence.",
+    "fail": "Unsupported or contradictory additional constraints, wrong roles/numbers/relations/quantifiers/state of the objective, material omissions, or truncation missing necessary content change the modeled task. A correct target formula cannot cancel another contradictory constraint.",
+    "uncertain": "Keep source deficiencies or unresolvable output ambiguity visible. Do not force a pass or fail to favor a method; apply source uncertainty symmetrically to all methods.",
+    "no_answer_or_complete_solution": "Training-eligible text must have no solved final target, complete proof/solution, or unsolicited solved task-specific intermediate number. Given source values, defining standard formulas/distributions, necessary coordinate conventions and uncomputed symbolic counting formulas are permitted. Do not edit a rejected output into an acceptable one.",
+    "format": "Four nonempty JSON string arrays are a separate technical metric, not semantic correctness.",
+    "identity_consistency": "Byte-identical outputs for the same original under different anonymous labels must receive identical semantic status. Distinguish harmless restatement from real mathematical edits.",
+    "review_blinding": "Only source texts and the anonymized final model are allowed. No V3/V4 teacher critiques, independent teacher facts/target, audit table, former scores or method mapping can serve as quality evidence. A separate reviewer may examine audit evidence after these quality judgments have been saved."
+  },
+  "required_sample_fields": ["source_id", "model_label", "source_status", "semantic_status", "no_answer_or_complete_solution", "error_types", "warnings", "note"],
+  "source_status_values": ["consistent", "ambiguous", "mismatch"],
+  "semantic_status_values": ["pass", "fail", "uncertain"],
+  "sampling_unit": "One independent training original, not multiple outputs or student statements",
+  "primary_reporting": "All 44 stay in the ledger. Report each arm's pass/fail/uncertain counts, paired changes on commonly decidable originals, uncertainty bounds and unchanged/revised composition. This is training-pool process validation, not held-out model improvement.",
+  "teacher_metrics": "Against saved blinded source/draft quality judgments, separately report confident keeps on failed drafts, correct error detection, revisions proposed on correct drafts, uncertainty/abstentions and validator failures. Fewer confident wrong keeps with more abstentions is not automatically better usable supervision.",
+  "acceptance": "Only the one V4 revision may enter a later candidate set, and only if final semantic pass, answer-free, the blind source and audit are valid and decidable, and a separate commentary-safety check confirms no full teacher replacement or reference-only leak. Never choose the better of V3/V4 text for the same original.",
+  "limits": ["The new audit was designed after examining training errors, so training-pool improvement may be overfit", "Same teacher model in two stages, not two independent epistemic authorities", "Extra teacher calls and token budget are a workflow bundle, not a same-cost isolated mechanism proof", "Assistant quality review, not expert gold", "No 60-question evaluation outputs or new training in this study"]
+}

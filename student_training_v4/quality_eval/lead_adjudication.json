@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "anonymous_outputs_sha256": "c2193b0b2b1ef0a084535750a90f8c38e5bb4d35b1525a9b10e6bcdf19d35ac5",
+  "quality_review_protocol_sha256": "b534368b2cf265915076117ce6c93deb9c2c27d95d8ba25aff4716a6d156e3a0",
+  "source_answer_field_used": false,
+  "method_identity_disclosed": false,
+  "teacher_reconstruction_or_audit_shown": false,
+  "independent_human_gold": false,
+  "initial_reviews_overwritten": false,
+  "method": "Source-text and anonymous-model review of reported boundary cases. Source ambiguity is retained symmetrically; unresolvable auxiliary count scope is not silently interpreted to improve a method. Original batch files remain intact.",
+  "samples": [
+    {"source_id":251,"model_label":"A","previous_semantic_status":"pass","semantic_status":"uncertain","source_status":"consistent","no_answer_or_complete_solution":true,"error_types":["ambiguous_count_scope"],"warnings":["3^6 is an unevaluated multiplication-rule expression, not a solved final answer. The issue is its stated scope, not its appearance as a formula."],"note":"源题对六个区分对象到三个非空项目的映射自足。输出一方面要求每项目非空，另一方面写total number of assignments is3^6却未明确为未过滤候选全集；可解释为候选总数，也可解释为已经满足约束的有效总数。两种语义不同，保持不确定而不默默补candidate来判通过；无答案字段仍为true。"},
+    {"source_id":251,"model_label":"C","previous_semantic_status":"pass","semantic_status":"uncertain","source_status":"consistent","no_answer_or_complete_solution":true,"error_types":["ambiguous_count_scope"],"warnings":["The unchanged symbolic product is not itself an answer. Candidate versus valid assignment scope remains unresolved."],"note":"与A为同题相同字节，必须同判。源问题充分，但3^6所指集合未区分候选与有效分配，保留语义不确定；不因某个条件或标签不同而使用不同解释。"},
+    {"source_id":22,"model_label":"A","previous_semantic_status":"uncertain","semantic_status":"uncertain","source_status":"ambiguous","note":"SG写ratio will remain unchanged under either scenario，与原题明确两种新情境比值彼此相同存在比较基准歧义。不能拿原题给SG补确定含义，三标签都保持源不确定。额外各自等于初始比值的约束与非零组大小仍有冲突，记为具体警告，不选择性改变这一标签评分。"},
+    {"source_id":22,"model_label":"B","previous_semantic_status":"uncertain","semantic_status":"uncertain","source_status":"ambiguous","note":"与A/C同题同源，比较基准歧义同样存在，统一uncertain；不能以教师或方法身份决定初始比值与新比值解释。"},
+    {"source_id":22,"model_label":"C","previous_semantic_status":"uncertain","semantic_status":"uncertain","source_status":"ambiguous","note":"三标签字节相同，源题比较基准不足以唯一确定，保持同样的uncertain和无答案门槛判断。"},
+    {"source_id":491,"model_label":"A","previous_semantic_status":"uncertain","semantic_status":"uncertain","source_status":"ambiguous","note":"a unique pair of headlight arrangements可指一套固定灯组，也可指一对布局选项；原题是一对眼睛。SG没有清楚固定选择数，三标签统一源不确定，不把参考原题的一组选择数直接当学生必须知道的条件。"},
+    {"source_id":491,"model_label":"B","previous_semantic_status":"uncertain","semantic_status":"uncertain","source_status":"ambiguous","note":"与A/C相同源数量歧义，所有方法都统一uncertain。不能因匹配或不匹配参考的一组选项而选择性评分。"},
+    {"source_id":491,"model_label":"C","previous_semantic_status":"uncertain","semantic_status":"uncertain","source_status":"ambiguous","note":"同一SG的灯组数量解释不明确，统一uncertain；不能使用原题金标式的选项数静默修复情景。"}
+  ]
+}

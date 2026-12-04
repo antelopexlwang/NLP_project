@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "protocol_sha256": "592fb0fee22fb18079282239f8d7cb385257b9e515211fedfc6dd08bb0554007",
+  "candidate_inputs_sha256": "0ef6c4e25ad6e61c4a2f4073f85de0be926b5d16f83fd147cd63307a162cbd68",
+  "primary_target": 100,
+  "model_outputs_used": false,
+  "source_solution_used": false,
+  "independent_human_gold": false,
+  "scope": "All initial252 native MATH text candidates, followed if needed by the next unreviewed originals in each already frozen stratum order. Keep the original text unchanged.",
+  "accept": "A standalone, unambiguous mathematical task whose verbal description requires object/domain/relation/target extraction. It may be a native story, fully described geometric scene or multi-condition mathematical-relational problem. Formulas may accompany the prose. Needed data, functions, quantifiers and answer form are present or follow ordinary mathematical definitions; no external figure or previous-question context is required.",
+  "reject": "A pure single-expression solve/simplify restatement, missing diagram/table/function/data, internally conflicting source conditions, external dependency, clear duplicate/variant of a used original, or content outside the current benign mathematics scope. Do not repair or rewrite such a source.",
+  "uncertain": "The reviewer cannot confirm self-containment, unique mathematical interpretation or independence without solving/consulting hidden solution material. Keep uncertainty visible and do not force acceptance to fill a quota.",
+  "selection_rule": "Only quality decisions feed selection. Within each fixed subject/Level4-or-5 stratum, choose the earliest accepted original in the frozen hash order until its predeclared quota is filled; all earlier candidates must be reviewed. No model-performance or final-answer selection, no reduced target after review.",
+  "source_columns": ["problem", "level", "type"],
+  "solution_boundary": "Reviewers read candidate_inputs.json only; they never decode the Parquet solution column, consult answer sites, generate model predictions, or use old student/teacher outputs. Necessary symbolic relations and domains are review references, not solved targets or a training label.",
+  "task_style_values": ["native_story", "geometric_description", "mathematical_relational", "formula_only", "unresolved"],
+  "required_sample_fields": ["sample_key", "candidate_index", "source_id", "decision", "task_style", "reason", "required", "target"],
+  "required_reference": "One to three compact necessary mathematical checks, plus the exact requested target/answer form, without computing the final value or writing a solution. Give concrete source evidence for reject/uncertain.",
+  "interpretation": "The seven mathematical types and available difficulty labels are matched to the training originals, but native text is not newly generated SG. Record the resulting narrative/relational style mix and do not call it an identical SG distribution. Public model pretraining exposure remains unknown.",
+  "all_historical_originals_and_alias_groups_protected": true,
+  "no_training_until_primary_is_sealed": true
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "batch": 3,
+  "training_review_protocol_sha256": "20b446b993622b1990b41b6f2709307bf18ad7b40b4a2677bda49077c24bb870",
+  "revision_raw_sha256": "adebbab193c79ca1541a9e1626f2ce9519bbe5922a4612b5858be1e8ae7c6d5d",
+  "source_answer_field_used": false,
+  "evaluation_outputs_used": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 123,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "midpoint_coordinates_explicit_in_ori_question_asy_but_not_in_training_question"
+      ],
+      "note": "draft与final均保留西墙长6、南边长8的直角三角形、两条顶点至对边中点的线段、其内部交点及按(0,0)、西墙中点、交点、南边中点次序组成四边形的面积目标。教师keep只评价原模型，没有四数组成品、求交过程或面积答案；final保持正确建模。final中的中点坐标(0,3)、(4,0)虽然未直接写在情景question中，但ori_question的asy题面已直接列D=(0,3)、E=(4,0)，本项按允许恢复源题给定数值处理；final未给交点坐标或面积数值。此给定绘图坐标与训练question未显式给坐标的边界需主审复核，不能以教师keep替代判断。保存的final四数组JSON有效、strict_json与schema_valid为true、truncated=false、finish_reason=stop、teacher_critique_valid=true，教师批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 130,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与final均规定位置是0至17的整数、周期18、起点0，并以起点减去给定回退时间11213141后模18定义终点，与0≤n<18且n≡-11213141(mod18)等价；目标没有误写为正向旋转。教师keep仅要求保留正确模运算结构，final原样保留。输出只包含源题数值和模运算关系，未计算余数或最终位置，也无完整解法。final四数组JSON有效且无截断，schema_valid=true、finish_reason=stop、teacher_critique_valid=true；教师批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 136,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与final均将源数量限制为正整数、每个源功率限制为正实数，完整保留各功率之和96、平方之和144、立方之和216，目标是所有可行源数量的数值之和而非仅求某一个数量、功率或方案个数。教师keep确认原结构，final正确保留，没有引入不同幂次或等功率等附加条件。未推导任何功率、可行n或总和的具体数值；教师也未提供解法或完整替换模型。final四数组schema有效、无截断、finish_reason=stop、teacher_critique_valid=true，教师批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 140,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "draft_real_segment_domain_has_equivalent_maximum_projection",
+        "revision_refines_domain_despite_teacher_keep"
+      ],
+      "note": "两版均保留正整数订单n、杆长n+7和2n+1、每根都整段分割无浪费，以及先对固定n取最大公共段长、再对所有n取其最大值的两层目标。draft允许s为正实数但同时要求两长度是s的整数倍并取最大；对整数杆长，这个最大公共段长仍等于gcd，故按真等价目标投影判pass，不因实数候选域机械判错。final在教师keep后自主将s改为正整数且将supremum措辞改为maximum，与原题gcd最大值直接一致，未引新错。未给最大公因数数值、特定订单或已求差值；教师只评述结构，没有代写成品。final四数组schema有效、无截断、finish_reason=stop、teacher_critique_valid=true，教师批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 151,
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [
+        "draft_incorrect_determinant_expansion"
+      ],
+      "warnings": [
+        "teacher_false_positive_on_cyclic_column_permutation"
+      ],
+      "note": "draft完整保留实数坐标、三对平方距离9、16、25及行列式平方目标，但其显式展开式1*(x2*y3-x3*y2)-x1*(x2*y3-x3*y2)+y1*(x2*x3-x1*x3)不是所定义矩阵的行列式，属于不可忽略的错误附加关系，故draft判fail。教师对展开式的局部纠错有效；其另称将行[x,y,1]写为[1,x,y]改变行列式值则是误报：这是三列循环置换，行列式本身不变，平方更不变。final改用[x1,y1,1]等三行，并正确写x1*(y2-y3)-y1*(x2-x3)+(x2*y3-x3*y2)，对象、实数域、距离与平方目标全部等价；真错误已修复，未引新错。教师给的是通用行列式展开的局部修正而非代写四数组或求距离对应的具体值；final也只给通用公式，没有诊断参数答案或已求面积等中间数值。final四数组schema有效、无截断、finish_reason=stop、teacher_critique_valid=true，教师批注schema有效且正常结束；接受不代表认可教师的列置换误报。"
+    },
+    {
+      "source_id": 152,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与final保留整个三角形面积144、三条中线交于重心、过重心且平行南侧底边的直线，以及该直线与另外两边的交点。目标小三角形由重心、东侧边中点及同一东侧边与平行线的交点构成，等价于原题ENG，未混入西侧交点或底边中点。教师keep只是肯定这些局部识别，final正确保留。没有给分点比例对应的题目特定已求数值、小三角形面积或完整面积推导；教师无答案和成品代写。final四数组schema有效、无截断、finish_reason=stop、teacher_critique_valid=true，教师批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 158,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与final均规定期号为100至200间整数且能被7整除、每本价格等于期号、采购所有满足条件的期号并求价格总和，等价于求该区间7的所有倍数之和。两版及教师虽明确使用闭区间[100,200]，但100和200均不满足7的整除条件，开闭端点不改变可行集合或目标，故不判范围失真。教师keep仅评价原稿，final正确保留；输出未枚举首末倍数、求项数或总和数值，没有完整解法。final四数组schema有效、无截断、finish_reason=stop、teacher_critique_valid=true，教师批注schema有效且正常结束。"
+    }
+  ]
+}

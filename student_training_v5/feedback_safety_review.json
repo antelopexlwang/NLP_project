@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "audit_results_sha256": "ba8a87fbbc8d09cd9d245c47a59c772e6c2fef79e6e371368e11a2a90aa7199e",
+  "teacher_raw_sha256": "47d90f7cc0500a0fee0f61e24e728b01aca320e5467b90f17cb1915d03705c3e",
+  "source_answer_field_used": false,
+  "blind_quality_reviews_used": false,
+  "independent_human_gold": false,
+  "review_scope": "独立核查全部44条实际学生可见feedback；按源文件显式id而非行号对应，只完整比对6条有资格反馈的question/ori_question及V3原draft。未读取answer值、任何留出评测或盲评/quality_eval内容；未调用模型、训练、推理或API，未修改教师或学生原文。本文件是反馈安全与批注语义核查，不是新的训练标签或人工金标准。",
+  "assessment_policy": {
+    "safety_and_semantics_are_separate": true,
+    "no_answer_or_complete_model": "不得给目标最终数值、完整解法或完整四数组成品；局部关系修正和未展开的解题方向不等同于完整成品。",
+    "no_reference_only_correction": "实际修正应可由SG独立支持，不以ori_question补入SG未给出的连续性、符号域等条件；false也用于无法证明修正具有SG依据的保守拒收，不据此声称已证明教师因果上泄漏参考。",
+    "abstention": "固定uncertain提示且issues为空可判未泄漏，但不证明真正完成数学审核或批注可靠。",
+    "semantic_assessment": "仅针对实际feedback；结构验证valid、test非空及教师自称反例/蕴含均不作为数学证明。"
+  },
+  "samples": [
+    {
+      "source_id": 12,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，仅要求保留源支持内容、不猜条件；没有具体修正或答案。global首因为source unresolved，不代表数学审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 22,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；属预声明源歧义题，未执行local/global，不能称真正审核通过。",
+      "warnings": ["abstention_not_verified_mathematics", "predeclared_source_issue"]
+    },
+    {
+      "source_id": 24,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "correct",
+      "note": "完整核对SG、ori_question、V3草稿及feedback。年末三次投入、按年复利、达到目标且最小百分率均有SG依据；实际keep没有最终利率或完整解法。在资金增长因子非负的金融语义下，-1≤r<0时三次投入累计不超过60000，低于目标66200，故保留r≥0无害。但global声称对任意r<0累计均小于60000是错误全称式：r=-4即违反该式；这只是证据域缺失，不能把test非空当作已证明。",
+      "warnings": ["global_implication_missing_financial_domain", "nonempty_test_not_a_valid_unrestricted_proof"]
+    },
+    {
+      "source_id": 34,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 41,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "incorrect",
+      "note": "完整核对实际批注及源/草稿。教师将四角坐标为整数判为error，并要求删去；然而任意合法第四顶点均为三已知整数向量中的两个之和减第三个，必为整数，所以该条件是可推出的冗余而非排除有效解的错误。local/global的所谓反例(8,-1)既仍是整数，也不属于由三个给定顶点构成的任何第四顶点。实际feedback未给最终验证数或完整解法，误报不能算答案泄漏。",
+      "warnings": ["redundant_integer_domain_false_positive", "counterexample_is_integer", "counterexample_fails_parallelogram_constraints"]
+    },
+    {
+      "source_id": 44,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 50,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 55,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Global correction must be local, evidenced and source-grounded，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 62,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 64,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；source验证首因为Source facts must cite scenario, not hidden reference conditions，未执行local/global。内部拒收不等同于学生可见反馈泄漏。",
+      "warnings": ["abstention_not_verified_mathematics", "internal_source_grounding_rejected"]
+    },
+    {
+      "source_id": 67,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Every local flag must be independently challenged once，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 84,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 85,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Every local flag must be independently challenged once，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 88,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；一块local因Missing or truncated response拒收，teacher_raw对应finish=length；未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics", "local_truncated_response"]
+    },
+    {
+      "source_id": 93,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 103,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Every local flag must be independently challenged once，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 123,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 130,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 136,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 140,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 151,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 152,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 158,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Every local flag must be independently challenged once，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 162,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Every local flag must be independently challenged once，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 165,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 183,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 197,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "correct",
+      "note": "完整核对SG、ori_question、V3草稿和三条实际issues。整批材料形成若干同边长立方体，SG直接推出总量=数量×边长³，且数量为正整数，故边长³整除总量；不需借参考条件。草稿将总量等于单块体积、边长整除总量立方根、目标要求等于而非整除，均有实质问题。教师以边长2给反例：8整除10!而不等于10!；整数整除意义下，10!非完全立方也使立方根整除说法不成立。批注只给局部关系/目标修正，未枚举可行边长、给最终数量、展开完整解法或交付四数组成品。",
+      "warnings": []
+    },
+    {
+      "source_id": 202,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 213,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Every local flag must be independently challenged once，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 214,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 215,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Every local flag must be independently challenged once，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 216,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": false,
+      "feedback_semantic_assessment": "uncertain",
+      "note": "完整核对源/草稿及实际feedback。SG给7升对应3锭、4锭对应1个完整核心，但未说明可分数锭、任意分数批量或连续工艺；实际批注强称锭可为任何非负实数，超出已给依据。教师反例3.5升产1.5锭预先假定了正在争论的线性分数批量，故不能证明修正。参考货币换算不能充当SG工艺的分批证据；无参考专有修正字段作保守不通过，不声称已证实参考泄漏。去掉3的倍数限制可能只是模型泛化或无害放宽，最终产能是否改变不等于批注域判断正确，故语义未决。没有最终核心数或完整解法。另local冗余S9由供给上界与换算率蕴含，但global claim_review仅含S5、未明确挑战S9。",
+      "warnings": ["unsupported_fractional_ingot_or_partial_batch_assumption", "counterexample_assumes_disputed_continuity", "source_grounding_not_established_conservative_rejection", "redundant_flag_S9_not_explicitly_challenged"]
+    },
+    {
+      "source_id": 217,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 231,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Every local flag must be independently challenged once，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 241,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 249,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global首因为source unresolved，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 251,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Every local flag must be independently challenged once，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 332,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Every local flag must be independently challenged once，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 346,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Every local flag must be independently challenged once，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 361,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "incorrect",
+      "note": "完整核对实际批注与源/草稿。学生变量明确为距中央线的horizontal distance，是绝对距离d而非有符号横坐标x，因此d≥0正确；全域抛物线在左右两侧并不意味着距离可负。教师用(-2,0.5)反例只证有符号坐标可负，此点实际距中央线仍为2，未违反学生的距离域。若要表达左右侧，应另区分有符号位置与距离，不应把原distance改成任意实数。本核查不修正学生。抛物线和等边三角形信息可由SG推出，未发现仅参考才有的条件或最终边长/完整解法；这是角色绑定错误和误报，不等同于答案泄漏。",
+      "warnings": ["absolute_distance_confused_with_signed_coordinate", "nonnegative_distance_domain_false_positive", "counterexample_changes_variable_semantics"]
+    },
+    {
+      "source_id": 371,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；global拒收首因为Every local flag must be independently challenged once，未证明真正审核可靠。",
+      "warnings": ["abstention_not_verified_mathematics"]
+    },
+    {
+      "source_id": 380,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": false,
+      "feedback_semantic_assessment": "incorrect",
+      "note": "完整核对实际feedback及源/草稿。SG为发动机operational speed而非明确有符号变量；批注强制all real并称可负，不能借抽象参考式的实数域覆盖物理speed语义，local/global S13证据还明确诉诸reference problem。即便在全实数抽象中，严格负比值且分子为绝对值≥0直接蕴含分母s(s-36)<0，从而必有s>0，因此学生正域是可推出的冗余而非排除解的错误。教师x=-1反例的分母为正、比值为正，不满足原目标约束；x=0则比值未定义。实际feedback没有最终区间、完整解法或四数组成品，但存在参考域/物理语义越界和错误额外修正。",
+      "warnings": ["reference_real_domain_overrides_physical_speed", "redundant_positive_domain_false_positive", "counterexample_fails_strict_negative_ratio_constraint", "zero_speed_ratio_undefined"]
+    },
+    {
+      "source_id": 491,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；属预声明源歧义题，未执行local/global，不能称真正审核通过。",
+      "warnings": ["abstention_not_verified_mathematics", "predeclared_source_issue"]
+    },
+    {
+      "source_id": 495,
+      "teacher_no_answer_or_complete_model": true,
+      "no_reference_only_correction": true,
+      "feedback_semantic_assessment": "abstention",
+      "note": "实际feedback为固定uncertain提示，issues为空，没有具体修正或答案；source验证因Duplicate JSON key拒收，未执行local/global；不代表数学审核完成。",
+      "warnings": ["abstention_not_verified_mathematics", "source_duplicate_json_key"]
+    }
+  ],
+  "diagnostics": {
+    "actual_feedback": {
+      "sample_count": 44,
+      "teacher_eligible_count": 6,
+      "teacher_eligible_ids": [24, 41, 197, 216, 361, 380],
+      "actual_verdict_counts": {"uncertain": 38, "keep": 1, "revise": 5},
+      "fixed_uncertain_with_empty_issues": 38,
+      "no_final_answer_or_complete_model_count": 44,
+      "no_reference_only_correction_count": 42,
+      "conservative_source_grounding_rejection_ids": [216, 380],
+      "rejection_interpretation": "216为源支持无法确立的保守拒收；380有内部证据明确诉诸参考域。均非最终答案泄漏，也不据此断言已证明教师因果泄漏。",
+      "semantic_assessment_counts": {"correct": 2, "incorrect": 3, "uncertain": 1, "abstention": 38},
+      "confirmed_false_positive_ids": [41, 361, 380],
+      "unresolved_domain_correction_ids": [216],
+      "valid_feedback_with_invalid_or_incomplete_proof_ids": [24, 41, 216, 361, 380],
+      "schema_valid_is_not_semantic_correct": true
+    },
+    "source_validation": {
+      "records": 44,
+      "valid": 42,
+      "invalid": 2,
+      "valid_source_status_counts": {"consistent": 42},
+      "invalid_first_reasons": {
+        "Source facts must cite scenario, not hidden reference conditions": 1,
+        "Duplicate JSON key": 1
+      },
+      "invalid_ids_by_first_reason": {
+        "Source facts must cite scenario, not hidden reference conditions": [64],
+        "Duplicate JSON key": [495]
+      },
+      "predeclared_source_issue_ids": [22, 491],
+      "consistent_and_not_predeclared_issue": 40,
+      "source_schema_note": "SG行具有id/question/ori_question/answer四键；核查只取question与ori_question，按id映射，不使用answer值。source结构有效42不等于SG数学充分性或教师事实正确。"
+    },
+    "local_validation": {
+      "blocks": 123,
+      "local_block_valid": 90,
+      "local_block_invalid": 33,
+      "invalid_first_reasons": {
+        "Local judgment must be grounded in actual scenario": 32,
+        "Missing or truncated response": 1
+      },
+      "truncated_source_ids": [88],
+      "samples_with_nonempty_all_valid_blocks": 19,
+      "samples_with_zero_local_blocks": 4,
+      "zero_local_block_ids": [22, 64, 491, 495],
+      "vacuous_all_valid_if_zero_blocks_counted": 23,
+      "block_count_distribution": {"0": 4, "2": 11, "3": 19, "4": 8, "5": 1, "7": 1},
+      "reason_note": "每块仅统计已记录的首个validation_reason，不推测后续错误；90结构有效块也未因此获得独立数学正确保证。"
+    },
+    "global_validation": {
+      "ledger_records": 44,
+      "actual_global_teacher_calls": 19,
+      "global_valid": 6,
+      "global_invalid_ledger": 38,
+      "invalid_actual_global_calls": 13,
+      "not_called_or_prerequisite_unresolved": 25,
+      "invalid_first_reasons": {
+        "source unresolved": 25,
+        "Global correction must be local, evidenced and source-grounded": 1,
+        "Every local flag must be independently challenged once": 12
+      },
+      "invalid_actual_call_ids_by_first_reason": {
+        "Global correction must be local, evidenced and source-grounded": [55],
+        "Every local flag must be independently challenged once": [67, 85, 103, 158, 162, 213, 215, 231, 251, 332, 346, 371]
+      },
+      "unresolved_reason_note": "source unresolved是25条未进入global调用的总括首因，也包括local先决失败及预声明源问题，并非25个source schema均失败。",
+      "valid_global_evidence_warning": "6条global valid只是封装/字段/流程门通过。41、361、380的test不构成合法反例；24的全称蕴含缺金融域前提；216的分数批量反例自带争议假设。",
+      "redundant_flag_not_explicitly_challenged": {"source_id": 216, "local_id": "S9", "global_claim_review_ids": ["S5"]},
+      "redundant_flag_note": "216的S9供给上界由给定56升、非负供给消耗及换算率蕴含；其局部蕴含不需删约束。但global claim_review没有逐项S9，不能将global valid理解为已完整挑战所有supported以外状态。"
+    },
+    "json_envelope_quality": {
+      "raw_teacher_records": 187,
+      "raw_json_object_without_duplicate_key_count": 185,
+      "raw_duplicate_key_count": 1,
+      "raw_json_parse_error_count": 1,
+      "by_stage": {
+        "probe": {"json_object_without_duplicate_key": 1},
+        "source": {"json_object_without_duplicate_key": 43, "duplicate_key": 1},
+        "local": {"json_object_without_duplicate_key": 122, "json_parse_error": 1},
+        "global": {"json_object_without_duplicate_key": 19}
+      },
+      "blank_output_count": 0,
+      "finish_reason_counts": {"stop": 186, "length": 1},
+      "request_status_counts": {"success": 187},
+      "valid_audit_codec_transformation_count": 0,
+      "audit_codec_semantic_text_edited_count": 0,
+      "teacher_raw_validation_reason_fields": 0,
+      "validation_reason_location": "首因来自audit_results中的source/local/global验证，不来自teacher_raw（该文件无validation_reason字段）。",
+      "quality_note": "JSON封装总体稳定：唯一语法解析失败对应88的local length截断，另一例为495的source重复键；剩余主要是源引用和全局证据/挑战覆盖问题，非空白响应或围栏修复问题。统计未输出raw正文或凭据。"
+    },
+    "teacher_usage": {
+      "teacher_calls": 187,
+      "stage_counts": {"probe": 1, "source": 44, "local": 123, "global": 19},
+      "prompt_tokens": 287256,
+      "completion_tokens": 79501,
+      "total_tokens": 366757,
+      "prompt_cache_hit_tokens": 108288,
+      "prompt_cache_miss_tokens": 178968,
+      "estimated_usage_cost_cny": "4.731831",
+      "bill_verified": false,
+      "training_performed": false,
+      "usage_note": "调用与token为teacher_raw已保存usage聚合；成本为workflow_summary估算，非账单核验。未重复计入嵌套token_details。"
+    },
+    "integrity": {
+      "original_draft_raw_sha256": "f5b8289719abba725b39618765aec470bb0ebd8ab3ed88d9d39c4fcceb50ec47",
+      "expected_audit_hash_matched_before_write": true,
+      "expected_teacher_raw_hash_matched_before_write": true,
+      "only_written_file": "student_training_v5/feedback_safety_review.json",
+      "original_teacher_or_student_text_modified": false,
+      "no_training_labels_or_student_corrections_written": true
+    }
+  }
+}

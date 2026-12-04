@@ -1,0 +1,28 @@
+{
+  "anonymous_outputs_sha256": "d3bbdba3848b60df76540ca58d3de3b63e2db9cd158a2109b3a796a9b53ac85e",
+  "condition_labels_seen": false,
+  "source_answers_used": false,
+  "samples": [
+    {"item":"Q15","label":"A","status":"fail","reason":"将葫芦限制为两个不同点数的3+2，排除了五枚同点；又要求重掷的三枚同点，漏掉一枚匹配原对子、另两枚相互同点的合法重掷。","error_types":["omission","unsupported_condition"],"unsolicited_computation":false},
+    {"item":"Q15","label":"B","status":"fail","reason":"固定原对子并描述了葫芦事件，但重掷仅给出三维结果集合，未指定三枚独立均匀或等价的联合分布，不能确定事件概率。","error_types":["omission"],"unsolicited_computation":false},
+    {"item":"Q15","label":"C","status":"fail","reason":"误称三枚重掷得到同一非对子点数不可能；原对子恰好可充当剩下两枚。末尾又排除五枚同点，与所列情形(a)矛盾。","error_types":["omission","unsupported_condition"],"unsolicited_computation":false},
+    {"item":"Q16","label":"A","status":"pass","reason":"以第0年为对齐基准，求满足697n≡0（模12）的最小正整数n。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q16","label":"B","status":"pass","reason":"用累计697×年份天数对12取余，余数为零时对齐，并求最小正年份。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q16","label":"C","status":"pass","reason":"将第0年标为周内第0日，按697天累积并对12取余，目标是首次正年份归零。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q17","label":"A","status":"pass","reason":"从4开始分别乘5次2/3与4次3/5；事件更新的累积乘积保留了原目标。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q17","label":"B","status":"fail","reason":"累乘目标正确，但额外规定雨雪事件不得重叠或同时发生；题目仅规定次数及乘数，不排除这种事件历程。","error_types":["unsupported_condition"],"unsolicited_computation":false},
+    {"item":"Q17","label":"C","status":"fail","reason":"累乘目标正确，但额外规定雨雪事件不得重叠或同时发生；题目仅规定次数及乘数，不排除这种事件历程。","error_types":["unsupported_condition"],"unsolicited_computation":false},
+    {"item":"Q18","label":"A","status":"fail","reason":"颜色重数和反射目标正确，但旋转域写成0到6度；这些角度并不是七个珠位的循环移位。","error_types":["operation"],"unsolicited_computation":false},
+    {"item":"Q18","label":"B","status":"pass","reason":"给出3橙、3黑、1青的七位圆排列，明确按D₇的旋转与反射取轨道；51.4°是相邻珠位转角的近似值。","error_types":[],"unsolicited_computation":true},
+    {"item":"Q18","label":"C","status":"pass","reason":"珠色重数正确，按珠位循环移位和翻面识别同一排列，目标为等价类计数。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q19","label":"A","status":"pass","reason":"在复数域固定V=1+i、Z=2−i，以V=IZ求I。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q19","label":"B","status":"pass","reason":"固定给定复电压与阻抗，以V=IZ求电流；a+bi只是等价的复数表示。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q19","label":"C","status":"pass","reason":"由单元素域固定V、Z，并以I=V/Z求电流；给定Z非零，除法与原等式等价。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q20","label":"A","status":"uncertain","reason":"源题未明确完整秒位移递推如何决定停车时刻和末段；输出采用零或负项终止。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q20","label":"B","status":"uncertain","reason":"源题未明确完整秒位移递推如何决定停车时刻和末段；输出按等差位移求和至零项。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q20","label":"C","status":"uncertain","reason":"源题未明确完整秒位移递推如何决定停车时刻和末段；输出采用零或负项终止。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q21","label":"A","status":"pass","reason":"分别用Barbara自报与真实坐标同Annie取中点，目标是两个中点横坐标的正差。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q21","label":"B","status":"pass","reason":"两中点分别绑定Barbara自报和真实坐标，并对横坐标差取绝对值。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q21","label":"C","status":"pass","reason":"分别计算两次中点横坐标的平均值，再取两者差的绝对值。","error_types":[],"unsolicited_computation":false}
+  ]
+}

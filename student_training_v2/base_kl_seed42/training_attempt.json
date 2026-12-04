@@ -1,0 +1,9 @@
+{
+  "created_at_utc": "2026-11-29T14:40:25.448551+00:00",
+  "protocol_sha256": "0f3ed8e110ebe0eb78244a2478255f135023fd3020c3a89b677044a9b58cc6f3",
+  "heldout_sha256": "e49a3a423f98c5e669001a5f2e037f254707e5c4f1f46e0102159c7ec22bdc04",
+  "implementation_manifest_sha256": "dfa4c6f43a65394467e678024f8f72bf97619c2937be0a75cac8d8ddf694ce7b",
+  "training_data_sha256": "30f02523998741c4eff19cae7f4150cf41f8b16efbfc25ea797f8687345d788f",
+  "before_adapter_fingerprint": "df47f150a35f91a02c8e420bb08a7c409eeafbff26ff7208d9bd4961b3b06935",
+  "gpu": "NVIDIA GeForce RTX 4090"
+}

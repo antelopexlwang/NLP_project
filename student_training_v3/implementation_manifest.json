@@ -1,0 +1,15 @@
+{
+  "protocol_sha256": "868b6aa52eaa262418b3b26c734c5e7260b980839d4a53909b46688f6e8c4036",
+  "inputs_sha256": "fc70c88a24885e3c33e838bf23f6763ee9bb6dbc6723710bac8976d94410e886",
+  "holdout_quality_sha256": "45b2b2362695eabddc5266ad6ef313ac243330e63608145f7eb01607ce6b84e7",
+  "files_sha256": {
+    "student_critique.py": "fba65fcc98c69fc55911efdf1dec8eca148093ee254c8fbf1ed6ccaf55870350",
+    "test_student_critique.py": "dc20f36fab363f614f8b090b4c60b142071e1ff7fc155b549f1a73608205faae",
+    "student_train.py": "3d88d6dd0b8f9e72785d9f79d7465181387c1fe29457591963d8306074250786",
+    "modeling_pilot.py": "0938736307be70ea2cfcb39e36465a3a7bbd8de787daf32555a0086c73bbdc89",
+    "student_setup.py": "decab68625614ee859860752852fb3428865dee061e29ed1a7b5316599d2e33d",
+    "requirements-student.txt": "ae2d62d416c79c696dfdc7d08c3d269376f0210509b0b3599159bbd2e93ca224"
+  },
+  "model_outputs_seen": false,
+  "training_performed": false
+}

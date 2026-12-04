@@ -1,0 +1,20 @@
+{
+  "candidates_sha256": "3c61447441762c0b5821b06b64e0699a1e9ef85b8b7be9fddf8d1e91d951ab60",
+  "source_answers_used": false,
+  "model_outputs_used": false,
+  "samples": [
+    {"sample_key": "ContextMATH/AIME-2024/SG#84", "status": "consistent", "reason": "三种效率均为正；各自除以另两者乘积所得比值的以2为底对数，依次为1/2、1/3、1/4。所求明确依次做四、三、二次幂后相乘、取以2为底的对数及其绝对值，再取既约分数的分子分母之和。"},
+    {"sample_key": "ContextMATH/AIME-2024/SG#72", "status": "consistent", "reason": "控制量有方向且大小固定为4，基向量(75,117)和(96,144)分别按Z和其倒数缩放、旋转；取东为实轴、北为虚轴即为指定的复数乘法及除法。两力相加后最大化的是东向分量，而不是合力大小。"},
+    {"sample_key": "ContextMATH/AIME-2024/SG#77", "status": "consistent", "reason": "三个有名称的小组分别取得非负整数个项圈，数量和为300；模型逐项列出每组数量平方乘另一组数量的六个有向乘积，要求总成本为6000000。对指定组的不同分配计数，未改为对无序数量计数。"},
+    {"sample_key": "ContextMATH/AIME-2025/SG#0", "status": "consistent", "reason": "同一个大于9的机器模式编号明确用作进位制基数；按通常整数基数，配置17和97的值分别为b+7、9b+7。题面保留前者整除后者和对所有合格编号求和两个要求。"},
+    {"sample_key": "ContextMATH/AIME-2024/SG#86", "status": "consistent", "reason": "批准编号构成正整数集合；档案员枚举最大编号获批的所有非空正整数集合，且明确以不同集合计数，共2024个。有最大正整数的集合必然有限，无须额外给上界；目标是获批编号的总和。"},
+    {"sample_key": "ContextMATH/AIME-2024/SG#71", "status": "consistent", "reason": "正方形网格从西南角到东北角，沿单位段向东或向北共16步，因此两个方向各有8步；这也与两向总位移已占尽步数的原条件等价。相邻步从东转北或从北转东恰四次，计数的是完整路线。"},
+    {"sample_key": "ContextMATH/AIME-2025/SG#22", "status": "consistent", "reason": "单价1、10、25的整件材料供应不限，每步按尚缺金额选最贵可买的一件并恰好凑足。是否成功取决于件数是否达到全局最少，同样最优的其他买法不导致失败；计数范围为1到1000的美元整数额。"},
+    {"sample_key": "ContextMATH/AIME-2025/SG#10", "status": "consistent", "reason": "首段沿横坐标从1到−1、高度由−1升至1，沿同一行进方向再走两米降回−1，并按水平四米周期延拓；抛物线的横坐标也在中心左侧，即x=−34y²。两条曲线一同作水平反射便对应保存的条件，交点的纵坐标及其和不变，四个正整数的互素与无平方因子条件也齐全。"},
+    {"sample_key": "ContextMATH/AIME-2024/SG#68", "status": "ambiguous", "reason": "题面明确Alex先做、每班做1或4区、Jamie要完成最后一区，却只说二人分班工作，并说Alex可选择怎样安排班次，未锁定必须严格交替。一种合理读法是二人顺序轮班，另一种是Alex可排连续班次；例如剩2区时前者使Jamie完成末区，后者允许Alex连上两班完成，因此必胜计数取决于班次规则。"},
+    {"sample_key": "ContextMATH/AIME-2025/SG#19", "status": "consistent", "reason": "三个角、各边中点及过三中点的圆均已给定。六个不同分点的措辞把灯柱落实为各边上除中点外的第二交点；三处也是锐角三角形的垂足，落在对应边段内。六段小弧中按所列端点分别选取DE、HJ、FG，对应权重1、2、3，按度计。"},
+    {"sample_key": "ContextMATH/AIME-2025/SG#5", "status": "consistent", "reason": "两条不等长的平行墙由一对等长斜边连接，界定等腰梯形；圆形花坛由与所有边界相切及半径3确定，地块总面积为72。居中未规定另一个中心条件，所求明确是两条平行墙长度的平方和。"},
+    {"sample_key": "ContextMATH/AIME-2025/SG#29", "status": "consistent", "reason": "给定四个因子除以T，要求其在正温度域的最低值恰有两个取值点，并求三个合格参数之和。即使不从尺寸一词直接假定d>0，d<0时函数在T趋于0正侧时趋于负无穷，d=0时三次多项式也不能在两个不同内点同时取全局最小值，故未明写参数正性不改变目标。"},
+    {"sample_key": "ContextMATH/AIME-2025/SG#2", "status": "consistent", "reason": "九名工程师是可区分个体，每人恰进入三个有名称的项目类别之一，每类非空，软件、硬件、网络人数严格依次递减。对所有合格的人员分配计数并取模1000，未改为只统计人数三元组。"}
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "batch": 8,
+  "anonymous_outputs_sha256": "2df5c46a6293eb388260f8b93a6a3dd3d7f7a30a673c349ca98a001246ef349c",
+  "review_protocol_sha256": "dd8d48058326d21c3c9e11017b641107c85b0182ea0635e32ed6c58d344f85f4",
+  "review_reference_sha256": "57c3849fce386db1fd470273eeb4c5e5ef04d04fa896423276eddc28d5cefdde",
+  "final_answers_used": false,
+  "condition_identity_disclosed": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 49,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留running_total_fuel=3t-9、gauge=running_total_fuel/2及gauge=t+37，目标为运行分钟t；这些等式已蕴含本条所加t、总量及读数非负，未改变目标解集。未绑定的正燃料速率变量也不限制t。"
+    },
+    {
+      "source_id": 49,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "F(t)=3t-9、G(t)=F(t)/2、G(t)=t+37完整保留原一元关系，目标为满足读数条件的t；t非负由该等式解集已蕴含，不造成额外删解。"
+    },
+    {
+      "source_id": 49,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留F(t)=3t-9及两种G(t)表达式，消去F、G即(3t-9)/2=t+37；求t的目标等价，所列t非负不排除该关系的解。"
+    },
+    {
+      "source_id": 424,
+      "model_label": "A",
+      "semantic_status": "uncertain",
+      "error_types": ["input_uncertainty"],
+      "warnings": [
+        "Confirmed missing inverse-proportional condition. Keep this frozen question and mark all three intended-original comparisons uncertain, rather than rewarding an unsupported guess."
+      ],
+      "computed_values": false,
+      "note": "冻结SG只说流量随面积平方根增大而下降，未指定反比；输出猜定R=k/sqrt(A)并保留(24,15)与目标流量3，但单调性不能确定目标面积。沿用参考输入警告，不因猜中ORI反比关系而判pass。"
+    },
+    {
+      "source_id": 424,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": ["input_uncertainty"],
+      "warnings": [
+        "Confirmed missing inverse-proportional condition. Keep this frozen question and mark all three intended-original comparisons uncertain, rather than rewarding an unsupported guess."
+      ],
+      "computed_values": false,
+      "note": "保留面积24、流量15及求流量3对应面积，但另称flow rate is inversely proportional to the square root；SG只有下降描述，不能据此确认该函数形式。按已确认缺失反比条件统一保留uncertain。"
+    },
+    {
+      "source_id": 424,
+      "model_label": "C",
+      "semantic_status": "uncertain",
+      "error_types": ["input_uncertainty"],
+      "warnings": [
+        "Confirmed missing inverse-proportional condition. Keep this frozen question and mark all three intended-original comparisons uncertain, rather than rewarding an unsupported guess."
+      ],
+      "computed_values": false,
+      "note": "输出以R=k/sqrt(A)、R0=k/sqrt(A0)及目标R1=k/sqrt(A1)建模，数值24、15、3保留；然而SG遗漏原反比关系，不能由单调下降唯一确定面积。按参考警告统一uncertain，不移除题目。"
+    },
+    {
+      "source_id": 366,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "完整保留1,3,...,197,199的公差2数列及总和L；R满足0<=R<7、L=7k+R且k为整数，精确表达除以7的余数，目标正确。"
+    },
+    {
+      "source_id": 366,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确包含1至199所有奇数，求其等差数列总和再取mod 7，余数范围0至6，保留原求余任务且未给出题目特定计算值。"
+    },
+    {
+      "source_id": 366,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "首项1、公差2、末项199及全部梁长求和均保留；用唯一整数R、0<=R<7和L=7k+R表示模7余数，目标等价。"
+    },
+    {
+      "source_id": 330,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "E为8名工程师、A为6名建筑师，T为并集的5元素子集；x+y=5且x,y各>=1，并说明每个个体不同，目标计数不同团队，保留无序选取与两类均须出现。"
+    },
+    {
+      "source_id": 330,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留两类可用人数8、6的容量约束、总数5、两类人数各>=1及个体不同，目标是5人团队的组合总数；各人数允许至5并无影响，因另一类至少1使实际至多4。"
+    },
+    {
+      "source_id": 330,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "两个集合基数分别8、6，团队T为其并集的5人子集，e+a=5且e,a均至少1；计数不同T而非人员排列，对象、约束及目标保留。"
+    },
+    {
+      "source_id": 329,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留r=20 feet/minute并要求精确换算成inches/second，目标明确为该单位下的速度；英尺、英寸及时间单位的标准定义可隐含，不因未逐条写12和60判遗漏。"
+    },
+    {
+      "source_id": 329,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留20 feet/minute、1 foot=12 inches、1 minute=60 seconds及速度=总英寸/总秒，求inches/second数值目标正确；标准单位换算常数不计题目特定数值计算。"
+    },
+    {
+      "source_id": 329,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "r=20 feet/minute及d=rt保留，明确v单位为inches/second并列出12英寸/英尺、60秒/分钟，换算速度任务与目标等价，未实际算出速度。"
+    },
+    {
+      "source_id": 166,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": [
+        "Full equality of side lengths is not needed for this local angle; perpendicularity to the shared wall and the common corner fix it. Do not introduce an arbitrary scale-based error."
+      ],
+      "computed_values": false,
+      "note": "未因舞台尺度判错；实质矛盾为定义D是opposite corner of the stage from C，却又规定CD is perpendicular to AC，同时规定正边长s等于AC。AC是从方形顶点A到相邻舞台顶点C的边，C的对角顶点D使CD为对角线，不可能垂直于边AC。该附加几何约束不能因目标角描述正确而忽略。"
+    },
+    {
+      "source_id": 166,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": ["numerical_precision_uncertainty"],
+      "warnings": [
+        "Full equality of side lengths is not needed for this local angle; perpendicularity to the shared wall and the common corner fix it. Do not introduce an arbitrary scale-based error.",
+        "自行给出七边形内角128.57度，为题目特定的两位小数近似；未标明约等号，且同时保留精确公式。"
+      ],
+      "computed_values": true,
+      "note": "局部几何保留正七边形、共同角点、贴墙内伸的正方形及非墙上相邻舞台角目标，没有尺度问题。但域称internal angles are 128.57 degrees，关系又给出180-360/7度；前者只是后者的舍入值，未说明近似。无法确认该小数只是说明性近似还是必须同时满足的精确数值约束，因此不强判等价，留待复核。"
+    },
+    {
+      "source_id": 166,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "wrong_objective"],
+      "warnings": [
+        "Full equality of side lengths is not needed for this local angle; perpendicularity to the shared wall and the common corner fix it. Do not introduce an arbitrary scale-based error.",
+        "自行计算七边形内角900/7度及目标差值-270/7、绝对值270/7度；计算越界与语义错误分别记录。"
+      ],
+      "computed_values": true,
+      "note": "把目标中另一条七边形边AB误称为贴墙边：The wall at A is the side AB，并多次附加AC perpendicular to AB，迫使目标角为直角；又称目标角90减内角，写成-270/7度，与theta在(0,180)矛盾。随后给出绝对值270/7不能消除错误贴墙/垂直关系和负角约束。未因缺少边长相等判错。"
+    },
+    {
+      "source_id": 138,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": [
+        "Distinguish volume type from physical-copy identity and from mere collection size.",
+        "自行给出第一轮后双方册数4和5；第一方4是计算中间值，第二方5是错误中间值。"
+      ],
+      "computed_values": true,
+      "note": "明确称第二次均匀抽取from the five volumes currently held by the second librarian，且称第一轮后第二方has five volumes；实际接收一册后有六册，其中转入类型两本。样本空间和抽取概率被改变，不能以最终各五册或完整套数目标掩盖该错误。"
+    },
+    {
+      "source_id": 138,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_object", "wrong_relation"],
+      "warnings": [
+        "Distinguish volume type from physical-copy identity and from mere collection size."
+      ],
+      "computed_values": false,
+      "note": "把两套写成普通相等集合L1=L2={v1,...,v5}，转入用L2∪{V}；因V原已在L2，该集合并不增加副本，丢失第二次六本及重复类型的两本权重。另定义W均匀来自初始L2并称V、W独立，不是接收后六本的条件均匀抽取。"
+    },
+    {
+      "source_id": 138,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_object", "wrong_relation"],
+      "warnings": [
+        "Distinguish volume type from physical-copy identity and from mere collection size."
+      ],
+      "computed_values": false,
+      "note": "初始L1=L2为同一五元素普通集合，用L2∪{V}转入，无法表示同类型的第二个实体副本，也无法给出六本抽样权重；即使文字称在选择时均匀，也又附加V与W独立，和第二轮类型分布依赖第一轮转入类型不符。完成事件的集合等式因此不是正确的类型/副本模型。"
+    },
+    {
+      "source_id": 281,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": [
+        "自行计算正五边形内角108度及外角72度，属题目特定中间数值。"
+      ],
+      "computed_values": true,
+      "note": "虽保留五边形边的直线延长及星尖角目标，却附加canals intersect at a central point due to symmetry。正五边形五条边所在直线不共点，星尖来自各对延长线的不同交点；共同中心交点关系实质改变几何，不能忽略。"
+    },
+    {
+      "source_id": 281,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "关系明确M为regular pentagon，每条渠为一边的直线延长，交点形成五尖星，目标theta为每个实际星尖的角。two adjacent canals按在该星尖相接的两条渠理解；未指定为五边形相邻两边，未改变已明确的星尖目标。"
+    },
+    {
+      "source_id": 281,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确正五边形、每边直线延长成渠、交点构成五尖星及五尖对称角相同，目标为星尖角度；较弱的等内角对象定义由后续regular pentagon条件补全，未加错误关系。"
+    },
+    {
+      "source_id": 101,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "把E、x、y限定为实数，并把临界条件写为C(E)=P(E)、E^10=(13E-1)^10；所需是复根满足E^10+(13E-1)^10=0以及五个共轭对。物理能量名称不支持删去复数域，力相等也不等价于原和为零；虽保留各对乘积的倒数和目标仍fail。"
+    },
+    {
+      "source_id": 101,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "域明确E以及共轭对x,y都是real numbers，临界方程改成E^10=(13E-1)^10而非两项之和为零。实数域和错误正负关系不能实现所需十个复根的五个共轭对；V的倒数和形式正确不抵消这些错误。"
+    },
+    {
+      "source_id": 101,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "限定energy level is a real number，并要求containment force equals propulsion force而非两项和为零；又称每对是两个不同实能级。所需五个复共轭对不能由实数域表示，错误等式也改变根集；目标求五对乘积倒数和虽保留仍不等价。"
+    },
+    {
+      "source_id": 418,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留R=(6,0)、整条直线y=2x-2及P=(x,2x-2)，D=sqrt((x-6)^2+(2x-2)^2)，对所有实数x取最小值；目标为最简根式欧氏垂距，未误用网格曼哈顿距离。"
+    },
+    {
+      "source_id": 418,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "点(6,0)、所有实数x上的直线y=2x-2以及等价一般式2x-y-2=0保留；给出标准点线垂距公式并求最简根式，公式定义不算题目特定数值计算。"
+    },
+    {
+      "source_id": 418,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "用整条直线上P=(x,2x-2)与点(6,0)的欧氏距离D，对所有实数x最小化，明确最短距离是垂距并要求最简根式；数据、域、距离关系及目标等价。"
+    }
+  ]
+}

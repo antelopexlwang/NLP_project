@@ -1,0 +1,24 @@
+{
+  "protocol_sha256": "592fb0fee22fb18079282239f8d7cb385257b9e515211fedfc6dd08bb0554007",
+  "heldout_sha256": "04f5e3311668dddad3db5e5f04d36eadca82a3a1ed07ffc7090a5f6963413a5a",
+  "reference_sha256": "cf22266a248382d443c3e8f0224f101c9c9df5be19b965b5b63521d967efbf2d",
+  "source_quality_protocol_sha256": "b6ede0a86301efda56700808d2a2645ab0634e245f1616e5472572770f60eea7",
+  "semantic_review_protocol_sha256": "2e076b36af114bc66d466255f2a87e6cce83cb2da0e5e835526c46997883b5f5",
+  "source_independence_review_sha256": "820d180051104e58765b615a367af7ff738613f5d2a6c580a1de3ea231c550ca",
+  "files_sha256": {
+    "matched_primary.py": "d63352830bbfb4dfccad85defa18c13a955e2c28e6bd7fb1dbd3fa53c4332e02",
+    "test_matched_primary.py": "245775a137c9ee20da5ca24015b01dd99a2bf4e328e18b70a544126ba9f9708f",
+    "student_light_audit.py": "f7259cee1b68944e3b8734bbe0fc49b82651462991ca9d582486ef2e5a34eb93",
+    "test_student_light_audit.py": "251664c093e04ba07f7bb5e14414e58196949149dbfc56676c154964a1baa3a2",
+    "student_audit.py": "0150eed24a53898b3285f042333615c8a86ac482ad55fe8a5534d94248ebb853",
+    "test_student_audit.py": "e87a4f37a2a074b6b05bd2f808759e1e55a22b8254e825f37a0b3b5fc5841262",
+    "student_critique.py": "fba65fcc98c69fc55911efdf1dec8eca148093ee254c8fbf1ed6ccaf55870350",
+    "test_student_critique.py": "dc20f36fab363f614f8b090b4c60b142071e1ff7fc155b549f1a73608205faae",
+    "student_train.py": "3d88d6dd0b8f9e72785d9f79d7465181387c1fe29457591963d8306074250786",
+    "modeling_pilot.py": "0938736307be70ea2cfcb39e36465a3a7bbd8de787daf32555a0086c73bbdc89",
+    "student_setup.py": "decab68625614ee859860752852fb3428865dee061e29ed1a7b5316599d2e33d",
+    "requirements-student.txt": "ae2d62d416c79c696dfdc7d08c3d269376f0210509b0b3599159bbd2e93ca224"
+  },
+  "training_performed": false,
+  "test_outputs_seen": false
+}

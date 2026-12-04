@@ -1,0 +1,8 @@
+{
+  "samples": 44,
+  "raw_sha256": "e968f6f75255748fc155e51549a88fe0e7b1ee270e3f9eb9d3a9f427632f063a",
+  "teacher_audit_eligible": 4,
+  "schema_valid": 44,
+  "truncated": 0,
+  "training_performed": false
+}

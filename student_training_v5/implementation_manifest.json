@@ -1,0 +1,17 @@
+{
+  "protocol_sha256": "0640f6f736f17ec1c571f9b75a1dbbab634891a5b72ea11230ac47339f33259c",
+  "files_sha256": {
+    "student_light_audit.py": "f7259cee1b68944e3b8734bbe0fc49b82651462991ca9d582486ef2e5a34eb93",
+    "test_student_light_audit.py": "251664c093e04ba07f7bb5e14414e58196949149dbfc56676c154964a1baa3a2",
+    "student_audit.py": "0150eed24a53898b3285f042333615c8a86ac482ad55fe8a5534d94248ebb853",
+    "test_student_audit.py": "e87a4f37a2a074b6b05bd2f808759e1e55a22b8254e825f37a0b3b5fc5841262",
+    "student_critique.py": "fba65fcc98c69fc55911efdf1dec8eca148093ee254c8fbf1ed6ccaf55870350",
+    "test_student_critique.py": "dc20f36fab363f614f8b090b4c60b142071e1ff7fc155b549f1a73608205faae",
+    "student_train.py": "3d88d6dd0b8f9e72785d9f79d7465181387c1fe29457591963d8306074250786",
+    "modeling_pilot.py": "0938736307be70ea2cfcb39e36465a3a7bbd8de787daf32555a0086c73bbdc89",
+    "student_setup.py": "decab68625614ee859860752852fb3428865dee061e29ed1a7b5316599d2e33d",
+    "requirements-student.txt": "ae2d62d416c79c696dfdc7d08c3d269376f0210509b0b3599159bbd2e93ca224"
+  },
+  "quality_review_protocol_sha256": "e07b825b80f8a3fd6c609afa53337db3c9eb656082cbe6347a324c1045447610",
+  "format_replay_sha256": "117f1103bd09ffc80e07573f75272c562e436bc366fbeac6833ef8b0cca9e030"
+}

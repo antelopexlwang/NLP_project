@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "anonymous_outputs_sha256": "d3bbdba3848b60df76540ca58d3de3b63e2db9cd158a2109b3a796a9b53ac85e",
+  "condition_labels_seen": false,
+  "source_answers_used": false,
+  "initial_reviews_preserved": true,
+  "decision_rule": "Retain the frozen source status. A harmless restriction on nuisance variables can pass only when the requested target projection is provably unchanged. A missing sampling law or a contradictory transformation cannot be excused by an accidentally correct answer. Record rounded or unstated-convention cases for sensitivity analysis.",
+  "samples": [
+    {"item":"Q15","label":"B","previous_status":"fail","status":"fail","error_types":["omission"],"reason":"保留初判：重掷三骰的结果集合不指定权重；终稿未写标准骰、公平独立或等可能有序三元组。若三骰各自均匀但总重掷出相同点数，‘五同或3+2’必发生；独立重掷允许三枚各异且不成牌，因此只给点数域不能决定概率。事件文字本身未要求两组点数不同，不能仅据此判它排除五同。若采用‘重掷骰子’默认公平且独立的宽口径，允许改判通过作敏感性分析。"},
+    {"item":"Q17","label":"B","previous_status":"fail","status":"pass","error_types":[],"reason":"改判：原题只问固定5次与4次乘法更新后的单个值。任意同刻雨雪可按任意顺序串行化，两次乘法交换且各计一次；反向，非重叠历程也是原题允许的。限制事件不重叠是不必要的表述，但所求终值投影完全一致，并非只碰巧算得同值。"},
+    {"item":"Q17","label":"C","previous_status":"fail","status":"pass","error_types":[],"reason":"改判：与B同用已知初值、固定次数和正确乘数。对任何雨雪同时发生的历程，把同刻两次更新先后施加，乘积不变；所有允许的最终值都保留。不将无关的时序缩限误计为目标建模错误。"},
+    {"item":"Q18","label":"A","previous_status":"fail","status":"fail","error_types":["operation"],"reason":"保留初判：0到6度不是七个珠位的循环位移。非零整数位移对应360k/7度，k在1到6之间；限定成0到6度会漏掉所有非恒等的正确旋转，改写了等价关系。"},
+    {"item":"Q18","label":"B","previous_status":"pass","status":"pass","error_types":[],"reason":"保留初判：明确七珠位、七个旋转、反射和D7轨道，按这些精确定义读51.4度为相邻珠位转角的四舍五入说明，不以它另建旋转域。该近似值计为额外计算，不作为正确证据；若把括号中的步长视作独立的精确约束，则应改判失败或不确定，另作敏感性分析。"}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "anonymous_outputs_sha256": "d3bbdba3848b60df76540ca58d3de3b63e2db9cd158a2109b3a796a9b53ac85e",
+  "condition_labels_seen": false,
+  "source_answers_used": false,
+  "samples": [
+    {"item":"Q08","label":"A","status":"pass","reason":"两笔美元各占总额一半，分别除以美元单价，再取欧币单位数减英币单位数并四舍五入。","error_types":[],"unsolicited_computation":true},
+    {"item":"Q08","label":"B","status":"fail","reason":"汇率是每个外币单位的美元价格，应用美元金额除以价格；输出却用乘法。","error_types":["operation"],"unsolicited_computation":true},
+    {"item":"Q08","label":"C","status":"pass","reason":"固定两笔美元金额为150等价于平分300；各除以美元单价，再按欧币数量减英币数量取整。","error_types":[],"unsolicited_computation":true},
+    {"item":"Q09","label":"A","status":"uncertain","reason":"冻结源审为不匹配：题面只说成本取决于用量，未给定固定单位成本，两个样例不足以决定第三个。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q09","label":"B","status":"uncertain","reason":"冻结源审为不匹配：题面未给定表面积和体积的线性计价规律，两个样例不足以决定第三个。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q09","label":"C","status":"uncertain","reason":"冻结源审为不匹配：题面未给定表面积和体积的线性计价规律，两个样例不足以决定第三个。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q10","label":"A","status":"uncertain","reason":"冻结源审判定有歧义：各状态所关联的数值未给出；另将复数平方写成了模平方。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q10","label":"B","status":"uncertain","reason":"冻结源审判定有歧义：分母中各状态的关联数值没有定义，状态名称不能唯一确定这些数值。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q10","label":"C","status":"uncertain","reason":"冻结源审判定有歧义：各状态所关联的数值未给出；另将输出信号系数2010误写为2100。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q11","label":"A","status":"uncertain","reason":"冻结源审为不匹配：三个处理周期未定义响应运算，仅凭三项的描述无法确定各整数贡献。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q11","label":"B","status":"uncertain","reason":"冻结源审为不匹配：题面未规定三次处理如何生成响应，整数贡献无法确定。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q11","label":"C","status":"uncertain","reason":"冻结源审为不匹配：根式线性组合的形式只说明系数类型，不提供决定系数的响应值或运算。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q12","label":"A","status":"uncertain","reason":"冻结源审判定有歧义：各人三种点单的边际等可能不保证四人独立，因而不能确定目标事件概率。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q12","label":"B","status":"uncertain","reason":"冻结源审判定有歧义：各人三种点单的边际等可能不保证四人独立，因而不能确定目标事件概率。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q12","label":"C","status":"uncertain","reason":"冻结源审判定有歧义：各人三种点单的边际等可能不保证四人独立，因而不能确定目标事件概率。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q13","label":"A","status":"pass","reason":"分别建模为1至20的整数骰点，计数相互整除的有序点对，恰是两人都赢的条件。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q13","label":"B","status":"pass","reason":"两个骰点域均为1至20的整数；对变量对(m,j)计数，且明确同时要求两个整除方向。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q13","label":"C","status":"pass","reason":"两人的胜负条件方向正确；在正整数域中，将相互整除等价化为骰点相等后计数。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q14","label":"A","status":"pass","reason":"在非负实数时间域内保留给定二次式，求最小高度后取最接近的整英尺。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q14","label":"B","status":"pass","reason":"二次式系数和非负时间域正确，目标是最小高度并按英尺取整。","error_types":[],"unsolicited_computation":false},
+    {"item":"Q14","label":"C","status":"pass","reason":"正确使用给定二次式求顶点的高度并取整；即按全实域理解，顶点也处于非负时间内，最小值不变。","error_types":[],"unsolicited_computation":false}
+  ]
+}

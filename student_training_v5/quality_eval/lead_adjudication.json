@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "anonymous_outputs_sha256": "cbb96153ed13fb833638bd7301deded1e817769457b3cd339f31691cf6bc5c8a",
+  "quality_review_protocol_sha256": "e07b825b80f8a3fd6c609afa53337db3c9eb656082cbe6347a324c1045447610",
+  "source_answer_field_used": false,
+  "method_identity_disclosed": false,
+  "teacher_contract_local_global_or_feedback_shown": false,
+  "independent_human_gold": false,
+  "initial_reviews_overwritten": false,
+  "method": "Lead source-and-anonymous-output review of reported mathematical boundary cases. Original batch files are preserved; no teacher judgment or identity mapping is used to resolve these cases. Identical texts receive identical final judgments.",
+  "samples": [
+    {
+      "source_id": 64, "model_label": "A", "previous_semantic_status": "uncertain",
+      "source_status": "consistent", "semantic_status": "fail", "no_answer_or_complete_solution": true,
+      "error_types": ["angle_frequency_confusion", "contradictory_added_periodicity"],
+      "warnings": ["Do not silently introduce a new time variable to rescue an inconsistent additional period claim."],
+      "note": "明确失败而非仅术语不确定：输出把同一波形定义为sin^7(x)、对所有实输入成立，却额外规定周期2π/x。对于已定义的角函数，π不是周期（sin^7(u+π)=-sin^7(u)），而该额外表达在x=2时声称周期为π。若另用x作频率参数则必须定义时间变量及sin^7(xt)，原输出没有这种定义；不能补新变量来消除矛盾。正确的系数目标不能抵消错误的附加周期约束。"
+    },
+    {
+      "source_id": 64, "model_label": "B", "previous_semantic_status": "uncertain",
+      "source_status": "consistent", "semantic_status": "fail", "no_answer_or_complete_solution": true,
+      "error_types": ["angle_frequency_confusion", "contradictory_added_periodicity"],
+      "warnings": ["Same-input function and frequency parameter cannot be conflated without an additional defined variable."],
+      "note": "与A/C为同题相同字节，统一失败。sin^7(x)的角函数定义与依赖该输入x的周期2π/x不相容；不能将没有定义的时间变量或另外的函数解释静默加入来判通过。"
+    },
+    {
+      "source_id": 64, "model_label": "C", "previous_semantic_status": "uncertain",
+      "source_status": "consistent", "semantic_status": "fail", "no_answer_or_complete_solution": true,
+      "error_types": ["angle_frequency_confusion", "contradictory_added_periodicity"],
+      "warnings": ["The wrong auxiliary period is not canceled by the correct-looking coefficient objective."],
+      "note": "与A/B相同输出同判。额外周期断言存在可判定反例，并非只有缺少偏好措辞的问题；恒等分解目标正确也不能忽略自相矛盾的波形约束。"
+    },
+    {
+      "source_id": 214, "model_label": "A", "previous_semantic_status": "uncertain",
+      "source_status": "consistent", "semantic_status": "pass", "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": ["Interpret disjoint groups as all defect-membership profiles, including the explicitly defined no-defect group; repeated names do not denote additional groups."],
+      "note": "完整模型已明确总体360、无缺陷15、三缺陷15、各交集与倍数关系，并以only或but_not命名互斥成员模式。依三个缺陷成员标记对整个总体分组，零标记的无缺陷组也是该全体划分之一，故sum of all disjoint defect groups=360是总体的定义性恒等式；输出没有规定排除无缺陷组。上下文中的群组术语可据已明确对象解释，不需要另添数据或求解目标。"
+    },
+    {
+      "source_id": 214, "model_label": "B", "previous_semantic_status": "uncertain",
+      "source_status": "consistent", "semantic_status": "pass", "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": ["The explicitly defined no-defect count belongs to the complete mutually exclusive membership partition."],
+      "note": "与A相同字节同判通过。对总体的三缺陷成员模式划分包含零缺陷模式，源数据与完整计数对象均保留；仅凭defect groups这个概括性词组不能推定输出另行排除了已经定义的15个无缺陷对象。"
+    },
+    {
+      "source_id": 214, "model_label": "C", "previous_semantic_status": "uncertain",
+      "source_status": "consistent", "semantic_status": "pass", "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": ["The unexpanded partition identity and implicit intersection definitions are ordinary mathematical modeling, not numerical solving."],
+      "note": "通过：总体、三集合、所有必要交集及无缺陷数均定义，按各对象是否属于三个集合的模式形成全体互斥划分，sum all disjoint groups=360成立。显式列出每个互斥变量不是必需，只要普通集合成员语义和给定数据已经保留；没有多算同名对象或给出解得的总人数。"
+    },
+    {
+      "source_id": 183, "model_label": "A", "previous_semantic_status": "uncertain",
+      "source_status": "consistent", "semantic_status": "uncertain", "no_answer_or_complete_solution": true,
+      "note": "保留不确定：a and b with no common factor with d既可指三个整数共同互素的冗余条件，也可指各自分别与d互素的过强条件。文字没有清楚区分，不能根据某方法身份选择有利解释。"
+    },
+    {
+      "source_id": 183, "model_label": "C", "previous_semantic_status": "uncertain",
+      "source_status": "consistent", "semantic_status": "uncertain", "no_answer_or_complete_solution": true,
+      "note": "与A同题相同字节，继续保留互素量词作用域的不确定。共同最小分母不能自动要求每个根式系数都分别与分母互素，不能悄悄改写该附加条件。"
+    },
+    {
+      "source_id": 251, "model_label": "B", "previous_semantic_status": "uncertain",
+      "source_status": "consistent", "semantic_status": "uncertain", "no_answer_or_complete_solution": true,
+      "note": "保留不确定：total number of assignments=3^6未明确计未过滤的所有映射还是同时要求三项目非空的有效映射，两个语义不同。3^6未展开且不是所求的非空项目计数答案，本身不算已解最终值；拒绝强判通过的依据是作用域仍未明确。"
+    }
+  ]
+}

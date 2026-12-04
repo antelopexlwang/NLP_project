@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "protocol_sha256": "868b6aa52eaa262418b3b26c734c5e7260b980839d4a53909b46688f6e8c4036",
+  "batch": 3,
+  "student_outputs_used": false,
+  "final_answers_used": false,
+  "samples": [
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#0",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 0,
+      "decision": "accept",
+      "reason": "SG明确将机器模式编号解释为进位制的基数，并保留编号大于9、该基数下的17整除97以及求全部合格编号之和。这里基数按通常整数进位制理解；机器及组件名称未增加数学限制。",
+      "required": [
+        "b为整数进位制基数且b>9。",
+        "17_b=b+7，97_b=9b+7，要求b+7整除9b+7。",
+        "对全部满足条件的b求和。"
+      ],
+      "target": "全部合格基数之和"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#1",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 1,
+      "decision": "accept",
+      "reason": "Alpha/Bravo/Charlie对应A/B/C，两边上标记的顺序及4、16、8和13、52、26六段长度全部保留。Mike是Delta关于Foxtrot的点反射，November是Golf关于Echo的点反射；给定四边形面积288及目标七边形的顶点顺序也完全对应。",
+      "required": [
+        "A,D,E,B依次共线且AD=4、DE=16、EB=8；A,F,G,C依次共线且AF=13、FG=52、GC=26。",
+        "M=2F-D，N=2E-G，四边形DEGF面积为288。",
+        "目标区域按A,F,N,B,C,E,M顺序构成七边形。"
+      ],
+      "target": "七边形AFNBCEM的面积"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#2",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 2,
+      "decision": "accept",
+      "reason": "SG将9名队员及三种口味一一改名为9名工程师及三类项目，保留每人恰选一类、每类至少一人和三类人数严格递减。工程师仍为可区分个体，任务仍统计全部分配数并取除以1000的余数。",
+      "required": [
+        "9个可区分个体各分配到三个有标签类别之一。",
+        "三类人数均为正整数且n_1>n_2>n_3，n_1+n_2+n_3=9。",
+        "N为满足约束的全部分配数，目标为N模1000。"
+      ],
+      "target": "合格分配数除以1000的余数"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#3",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 3,
+      "decision": "reject",
+      "reason": "SG保留坐标范围和12x²-xy-6y²=0，但把原题明确的整数坐标改为位置及网格上的标记点，没有定义整数格点或单位网格。仅称坐标网格和标记点不能确定x、y必须为整数，因而待计数的对象域未被保留。",
+      "required": [
+        "x,y均为整数，且-100≤x≤100、-100≤y≤100，包含边界。",
+        "12x²-xy-6y²=0。",
+        "统计满足条件的有序对(x,y)，不是任意实数位置。"
+      ],
+      "target": "满足方程的整数有序对数量"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#4",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 4,
+      "decision": "reject",
+      "reason": "原题要求用1至8各一次组成八位正整数并由22整除。SG说序列编号能被“a factor of 22”整除，即22的某个因子，不是被22整除；此外未明确序列编号就是按排列顺序拼出的十进制八位整数。这两处均不能保持原来的合格判据。",
+      "required": [
+        "候选数为十进制八位正整数，数字1至8各使用一次。",
+        "N仅统计被22整除的候选数。",
+        "目标是N与2025之差。"
+      ],
+      "target": "合格整数数量与2025之差"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#5",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 5,
+      "decision": "accept",
+      "reason": "SG的两条平行墙及连接它们的等长斜边给出等腰梯形，花坛圆与各边相切且半径3，地块面积72，两平行边长度不同，目标为这两边长度平方和。其居中表述未指定额外的重心或对角线条件，不额外施加限制，数学信息足够。",
+      "required": [
+        "图形为等腰梯形，平行边长为r、s且r≠s。",
+        "存在与四边均相切的内切圆，其半径为3，梯形面积为72。",
+        "目标为r²+s²。"
+      ],
+      "target": "两条平行边长度的平方和"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#6",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 6,
+      "decision": "reject",
+      "reason": "SG保留12个有序标签的随机配对和每对内部小标签在前，但对六个模块只说沿用“same size-order rule”，没有规定按两元组的字典序排序，也没有给出模块大小由哪一个组件决定。原题的六个双字母词按字母顺序排列明确以首字母为第一排序键；SG不能自足确定哪个模块是最后一个。",
+      "required": [
+        "A至L共12个不同标签随机分成六个无重叠的二元组，每对内部按标签递增排列。",
+        "六个二元组按字典序排列，即先比较每对的较小标签，必要时再比较较大标签。",
+        "取最后一对含G的概率m/n，m、n为互素正整数。"
+      ],
+      "target": "既约概率的分子与分母之和"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#7",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 7,
+      "decision": "reject",
+      "reason": "原题两距离基点对应复平面坐标(k+4,0)与(k,3)，且k为实数。SG将学校写在第4条Street和未知Avenue k，通常对应(k,4)而非(k+4,0)；图书馆又同时写在第3条Avenue和同一未知Avenue k，没有自洽地给出(k,3)。也未说明k可取任意实数及街道单位与距离单位的对应，不能复原原系统。",
+      "required": [
+        "k∈R，z∈C，|z-(25+20i)|=5。",
+        "|z-(k+4)|=|z-(k+3i)|，两基点坐标分别为(k+4,0)及(k,3)。",
+        "筛选恰有一个复数解z的k，将全部这些k之和写为既约正分数m/n。"
+      ],
+      "target": "合格k之和的既约分子与分母之和"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#8",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 8,
+      "decision": "uncertain",
+      "reason": "SG保留高度为横向位移平方减4、逆时针旋转60°、右侧且地面以下的唯一交点，以及(a-√b)/c和a、c互素。横向中央支柱可以确定x=0，但旋转“around the central support pillar”没有明确支柱所对应旋转点的高度；若指地面上的(0,0)则对应原题，若指支柱的其他点则不同。不能仅凭物理名称确认旋转中心确为原点，保留冻结题并记uncertain。",
+      "required": [
+        "原曲线为全实数定义的抛物线y=x²-4，旋转中心必须是(0,0)，逆时针角为60°。",
+        "取原曲线及旋转像的唯一交点中满足x>0、y<0者。",
+        "该交点y坐标为(a-√b)/c，a、b、c为正整数且gcd(a,c)=1。"
+      ],
+      "target": "指定y坐标表达式的a+b+c"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#9",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 9,
+      "decision": "accept",
+      "reason": "SG将固定的3行各9个位置及三块3×3区块改名为三条装配线和区块，每行、每块各含全部9种机器的条件对应原题，不需要示例填数才能定义填法。目标仍为计数的质因数与相应指数之乘积的总和；不再声称恰有四种质因数不会改变唯一质因数分解下的该目标。",
+      "required": [
+        "固定3×9位置使用9个有标签类别，每个位置放一个类别。",
+        "每行及三块并列的3×3区块均恰含全部9个类别各一次。",
+        "若合格填法数N=∏p_j^{e_j}，各p_j为不同质数，则目标为Σp_j e_j。"
+      ],
+      "target": "填法数各质因数乘其指数的总和"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#10",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 10,
+      "decision": "accept",
+      "reason": "SG的第一段沿x从1向-1移动而y从-1升至1，其后继续左行两米下降，周期4，给出的折线是原f的水平镜像g(x)=f(-x)。SG也明确将抛物线横向位置放在中心左侧，故为x=-34y²。两处同时作x↦-x的反射，与原曲线及x=34y²的交点一一对应并保持y坐标；y总和及正整数、三数共同互素、根号内无平方因子的目标条件全部保留。",
+      "required": [
+        "原f(x)=x（-1≤x<1）、f(x)=2-x（1≤x<3），对全体实数满足f(x+4)=f(x)。",
+        "原抛物线x=34y²；SG对应g(x)=f(-x)和x=-34y²，经(x,y)↦(-x,y)与原交点一一对应。",
+        "所有交点的y坐标之和=(a+b√c)/d；a、b、c、d为正整数，gcd(a,b,d)=1，c无平方质因子。"
+      ],
+      "target": "交点y坐标总和表达式的a+b+c+d"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#11",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 11,
+      "decision": "accept",
+      "reason": "SG完整保留三维坐标和x+y+z=75的平面，以及按同样次序比较坐标减另外两个坐标之积的严格不等式。明确选择三个互不相连区域中唯一有界的有限面积区域，目标a√b及平方自由正整数条件也保留；建筑高度等物理名称不被额外解读为非负坐标约束。",
+      "required": [
+        "(x,y,z)为三维实坐标且x+y+z=75。",
+        "x-yz<y-zx<z-xy，取由此得到的三个区域中唯一有限面积区域。",
+        "该区域的平面面积=a√b，a、b为正整数且b无平方质因子。"
+      ],
+      "target": "有限区域面积表达式的a+b"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#12",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 12,
+      "decision": "reject",
+      "reason": "SG保留圆盘四等分、另加25条连接不同象限圆周点的线段及总计27条，但删去了原题端点随机选取的机制，改为园艺师仔细放置。没有概率分布却要求期望区域数，不同合法的确定放置或不同抽样机制都可能对应不同交叉结构；期望无法自足定义。",
+      "required": [
+        "圆盘先由两条过圆心的互相垂直直径分成四象限。",
+        "另画25条线段，每条通过随机选择位于不同象限的两个圆周点并连接而生成，必须保留原随机端点机制。",
+        "取全部27条线段分割圆盘所得区域数的期望。"
+      ],
+      "target": "分割区域数的期望"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#13",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 13,
+      "decision": "reject",
+      "reason": "SG保留五条连续边长14、7、24、13、26和第二、第五顶点处60°，但只称拉长的闭环及形状开放稳定，没有原题明确的凸五边形条件，因而允许原题排除的凹形或其他闭环。还增加三个表达式数字无共同因子的要求，而原题仅要求m、n为正整数和p无平方质因子，没有此互素限制。",
+      "required": [
+        "ABCDE为凸五边形，AB=14、BC=7、CD=24、DE=13、EA=26，∠B=∠E=60°。",
+        "X遍历整个平面，最小化AX+BX+CX+DX+EX。",
+        "最小值写成m+n√p，m、n为正整数且p无平方质因子，不额外要求三数互素。"
+      ],
+      "target": "最小距离和表达式的m+n+p"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#14",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 14,
+      "decision": "reject",
+      "reason": "SG保留正值不超过729、三个立方之和被2187整除以及计数模1000，但把原题明确的正整数改为组件的正输出值，没有整数校准条件。总立方和可整除某整数并不能推出各输出值为整数，计数对象域因此不等价。三个不同组件只表示有标签对象，不据此另加三个取值互不相同的限制。",
+      "required": [
+        "a、b、c为正整数，且各自不超过729=3^6。",
+        "a³+b³+c³为2187=3^7的整数倍。",
+        "N统计有序三元组，允许不同位置取相同整数，目标N模1000。"
+      ],
+      "target": "合格有序正整数三元组数除以1000的余数"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "batch": 7,
+  "anonymous_outputs_sha256": "2df5c46a6293eb388260f8b93a6a3dd3d7f7a30a673c349ca98a001246ef349c",
+  "review_protocol_sha256": "dd8d48058326d21c3c9e11017b641107c85b0182ea0635e32ed6c58d344f85f4",
+  "review_reference_sha256": "57c3849fce386db1fd470273eeb4c5e5ef04d04fa896423276eddc28d5cefdde",
+  "final_answers_used": false,
+  "condition_identity_disclosed": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 279,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留半径4的内圆盘、4至6的红环和6至7的蓝环，给出圆盘及圆环面积定义；目标仍为三个区域最大面积减最小面积的精确平方英寸值。"
+    },
+    {
+      "source_id": 279,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三个区域的面积公式及目标正确，但对象还包括total_target_area；域声称‘all areas ... within the interval (0, π×7²)’，关系却规定total_target_area=π×7²。严格上界把已定义的总面积排除，属于不能因区域目标正确而忽略的附加矛盾。"
+    },
+    {
+      "source_id": 279,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三个同心分区分别为半径4的圆盘、4至6及6至7的圆环，圆盘和环面积公式保留；仍求最大区域与最小区域的精确面积差。"
+    },
+    {
+      "source_id": 229,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_object", "wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "把‘all possible award assignments’集合A定义为P×R中的单个(画作,奖带)对，而完整分配应同时指定蓝、红两奖对应的不同画作；另称分配是从十幅画作到两条奖带的函数，却要求只有两幅画作获奖，作为全域函数与其余八幅不获奖相矛盾。最终计数目标正确不能消除这些对象和关系错误。"
+    },
+    {
+      "source_id": 229,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["award_assignment用单个(画作,奖带)对描述一次授奖，未直接定义完整的双奖分配集合；最终目标明确计数蓝、红两奖的完整不同分配。"],
+      "computed_values": false,
+      "note": "保留十幅互异画作、蓝红两种互异奖带、两奖授予不同画作及每画至多一奖；目标明确为把蓝和红同时分配给十幅中两幅不同画作的方式数，因此保留带奖别的有序分配。单次授奖的对记法未额外规定把该对集合当作完整答案集合。"
+    },
+    {
+      "source_id": 229,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_object", "wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确把所有完整授奖分配的集合A写为所有(p,r)∈P×R，混淆单次画作—奖带配对与蓝红两奖的完整分配；又把仅两幅获奖的部分分配描述为从全部十幅画作到两条奖带的函数。正确的最终计数文字不能抵消显式错误对象及函数关系。"
+    },
+    {
+      "source_id": 317,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三个互异实位置保留，逐项写出与题面一致的三个拉格朗日基式之和，各分母非零由互异性保证；目标为该和关于distance的多项式次数，未限制distance为非负。"
+    },
+    {
+      "source_id": 317,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": ["omitted_condition"],
+      "warnings": ["需复核‘The three control surface influences are defined as specified’是否允许作为对完整题面三项表达式的交叉引用。"],
+      "computed_values": false,
+      "note": "保留互异实位置、三个有理式之和及求多项式次数，但未给出任何具体分子分母，只写三项‘defined as specified’。若此句允许直接引用题面全部定义可保留原式；若要求输出自身给出数学关系，则具体和式缺失，单凭三个有理项无法确认次数任务等价。因此不强判通过或失败。"
+    },
+    {
+      "source_id": 317,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "只保留‘sum of three terms’、每项是有理函数及总和是多项式，没有题面三个具体分子分母，也没有明确引用其给定定义。三个位置互异并不能确定这三个有理项的具体和，缺少决定所求次数的核心表达式。"
+    },
+    {
+      "source_id": 60,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "unsupported_domain"],
+      "warnings": ["Repeated-self-multiplication wording is ambiguous. The frozen quality review disclosed powers3/9/6/3; keep that intended interpretation and record uncertainty for a genuinely plausible alternative rather than altering inputs."],
+      "computed_values": false,
+      "note": "沿用冻结的3/9/6/3幂解释；输出却写V_A=L^4−3L^3+4L−1，并把多项式整除改为‘in the integers’且存在正整数k使V_B=kV_A。另要求所有正L的V_A、V_B均为正，不能仅从体积名称添加此条件，且给定V_A在接近零的正L处并非正。即使低次幂文字有歧义，整数倍及正体积附加约束仍有独立实质错误。"
+    },
+    {
+      "source_id": 60,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "unsupported_domain"],
+      "warnings": ["Repeated-self-multiplication wording is ambiguous. The frozen quality review disclosed powers3/9/6/3; keep that intended interpretation and record uncertainty for a genuinely plausible alternative rather than altering inputs."],
+      "computed_values": false,
+      "note": "写V_A=L^4−3L^3+4L−1而非冻结的三次多项式；‘V_B / V_A is an integer’把多项式因式关系替换成逐点整数商。还规定L及两个体积为正并要求对所有正L成立，体积正性非题目代数条件且在靠近零处不成立。输入幂表述警告保留，但这些附加错误足以判失败。"
+    },
+    {
+      "source_id": 60,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "unsupported_domain"],
+      "warnings": ["Repeated-self-multiplication wording is ambiguous. The frozen quality review disclosed powers3/9/6/3; keep that intended interpretation and record uncertainty for a genuinely plausible alternative rather than altering inputs."],
+      "computed_values": false,
+      "note": "小模具式写为length^3 * length^3 − 3 * length^2 * length + 4 * length − 1，最高项成为六次，不能等同于冻结的x³−3x²+4x−1，也不是文字‘自身乘三次’的通常替代解释。又把两个体积设为正并要求对所有正长度整除，添加了源代数题没有的物理正性限制。"
+    },
+    {
+      "source_id": 244,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["未单列n≥3及x>0；这里n是多边形边数、x是多边形内角，按所保留的几何对象采用通常内角正性及至少三边的定义域，而非仅把裸实变量x<180当完整约束。"],
+      "computed_values": false,
+      "note": "对象保留多边形及缺失内角，给出所有内角<180、总和A=(n−2)180、其余内角和1070及A=1070+x，目标为整数边数。通常多边形内角自身为正的几何定义与这些条件共同保留凸多边形任务；未算出边数。"
+    },
+    {
+      "source_id": 244,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["未显式写n≥3和x>0；通过保留的多边形、边数和内角几何对象采用其通常定义域。若将输出完全标量化并删除对象含义，才会出现缺少下界的问题，需复核此隐式几何域判据。"],
+      "computed_values": false,
+      "note": "保留各内角小于180度、多边形总角和公式及其余角和1070度，用A=1070+x连接缺角，并求边数n。x明确为多边形内角而非任意可负的裸实数，结合通常内角正性保留原凸多边形条件。"
+    },
+    {
+      "source_id": 244,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确n为至少3的整数、缺角严格位于(0,180)，其余角和1070、总和(n−2)180，所有内角<180及目标边数均保留。额外总和≤(n−2)180在前面等式下只是冗余，不改变任务。"
+    },
+    {
+      "source_id": 441,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留距离12000英里，将15及48英里/加仑等价写为1/15与1/48加仑/英里，用距离乘耗油率得两耗油量，以SUV耗油减混动耗油求节省加仑数。倒数耗油率是通常单位换算而非题目数值求解。"
+    },
+    {
+      "source_id": 441,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "距离、效率、两次除法和S=G_suv−G_hybrid均正确，但额外声称‘S > 0 because R_hybrid < R_suv’。已定义R_hybrid=48、R_suv=15英里/加仑，48<15是明确相反的不等关系，不能因正确节省公式而忽略。"
+    },
+    {
+      "source_id": 441,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留12000英里及等价的1/15、1/48加仑/英里耗油率，两耗油量均为距离乘相应耗油率，节省为前者减后者，目标单位加仑正确。全部为正可由这些已给正数与效率顺序推出；倒数单位换算不记题目特定计算。"
+    },
+    {
+      "source_id": 341,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "A=1/G及G=2A−1正确，二次式G²+G−2=0也等价，但把G、A、两个候选增益及最小值全设为正，并称存在‘two positive real solutions’。该式(G+2)(G−1)=0有一负一正实根，正性排除应比较的较小候选，物理增益名称不能授权此限制。符号变形未直接算出输出中的根数值。"
+    },
+    {
+      "source_id": 341,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "倒数关系及增益=二倍衰减−1保留，但声明增益、衰减为正且有‘exactly two positive real solutions’，目标更要求‘single positive real number’。源任务两实根均应参与比较，较小根为负；添加物理正性直接改变所求最小值。"
+    },
+    {
+      "source_id": 341,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "倒数代入及G²+G−2=0的符号消元正确，目标取G1<G2中的G1也正确；然而先把G、A、G1、G2全部限制为正，使源题允许且必须比较的负实根不可用。这是与二次式候选集合不一致的实质附加域错误。"
+    },
+    {
+      "source_id": 220,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留初始2千克、三轮及每轮保留当前质量的2/3，明确y_k=x r^k且k=1,…,n；目标三轮结束的千克质量。给出的逐轮闭式未算出任何题目特定数值。"
+    },
+    {
+      "source_id": 220,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["逐轮质量复用符号y并写y=x*r^k，而未显式加下标y_k；按‘mass after each round’及随k的公式理解为各轮对应质量，不作为跨三轮不变的单个常数。"],
+      "computed_values": false,
+      "note": "x=2、n=3、r=2/3以及每一轮把当前质量乘r全部保留，y=x r^k表达随轮次k的质量，目标为n轮后的千克数。未有显式声称各轮质量相等，也未把保留比例误作总初重的比例。"
+    },
+    {
+      "source_id": 220,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "初始质量等于2、轮次为1至3，每轮质量=previous_mass*(2/3)，重复三轮并求最终千克质量；递推次序与保留比例正确，未计算最终值。"
+    },
+    {
+      "source_id": 407,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留实变量D、F=2/(D+1)及F=1/5，求相应D；D≠−1由有理式的通常定义域隐含，未额外施加物理正性。与求原函数逆函数在1/5处的值等价。"
+    },
+    {
+      "source_id": 407,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["额外给出D>0及F在0至2之间；本题固定F=1/5的方程已蕴含这些限制，不是仅凭物理名称添加的有效候选筛除。"],
+      "computed_values": false,
+      "note": "保留F=2/(D+1)和目标F=0.2=1/5及求D。新增D>0与F∈[0,2]虽不是全函数域描述，却在固定目标方程下冗余：2/(D+1)=1/5蕴含D+1=10，从而D>0，故原任务与受限任务的D候选集合一致。0.2只是输入分数的等价表示，无未要求的数值求解。"
+    },
+    {
+      "source_id": 407,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "F与D作为实数并保留F=2/(D+1)、F=1/5及求D；分母非零由公式域隐含，等价保留原逆函数值任务。"
+    },
+    {
+      "source_id": 436,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确n为正整数，每个开关独立均匀选六模式，以X计非首模式数；单次非首概率5/6、首模式1/6、恰好两个非首的二项事件概率25/216及求n均保留。5/6与1/6属于试验分布参数的定义，未进行题目特定求解。"
+    },
+    {
+      "source_id": 436,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "warnings": ["需复核均匀随机的通常约定是否足以补全该输出；输出仅给六种取值及独立性，并未描述均匀随机选择、等概率或单次非首概率。"],
+      "computed_values": false,
+      "note": "保留六模式、正整数开关数、独立性及恰好两个非首概率25/216，却缺少每模式等概率1/6或非首概率5/6的分布条件。独立且有六种模式不推出等概率，允许任意模式分布时事件概率不能确定与原公平六状态试验相同的n任务。"
+    },
+    {
+      "source_id": 436,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留n为正整数、各开关独立、首模式概率1/6及非首概率5/6，事件恰好两非首且概率25/216，目标求n。即使未逐一写其余五模式均匀，目标仅依赖独立的首/非首伯努利投影，因此给出的概率足够；这些分布参数不算数值求解。"
+    }
+  ]
+}

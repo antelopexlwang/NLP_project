@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "samples": [
+    {
+      "source_id": 162,
+      "modeling_loss": 0.15562939643859863,
+      "solving_loss": 1.731724500656128,
+      "lora_gradient_cosine": 0.006201283074915409
+    },
+    {
+      "source_id": 217,
+      "modeling_loss": 0.09227371960878372,
+      "solving_loss": 2.065690517425537,
+      "lora_gradient_cosine": 9.17224315344356e-06
+    },
+    {
+      "source_id": 215,
+      "modeling_loss": 0.2836437523365021,
+      "solving_loss": 1.3120760917663574,
+      "lora_gradient_cosine": 0.005430031567811966
+    },
+    {
+      "source_id": 249,
+      "modeling_loss": 0.03549296036362648,
+      "solving_loss": 2.1340434551239014,
+      "lora_gradient_cosine": -0.010908710770308971
+    },
+    {
+      "source_id": 24,
+      "modeling_loss": 0.05774405226111412,
+      "solving_loss": 1.4603314399719238,
+      "lora_gradient_cosine": 0.01493262778967619
+    },
+    {
+      "source_id": 85,
+      "modeling_loss": 0.01641804724931717,
+      "solving_loss": 1.7579487562179565,
+      "lora_gradient_cosine": 0.018297530710697174
+    },
+    {
+      "source_id": 12,
+      "modeling_loss": 0.05566151812672615,
+      "solving_loss": 1.8041133880615234,
+      "lora_gradient_cosine": 0.01608811318874359
+    },
+    {
+      "source_id": 495,
+      "modeling_loss": 0.10345330834388733,
+      "solving_loss": 1.606816053390503,
+      "lora_gradient_cosine": 0.013333175331354141
+    }
+  ],
+  "selected_training_ids": [
+    162,
+    217,
+    215,
+    249,
+    24,
+    85,
+    12,
+    495
+  ],
+  "seed": 42,
+  "sampling": "First8 directly reusable training pairs in fixed hash order, no model-outcome selection",
+  "source_solutions_sha256": "40b574f2ed123b64c8f8bbd2e81dab89d4f42293e73a2542298988542bde29ab",
+  "gradient_cosine_mean": 0.007922902892005368,
+  "positive_gradient_cosines": 7,
+  "negative_gradient_cosines": 1,
+  "base_parameter_tensors_verified": 398,
+  "base_tensor_values_unchanged": true,
+  "adapter_weights_unchanged": true,
+  "optimizer_steps_executed": 0,
+  "model_completions_generated": 0,
+  "forward_backward_evaluations": 16,
+  "dropout_disabled_for_comparable_gradient_measurement": true,
+  "elapsed_seconds": 19.666,
+  "peak_allocated_gib": 9.2422,
+  "training_allowed": false,
+  "interpretation": "Only local first-order compatibility at one fresh LoRA initialization. Positive cosine does not establish later training benefit or unseen-question generalization; unknown or flawed solution candidates are excluded."
+}

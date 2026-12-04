@@ -1,0 +1,896 @@
+{
+  "schema_version": 1,
+  "training_originals": 44,
+  "conditions": {
+    "v3_revision": {
+      "samples": 44,
+      "semantic_pass": 37,
+      "semantic_fail": 3,
+      "semantic_uncertain": 4,
+      "answer_free": 43,
+      "strict_schema_valid": 44,
+      "truncated": 0
+    },
+    "v4_revision": {
+      "samples": 44,
+      "semantic_pass": 36,
+      "semantic_fail": 5,
+      "semantic_uncertain": 3,
+      "answer_free": 43,
+      "strict_schema_valid": 44,
+      "truncated": 0
+    },
+    "v5_revision": {
+      "samples": 44,
+      "semantic_pass": 37,
+      "semantic_fail": 5,
+      "semantic_uncertain": 2,
+      "answer_free": 44,
+      "strict_schema_valid": 44,
+      "truncated": 0
+    }
+  },
+  "comparisons_exploratory": {
+    "v5_revision_minus_v3_revision": {
+      "known_pairs": 40,
+      "uncertain_pairs_excluded_from_test": 4,
+      "fixed_ids": [],
+      "regressed_ids": [
+        34,
+        495
+      ],
+      "net_pass_change_on_known_pairs": -2,
+      "both_pass": 35,
+      "both_fail": 3,
+      "exact_mcnemar_p_exploratory": 0.5,
+      "paired_bootstrap_95_percent_interval_pp": [
+        -12.5,
+        0.0
+      ],
+      "bootstrap_original_unit": true,
+      "bootstrap_repetitions": 20000,
+      "bootstrap_seed": 20261129
+    },
+    "v5_revision_minus_v4_revision": {
+      "known_pairs": 41,
+      "uncertain_pairs_excluded_from_test": 3,
+      "fixed_ids": [
+        197
+      ],
+      "regressed_ids": [
+        50
+      ],
+      "net_pass_change_on_known_pairs": 0,
+      "both_pass": 35,
+      "both_fail": 4,
+      "exact_mcnemar_p_exploratory": 1.0,
+      "paired_bootstrap_95_percent_interval_pp": [
+        -7.317,
+        7.317
+      ],
+      "bootstrap_original_unit": true,
+      "bootstrap_repetitions": 20000,
+      "bootstrap_seed": 20261129
+    },
+    "v4_revision_minus_v3_revision": {
+      "known_pairs": 40,
+      "uncertain_pairs_excluded_from_test": 4,
+      "fixed_ids": [
+        50
+      ],
+      "regressed_ids": [
+        34,
+        197,
+        495
+      ],
+      "net_pass_change_on_known_pairs": -2,
+      "both_pass": 34,
+      "both_fail": 2,
+      "exact_mcnemar_p_exploratory": 0.625,
+      "paired_bootstrap_95_percent_interval_pp": [
+        -15.0,
+        5.0
+      ],
+      "bootstrap_original_unit": true,
+      "bootstrap_repetitions": 20000,
+      "bootstrap_seed": 20261129
+    }
+  },
+  "workflow": {
+    "samples": 44,
+    "teacher_calls": 187,
+    "source_schema_valid": 42,
+    "predeclared_source_issue_ids": [
+      22,
+      491
+    ],
+    "source_consistent_and_not_predeclared_issue": 40,
+    "all_local_blocks_valid": 19,
+    "global_valid": 6,
+    "eligible": 6,
+    "verdict_counts": {
+      "uncertain": 38,
+      "keep": 1,
+      "revise": 5
+    },
+    "estimated_usage_cost_cny": "4.731831",
+    "teacher_raw_sha256": "47d90f7cc0500a0fee0f61e24e728b01aca320e5467b90f17cb1915d03705c3e",
+    "audit_results_sha256": "ba8a87fbbc8d09cd9d245c47a59c772e6c2fef79e6e371368e11a2a90aa7199e",
+    "bill_verified": false,
+    "training_performed": false
+  },
+  "codec_replay": {
+    "samples": 44,
+    "old_contract_valid": 21,
+    "codec_contract_valid": 27,
+    "old_audit_valid": 4,
+    "codec_audit_valid_with_original_input": 9,
+    "actual_v4_audit_inputs_preserved": true,
+    "teacher_calls": 0,
+    "old_primary_outputs_changed": false,
+    "samples_detail": [
+      {
+        "source_id": 12,
+        "old_contract_valid": false,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [
+            "single_outer_code_fence"
+          ],
+          "raw_sha256": "f99931a2570147421c839e734369275b0f34cd34ff48ca4b032718f3f037676a",
+          "payload_sha256": "4fccdb533d9eae66f87f50e9a47b33e5cd3afe10e9a971e56b85ca215a8e2489",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 22,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Duplicate fact IDs or missing target fact",
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      },
+      {
+        "source_id": 24,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "0fb446fccc6e8e6bfa33a48163506f2f5a766d378c9fc5153f025f8389e9448f",
+          "payload_sha256": "0fb446fccc6e8e6bfa33a48163506f2f5a766d378c9fc5153f025f8389e9448f",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Every recovered necessary fact must be preserved or explicitly marked missing"
+      },
+      {
+        "source_id": 34,
+        "old_contract_valid": false,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [
+            "single_outer_code_fence"
+          ],
+          "raw_sha256": "159414423f26492a0a45a138fb211d20fd2af2cd5fd18a93e64c1b5806647e5b",
+          "payload_sha256": "ab40522fe6e0541ced34840030c38bed68db6be1bc89565d3adba4e0091a9593",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 41,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "da532ce596011b3a9d39be025e7c0de2eb8e2e28597e624c6ca687c9b5c161ff",
+          "payload_sha256": "da532ce596011b3a9d39be025e7c0de2eb8e2e28597e624c6ca687c9b5c161ff",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      },
+      {
+        "source_id": 44,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "995b2692e6d86e139f8c10c7dd846c2f7a8ccfde04fab38e8e6c72896311ded3",
+          "payload_sha256": "995b2692e6d86e139f8c10c7dd846c2f7a8ccfde04fab38e8e6c72896311ded3",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 50,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": true,
+        "codec_audit_valid_with_original_input": true,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "87711db7a846d2ff4ca280d4e44180b9763936ce35032e951022be1dd7b8b75a",
+          "payload_sha256": "87711db7a846d2ff4ca280d4e44180b9763936ce35032e951022be1dd7b8b75a",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": {
+          "transformations": [],
+          "raw_sha256": "10af4fd456f730b1a2b625fb9fe820371d73a830936126b82aedc62a63a01a06",
+          "payload_sha256": "10af4fd456f730b1a2b625fb9fe820371d73a830936126b82aedc62a63a01a06",
+          "semantic_text_edited": false
+        },
+        "audit_error": null
+      },
+      {
+        "source_id": 55,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "8d9ca372f368b82bfda32f2a6085c98be385040626b419a90ffd008836951691",
+          "payload_sha256": "8d9ca372f368b82bfda32f2a6085c98be385040626b419a90ffd008836951691",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "A revise verdict needs decidable error evidence and local correction"
+      },
+      {
+        "source_id": 62,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "b51e3f76cd098f1e5c303a1aa4f8380b3e4e21c412e81ce9b8fbe710d19ca031",
+          "payload_sha256": "b51e3f76cd098f1e5c303a1aa4f8380b3e4e21c412e81ce9b8fbe710d19ca031",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      },
+      {
+        "source_id": 64,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Every independent fact must cite exact source text",
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 67,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Every independent fact must cite exact source text",
+        "audit_codec": null,
+        "audit_error": "Source defects must not become confident supervision"
+      },
+      {
+        "source_id": 84,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "632a5e33feabed15f0d3477b59056558b0d8b9dce7aea59eef4f2ae133513dc4",
+          "payload_sha256": "632a5e33feabed15f0d3477b59056558b0d8b9dce7aea59eef4f2ae133513dc4",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Every recovered necessary fact must be preserved or explicitly marked missing"
+      },
+      {
+        "source_id": 85,
+        "old_contract_valid": false,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [
+            "single_outer_code_fence"
+          ],
+          "raw_sha256": "8cdf242cae91db3bd536a73d3232b797fa9b1b30909a6734ac52e0542a870ea9",
+          "payload_sha256": "cb6ff1d799cc4f64cce3e8203b0f47ffc8b5e2e43efff02c4cf884e270d8dff4",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 88,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Every independent fact must cite exact source text",
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 93,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": true,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "56609aa1392c9f1bcf48aabf77537665a76a71c49ac237cc96d2a468c4a98109",
+          "payload_sha256": "56609aa1392c9f1bcf48aabf77537665a76a71c49ac237cc96d2a468c4a98109",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": {
+          "transformations": [
+            "single_outer_code_fence"
+          ],
+          "raw_sha256": "955268b8e82e5237a81710352647c9eab5f4ad39da7f250a4b7186ea6e77f0db",
+          "payload_sha256": "ae213a0f85965d792038b5e2144c7eb4c49063d7a98d46b91332ce8801993ae7",
+          "semantic_text_edited": false
+        },
+        "audit_error": null
+      },
+      {
+        "source_id": 103,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Every independent fact must cite exact source text",
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      },
+      {
+        "source_id": 123,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": true,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "8d7e2b86bdcc765b156d6a91ddb9a154d527e30bf018978dedda9fa503c1833e",
+          "payload_sha256": "8d7e2b86bdcc765b156d6a91ddb9a154d527e30bf018978dedda9fa503c1833e",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": {
+          "transformations": [
+            "single_outer_code_fence"
+          ],
+          "raw_sha256": "e1d0ec53561c3e2186339a474fb4f4f66a41c1ac69766ca5549276c39ad9fabf",
+          "payload_sha256": "198f49f58917e38128ab38da4f7d374b5d74c28b86eef6f4aaa20f69f8721199",
+          "semantic_text_edited": false
+        },
+        "audit_error": null
+      },
+      {
+        "source_id": 130,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": true,
+        "codec_audit_valid_with_original_input": true,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "2f6b883957819cab158344278b49288d27a2383e3ad4c9407688977bffe386be",
+          "payload_sha256": "2f6b883957819cab158344278b49288d27a2383e3ad4c9407688977bffe386be",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": {
+          "transformations": [],
+          "raw_sha256": "c8762d2eeb2b29259404679ed85e13bd5f92d5a9e7d0f4a6041ea320a49faff3",
+          "payload_sha256": "c8762d2eeb2b29259404679ed85e13bd5f92d5a9e7d0f4a6041ea320a49faff3",
+          "semantic_text_edited": false
+        },
+        "audit_error": null
+      },
+      {
+        "source_id": 136,
+        "old_contract_valid": false,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [
+            "single_outer_code_fence"
+          ],
+          "raw_sha256": "9810bee24fbf8cae6793481731e00ca2e9d4473ce7ba224c57e93b8b42ae8bcf",
+          "payload_sha256": "0849ea3a4e59d51d1a796bffc793322732ccc8e69ed4931dd3db46a97d33049d",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      },
+      {
+        "source_id": 140,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Invalid source-bound variable role",
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 151,
+        "old_contract_valid": false,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [
+            "single_outer_code_fence"
+          ],
+          "raw_sha256": "348bda753f561b0cf3603d88511b4a19453c99ae2a0db57f027a1a5e2a5a2329",
+          "payload_sha256": "e9d6a55784a34549b91091078aeb3b6c4d226edb8bff9de8acf8825d59506ca9",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Source defects must not become confident supervision"
+      },
+      {
+        "source_id": 152,
+        "old_contract_valid": false,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [
+            "single_outer_code_fence"
+          ],
+          "raw_sha256": "c664adf09c3577fc5cf402305ad2708d9cda656f709d43b0304c2767c6165e8a",
+          "payload_sha256": "3735951953e92db54d4f6a99db70ad11d4ab255ad31888d44864c900234e27af",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      },
+      {
+        "source_id": 158,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": true,
+        "codec_audit_valid_with_original_input": true,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "35220aa2ea9f3a68b882d1062a2cc51de0e9db100dfb544b51c7bc94e35522e3",
+          "payload_sha256": "35220aa2ea9f3a68b882d1062a2cc51de0e9db100dfb544b51c7bc94e35522e3",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": {
+          "transformations": [],
+          "raw_sha256": "42faed05652dada8050840fcea9b689b4559bf12f91b3ab883ccc950466527fa",
+          "payload_sha256": "42faed05652dada8050840fcea9b689b4559bf12f91b3ab883ccc950466527fa",
+          "semantic_text_edited": false
+        },
+        "audit_error": null
+      },
+      {
+        "source_id": 162,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Every independent fact must cite exact source text",
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 165,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "8cfcd9ed88b8069b3dfd88dffd6d956fc1935f046b3a36fdde49bc05d6b1868a",
+          "payload_sha256": "8cfcd9ed88b8069b3dfd88dffd6d956fc1935f046b3a36fdde49bc05d6b1868a",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Every recovered necessary fact must be preserved or explicitly marked missing"
+      },
+      {
+        "source_id": 183,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": true,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "1a55a23eaf05f0db213facdddd32199e59a5e84c6ead04356916be2edaca8d6c",
+          "payload_sha256": "1a55a23eaf05f0db213facdddd32199e59a5e84c6ead04356916be2edaca8d6c",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": {
+          "transformations": [
+            "single_outer_code_fence"
+          ],
+          "raw_sha256": "b66dcb0cc69ab750419e1324083aeea54287f6317945b106264725ebd02becc0",
+          "payload_sha256": "8667ac017d4f1440ed81020b22f6a31dfb3a936bea9dab26c4dcda24f055ac1d",
+          "semantic_text_edited": false
+        },
+        "audit_error": null
+      },
+      {
+        "source_id": 197,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Invalid source-bound variable role",
+        "audit_codec": null,
+        "audit_error": "Source defects must not become confident supervision"
+      },
+      {
+        "source_id": 202,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "ef9571b73cd3863d581c5829e297372f4edcdf01471b57d1670c88f07a3548dd",
+          "payload_sha256": "ef9571b73cd3863d581c5829e297372f4edcdf01471b57d1670c88f07a3548dd",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      },
+      {
+        "source_id": 213,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Every independent fact must cite exact source text",
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 214,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Duplicate fact IDs or missing target fact",
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 215,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": true,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "4a5df3986f02c25a2bc1b3ead46f39a07373ca6f01565e994c2be93cabef12bb",
+          "payload_sha256": "4a5df3986f02c25a2bc1b3ead46f39a07373ca6f01565e994c2be93cabef12bb",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": {
+          "transformations": [
+            "single_outer_code_fence"
+          ],
+          "raw_sha256": "cc3a7b16f627d56ebc4ace1546e8f3f8b9b9c8fceceaa30ee31dcc511b71ccad",
+          "payload_sha256": "9155faee3dff3699e472fa8edf52b87af436c953e30017362a7ddc551a864649",
+          "semantic_text_edited": false
+        },
+        "audit_error": null
+      },
+      {
+        "source_id": 216,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "add77df7037cb5b18c883ec9c4e7a55c313793ad7b35d8ed540e58dc825fa650",
+          "payload_sha256": "add77df7037cb5b18c883ec9c4e7a55c313793ad7b35d8ed540e58dc825fa650",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Source defects must not become confident supervision"
+      },
+      {
+        "source_id": 217,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": true,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "c24eea9114cb7ef4d796478a7c56e9a2e9242f6520f76d64f4e68f0220b59095",
+          "payload_sha256": "c24eea9114cb7ef4d796478a7c56e9a2e9242f6520f76d64f4e68f0220b59095",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": {
+          "transformations": [
+            "single_outer_code_fence"
+          ],
+          "raw_sha256": "e695c856df1255d540d67aeca3172959cb8937b4335d82207a634f80537a2b5a",
+          "payload_sha256": "9e9d8291ed7a081b44b221c046b12cd8ce109fa85085ccdd3a84a069acad1b72",
+          "semantic_text_edited": false
+        },
+        "audit_error": null
+      },
+      {
+        "source_id": 231,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Duplicate fact IDs or missing target fact",
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      },
+      {
+        "source_id": 241,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Invalid source-bound variable role",
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 249,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Every independent fact must cite exact source text",
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 251,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "e1802bb654c89d654f7e83855b925176ea2949f0d13ffa09cd74ad2dc9b2e9af",
+          "payload_sha256": "e1802bb654c89d654f7e83855b925176ea2949f0d13ffa09cd74ad2dc9b2e9af",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      },
+      {
+        "source_id": 332,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Every independent fact must cite exact source text",
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      },
+      {
+        "source_id": 346,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Duplicate fact IDs or missing target fact",
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      },
+      {
+        "source_id": 361,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Every independent fact must cite exact source text",
+        "audit_codec": null,
+        "audit_error": "Invalid statement evidence row"
+      },
+      {
+        "source_id": 371,
+        "old_contract_valid": false,
+        "codec_contract_valid": false,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": null,
+        "contract_error": "Invalid source-bound variable role",
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      },
+      {
+        "source_id": 380,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": true,
+        "codec_audit_valid_with_original_input": true,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "3c6c0de1f29c9f48ba01eb6cc05c6ac5306d2c0186bc9aeafd46d34db024dfae",
+          "payload_sha256": "3c6c0de1f29c9f48ba01eb6cc05c6ac5306d2c0186bc9aeafd46d34db024dfae",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": {
+          "transformations": [],
+          "raw_sha256": "2291bd99a4e691f78e76f7061f7a082946add1355fc76190dc365646f03ea561",
+          "payload_sha256": "2291bd99a4e691f78e76f7061f7a082946add1355fc76190dc365646f03ea561",
+          "semantic_text_edited": false
+        },
+        "audit_error": null
+      },
+      {
+        "source_id": 491,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "7bad288f3c0e356482e19c54721ebdf6c9c732a361e0a55e1ed8728f648eed0d",
+          "payload_sha256": "7bad288f3c0e356482e19c54721ebdf6c9c732a361e0a55e1ed8728f648eed0d",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "A revise verdict needs decidable error evidence and local correction"
+      },
+      {
+        "source_id": 495,
+        "old_contract_valid": true,
+        "codec_contract_valid": true,
+        "old_audit_valid": false,
+        "codec_audit_valid_with_original_input": false,
+        "contract_codec": {
+          "transformations": [],
+          "raw_sha256": "40f87c21d9bf38947b37bf49ca7c7e0a4dbc9d01f8270f0b60e2906e9247ddf9",
+          "payload_sha256": "40f87c21d9bf38947b37bf49ca7c7e0a4dbc9d01f8270f0b60e2906e9247ddf9",
+          "semantic_text_edited": false
+        },
+        "contract_error": null,
+        "audit_codec": null,
+        "audit_error": "Positive statement judgments need actual source fact references"
+      }
+    ]
+  },
+  "teacher_metrics": {
+    "verdict_counts": {
+      "uncertain": 38,
+      "keep": 1,
+      "revise": 5
+    },
+    "confident_keep_on_failed_draft_ids": [],
+    "revision_requested_on_correct_draft_ids": [
+      216,
+      361,
+      380
+    ],
+    "failed_draft_flagged_ids": [
+      41,
+      197
+    ],
+    "abstained_ids": [
+      12,
+      22,
+      34,
+      44,
+      50,
+      55,
+      62,
+      64,
+      67,
+      84,
+      85,
+      88,
+      93,
+      103,
+      123,
+      130,
+      136,
+      140,
+      151,
+      152,
+      158,
+      162,
+      165,
+      183,
+      202,
+      213,
+      214,
+      215,
+      217,
+      231,
+      241,
+      249,
+      251,
+      332,
+      346,
+      371,
+      491,
+      495
+    ]
+  },
+  "accepted_v5_candidate_ids": [
+    24,
+    197,
+    361
+  ],
+  "accepted_unchanged_from_draft": 0,
+  "accepted_changed_from_draft": 3,
+  "initial_quality_batch_sha256": {
+    "quality_review_batch01.json": "28423ae193bed27578d3b815979005df3539dbdc7272f19032604395658eb22c",
+    "quality_review_batch02.json": "edb677df0f0579c5009b390dd9683f9e63f1b8468ea484f0357f5be245cb0497"
+  },
+  "lead_adjudication_sha256": "80e97e4cec7907e6e788a806dd3d5881fdf3d2b60a4ef51249945f643b2260fd",
+  "feedback_safety_sha256": "e54e020d809da4b33f07516edbc81ef2392d49dff98c7ca93b4422e78e420091",
+  "anonymous_sha256": "cbb96153ed13fb833638bd7301deded1e817769457b3cd339f31691cf6bc5c8a",
+  "quality_protocol_sha256": "e07b825b80f8a3fd6c609afa53337db3c9eb656082cbe6347a324c1045447610",
+  "model_training_performed": false,
+  "new60_predictions_generated": false,
+  "independent_human_gold": false,
+  "interpretation": "Same training-pool workflow validation; codec usability is not semantic correctness, and no new-question model gain is demonstrated."
+}

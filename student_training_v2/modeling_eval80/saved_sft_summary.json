@@ -1,0 +1,11 @@
+{
+  "samples": 80,
+  "strict_schema_valid": 80,
+  "truncated": 0,
+  "completion_tokens": 24757,
+  "prompt_tokens": 28092,
+  "generation_seconds_excluding_load": 1671.9641,
+  "raw_outputs_sha256": "4a5cc98a65d652616bc6dd849348c5f6df81564a385ced00a59fcca95561476b",
+  "semantic_accuracy": null,
+  "semantic_review_policy": "Review all predeclared conditions together; do not tune or select on these outputs."
+}

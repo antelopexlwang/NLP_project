@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "fragment": "finite-events-v1",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "seed": 42,
+  "settings": {
+    "max_new_tokens": 1024,
+    "max_total_tokens": 4096
+  },
+  "calls": 24,
+  "direct_system_prompt": "You are a mathematical modeling assistant. Convert the scenario into an equivalent mathematical problem, not a solution. Return only one JSON object with exactly these four keys in this order: objects_and_variables, domains_and_ranges, relations_and_constraints, objective. Each value must be a nonempty array of short English strings. Define the objects and symbols; state their domains and ranges; state the relations and constraints; state precisely what must be found, counted, optimized, or characterized and its required answer form. Preserve numerical data, units, strict inequalities, quantifiers, time order, and uncertainty in the scenario. Do not add restrictions merely because a variable has a physical name. If you use a conventional interpretation, identify it explicitly. Do not calculate answers, simplify the task by solving it, derive optimality conditions, or give a proof. Use plain mathematical notation inside strings, without LaTeX backslash commands. Do not include Markdown fences, explanations outside the JSON object, or extra keys.",
+  "freeze_precedes_inference": true,
+  "challenged_system": "Use the typed renderer only after full-question compilation; otherwise return the exact direct output. No extra model call.",
+  "question_source": "24 author-generated stress cases, distinct from earlier project problems. All cases run regardless of route and accuracy; this is not a natural benchmark gain estimate.",
+  "review": "Compare mathematical experiment, sample space, event, and answer form. Labels are masked; score copies identically. If source is insufficient, retain uncertainty in both arms. No numerical target answer for input or review.",
+  "dependencies": {
+    "student_training_v9/experiment.py": "0565578a99d60c7c3b825cc7738b00f7a9e135ce46d15bcc427aeec53dcc1966",
+    "student_verified.py": "410dc36455dbe98be098792e316b45169819f2685dc83e575639ad0fd66f8df7",
+    "student_grounded.py": "33b3852c9521dfdddf47d763d42e458337a9418a5fbee0aa64c616269c9ec0cd",
+    "modeling_pilot.py": "0938736307be70ea2cfcb39e36465a3a7bbd8de787daf32555a0086c73bbdc89",
+    "student_critique.py": "fba65fcc98c69fc55911efdf1dec8eca148093ee254c8fbf1ed6ccaf55870350",
+    "student_train.py": "3d88d6dd0b8f9e72785d9f79d7465181387c1fe29457591963d8306074250786",
+    "student_setup.py": "decab68625614ee859860752852fb3428865dee061e29ed1a7b5316599d2e33d"
+  },
+  "challenge_hashes": {
+    "challenge_a.json": "93b67f4c680dbfc35455b4e3bb79bb7513cd3738e7f3f5b5c2096c4889fea705",
+    "challenge_b.json": "f81cac6a557f91c69fbff427ce3b780f4cbd37db4e7bb98432f7630b102d9df6"
+  },
+  "prior_output_identity_rows_checked": 1591,
+  "natural_coverage_screen": {
+    "pool": "Original MATH test problems; remove old ContextMATH mother problems, primary candidates, V7/V8 candidates, and number-normalized duplicates.",
+    "project_fresh_normalized_groups": 4363,
+    "screened_by_subject": {
+      "Algebra": 1034,
+      "Counting & Probability": 416,
+      "Geometry": 408,
+      "Intermediate Algebra": 787,
+      "Number Theory": 452,
+      "Prealgebra": 768,
+      "Precalculus": 498
+    },
+    "configured_route_matches": 0,
+    "matches_by_subject": {},
+    "source_columns_read": [
+      "problem",
+      "type"
+    ],
+    "model_predictions_generated": 0,
+    "source_quality_rescreened": false
+  },
+  "samples": [
+    {
+      "sample_key": "finite-event-challenge-v9#A05",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "A05",
+      "question": "A fair six-sided die with faces numbered 1 through 6 is rolled four times independently. What is the probability that exactly two of the four rolls show a 6?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#A01",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "A01",
+      "question": "A card is drawn uniformly at random from a standard 52-card deck with no jokers. What is the probability that it is the four of diamonds?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#A06",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "A06",
+      "question": "Roll a fair six-sided die with faces numbered 1 through 6 twice, independently. What is the probability that the number on the first roll divides the number on the second roll with no remainder, counting equal numbers as a match?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#B08",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "B08",
+      "question": "Flip a fair coin five times independently. A run of tails is a stretch of consecutive tails that cannot be extended in either direction within the five flips. What is the probability of getting exactly two runs of tails? Give your answer as a fraction in lowest terms."
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#B11",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "B11",
+      "question": "A fair coin is flipped three times independently. A clerk writes the result of the first flip in the left box on a slip. In the right box, the clerk writes the opposite result if the other two flips were both tails, and copies the left box otherwise. What is the probability that both boxes say heads?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#B04",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "B04",
+      "question": "A blue die and a white die are each fair, with faces numbered 1 through 6. Each is rolled once, independently of the other. What is the probability that the blue result is higher than the white result and their total is at least 8?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#B06",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "B06",
+      "question": "Flip a fair coin four times independently. What is the probability that the first and last flips agree and at least one of the two middle flips differs from the first?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#B09",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "B09",
+      "question": "Draw two cards from a standard 52-card deck without replacement, choosing uniformly among the available cards at each draw. Hearts and diamonds are red, and clubs and spades are black. What is the probability that the cards have the same rank and exactly one of them is red?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#B02",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "B02",
+      "question": "You draw one card uniformly at random from a standard 52-card deck. What is the probability that the card is not a heart and is either a 7 or a face card? Count only jacks, queens, and kings as face cards."
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#B12",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "B12",
+      "question": "A six-sided die numbered 1 through 6 is weighted so that each even face is twice as likely as each odd face. Rolls of this die are independent. What is the probability that the total of two rolls is a multiple of 4?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#A04",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "A04",
+      "question": "Roll a fair six-sided die three times independently. Its faces are numbered 1 through 6. What is the probability that the three rolls add up to strictly less than 9?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#B03",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "B03",
+      "question": "Roll a fair six-sided die numbered 1 through 6 once. The roll counts as a hit if it shows a 2 or a number greater than 4. What is the probability that the roll is not a hit?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#A08",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "A08",
+      "question": "You flip a fair coin five times independently. What is the probability that exactly two flips show heads and those two flips are consecutive?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#B07",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "B07",
+      "question": "A fair coin is flipped five times independently. What is the probability that the first two flips contain more heads than the last three flips?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#B01",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "B01",
+      "question": "One card is drawn uniformly at random from a standard 52-card deck. A label is printed if the card is a queen or a club, but not if it is both. What is the probability that a label is printed?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#A12",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "A12",
+      "question": "Draw three cards in succession from a standard 52-card deck with no jokers, without putting any cards back. At each draw, every card still in the deck is equally likely to be selected. What is the probability that the second card has the same rank as the first, and the third card has a different rank from both?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#A07",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "A07",
+      "question": "A fair coin is flipped six times independently. What is the probability that it lands heads more often than it lands tails?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#A09",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "A09",
+      "question": "You flip a brass coin and a steel coin, once each, with independent results. The only possible outcomes for each coin are heads and tails. The brass coin lands heads with probability 2/3 and the steel coin lands heads with probability 3/5. What is the probability that the two coins land on the same side?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#B05",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "B05",
+      "question": "Roll three fair six-sided dice, each numbered 1 through 6, once each and independently. What is the probability that exactly two of the dice show the same number and the remaining die shows a higher number than those two?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#A02",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "A02",
+      "question": "You draw a card from a standard 52-card deck with no jokers, with every card equally likely to be drawn. What is the probability that it is a heart, a king, or both?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#A11",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "A11",
+      "question": "A fair coin is flipped four times independently. Given that at least one of the first and last flips shows tails, what is the probability that the first flip showing tails is the second flip?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#A10",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "A10",
+      "question": "Roll a fair six-sided die numbered 1 through 6 and record the result. If the result is 1, 2, or 3, record that same number again without rolling. If the result is 4, 5, or 6, roll the die again independently and record the new result as the second number. What is the probability that the two recorded numbers differ by exactly 2?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#A03",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "A03",
+      "question": "A card is selected uniformly at random from a standard 52-card deck with no jokers. For this question, a face card is a jack, queen, or king. What is the probability that the card is both a spade and a face card?"
+    },
+    {
+      "sample_key": "finite-event-challenge-v9#B10",
+      "source_dataset": "finite-event-challenge-v9",
+      "source_id": "B10",
+      "question": "A fair six-sided die numbered 1 through 6 is rolled three times independently. Given that the largest of the three results is 5, what is the probability that exactly one roll shows a 5?"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "source_solutions_sha256": "40b574f2ed123b64c8f8bbd2e81dab89d4f42293e73a2542298988542bde29ab",
+  "scope": "The exact37 original V3 training questions only. Review the SG scenario, its corresponding native original and the original published solution in the training-only bank; no old50/80/100 outputs or heldout solutions.",
+  "heldout_solutions_used": false,
+  "old_model_outputs_or_scores_used_as_gold": false,
+  "independent_human_gold": false,
+  "decisions": {
+    "direct_reuse": "The native solution is mathematically correct, answers the same target as the self-contained SG scenario and can be understood with its variable roles bound to that scenario. A harmless entity/unit rename with an unambiguous mathematical role may be accepted, but a reference-only condition or a missing variable role cannot be silently supplied. No text is rewritten for this decision.",
+    "needs_adaptation": "The underlying derivation appears mathematically correct and the scenario's task matches, but the unmodified solution needs explicit symbol/role/entity mapping, removal of external figure dependency or another substantive adaptation before it can supervise solving the SG input. Do not write or approve an adapted label in this first review.",
+    "uncertain": "Cannot confirm source sufficiency, equivalence, domain/quantifier interpretation or correctness. Do not use the native final answer to repair the SG or force acceptance.",
+    "mismatch": "A demonstrable SG/source condition or target mismatch prevents directly using the native derivation.",
+    "invalid_solution": "The native solution itself contains a material mathematical mistake or lacks a necessary argument for its answer. Public source provenance is not an accuracy guarantee."
+  },
+  "required_fields": ["source_id", "decision", "solution_correct", "scenario_equivalent", "standalone_variable_binding", "note", "warnings"],
+  "truth_fields": "solution_correct, scenario_equivalent and standalone_variable_binding are true, false or null when not decidable; direct_reuse requires all three true.",
+  "audit_focus": ["The requested quantity/state and answer form agree", "Necessary numeric data, domains and quantifiers are supported by SG", "Each variable/entity in the derivation has a clear mathematical role", "No external diagram or reference-only premise is needed", "Algebraic identities, counting assumptions and boundary cases are correct", "A matching final number alone is not mathematical equivalence"],
+  "output_policy": "Record the original source_id and concise concrete Chinese evidence. Do not copy the entire solution into the review, consult answer sites, rewrite either input, make new SG stories, change old modeling labels or declare a new solution label training-ready without separate review.",
+  "training_gate": "This is source audit plus a tokenizer/loss prototype. Actual training and new evaluation remain off. A complete37 auxiliary-label set and a new independent evaluation protocol are prerequisites for any later fixed run."
+}

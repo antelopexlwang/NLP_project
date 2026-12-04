@@ -1,0 +1,17 @@
+{
+  "created_at_utc": "2026-11-29T14:43:32.963960+00:00",
+  "condition": "base",
+  "protocol_sha256": "0f3ed8e110ebe0eb78244a2478255f135023fd3020c3a89b677044a9b58cc6f3",
+  "heldout_sha256": "e49a3a423f98c5e669001a5f2e037f254707e5c4f1f46e0102159c7ec22bdc04",
+  "training_result_sha256": "f940c923b63a26cb68c18014b91ebeebdb25e843a258cfc5cc2128c3d3ac9c48",
+  "generation": {
+    "max_new_tokens": 1536,
+    "max_total_tokens": 4096,
+    "decoding": "greedy",
+    "temperature": null,
+    "top_p": null,
+    "top_k": null
+  },
+  "system_prompt": "You are a mathematical modeling assistant. Convert the scenario into an equivalent mathematical problem, not a solution. Return only one JSON object with exactly these four keys in this order: objects_and_variables, domains_and_ranges, relations_and_constraints, objective. Each value must be a nonempty array of short English strings. Define the objects and symbols; state their domains and ranges; state the relations and constraints; state precisely what must be found, counted, optimized, or characterized and its required answer form. Preserve numerical data, units, strict inequalities, quantifiers, time order, and uncertainty in the scenario. Do not add restrictions merely because a variable has a physical name. If you use a conventional interpretation, identify it explicitly. Do not calculate answers, simplify the task by solving it, derive optimality conditions, or give a proof. Use plain mathematical notation inside strings, without LaTeX backslash commands. Do not include Markdown fences, explanations outside the JSON object, or extra keys.",
+  "checkpoint_policy": "fixed_final_only_no_checkpoint_or_seed_selection"
+}

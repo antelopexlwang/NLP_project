@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "reviewed_training_originals": 37,
+  "decision_counts": {
+    "direct_reuse": 30,
+    "invalid_solution": 4,
+    "needs_adaptation": 1,
+    "uncertain": 2
+  },
+  "direct_reuse_ids": [
+    12,
+    24,
+    34,
+    44,
+    55,
+    62,
+    67,
+    84,
+    85,
+    93,
+    130,
+    136,
+    140,
+    151,
+    152,
+    158,
+    162,
+    165,
+    197,
+    214,
+    215,
+    216,
+    217,
+    231,
+    249,
+    332,
+    346,
+    361,
+    380,
+    495
+  ],
+  "not_ready_ids": [
+    88,
+    103,
+    123,
+    202,
+    213,
+    241,
+    371
+  ],
+  "all37_auxiliary_labels_ready": false,
+  "preflight_units_sha256": "292bea24a4c456f1714742b49bed315a87dcceae28555afc15e99542562ab6a0",
+  "design_sha256": "8bec9c7c10d14b78f2fe0b270f844aa56e14b2e6f599db3975743944a5efa3f2",
+  "review_file_sha256": {
+    "solution_review_batch01.json": "d9f3261bcb5c81c70c0876a9e10e92dd9a172c302d4dc32f6b523ec4eeb5a06f",
+    "solution_review_batch02.json": "70a3da0eaf4fd80a4d7c6179b0d1f5065ba9ad2532524703a80861ec43715441"
+  },
+  "training_started": false,
+  "fresh_evaluation_protocol_ready": false,
+  "training_allowed": false
+}

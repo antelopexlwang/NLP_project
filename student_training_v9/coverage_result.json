@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "scope": "Frozen finite-event inference route; coverage and local semantics only, not a model-accuracy result",
+  "protocol_file": "protocol.json",
+  "compiler": "finite-events-v1",
+  "challenge_results": {
+    "originals": 24,
+    "simple": 16,
+    "negative_controls": 8,
+    "compiled_simple": 0,
+    "compiled_negative_controls": 0,
+    "exact_fallbacks": 24,
+    "changed_outputs": 0,
+    "branch_test": "The actual dispatcher returned an opaque stand-in for the direct output verbatim, including whitespace. For these frozen questions the routed and direct outputs are therefore identical for any direct model responses.",
+    "distinct_model_outputs_compared": false
+  },
+  "public_source_coverage": {
+    "text_normalized_groups_scanned": 4363,
+    "counting_and_probability_groups": 416,
+    "route_matches": 0,
+    "source_columns_read": ["problem", "type"],
+    "not_a_performance_benchmark": true
+  },
+  "local_verification": {
+    "unit_and_regression_tests_passed": 62,
+    "generated_grammar_cases_checked": 280,
+    "predicate_comparisons": 273980,
+    "exposed_development_replay": {"item": "V8 Q01", "checked_outcomes": 52, "change": "Restored Ace to the 52-card space and preserved the inclusive union of queens and diamonds.", "counted_as_new_evaluation": false},
+    "historical_protected_artifacts_verified_unchanged": 169
+  },
+  "model_run": {
+    "started": false,
+    "optimizer_steps": 0,
+    "new_model_outputs": 0,
+    "blocked_operation": "python -B -u student_training_v9/experiment.py remote-run",
+    "failure": "The local execution environment denied reading the existing SSH private key (PermissionError 13) before authentication.",
+    "retry_on_this_protocol": "Not recommended. Both arms provably return the same text on all 24 questions. This is a routing failure, not evidence about baseline quality."
+  },
+  "decision": "Do not enable the current narrow route as a modeling improvement. Explicit deck qualifications, separate outcome-domain sentences, ordinary event paraphrases and event composition exceed the grammar. The current challenges have been examined; changes must be evaluated on different originals."
+}

@@ -1,0 +1,8 @@
+{
+  "condition": "critique_sft",
+  "passed": true,
+  "adapter_tensors_verified": 504,
+  "training_result_sha256": "71b62d19ce5ef03d676b3c42eaefee212a475eb712d3bc9df74da980ce048f82",
+  "model_outputs_generated": false,
+  "optimizer_steps": 0
+}

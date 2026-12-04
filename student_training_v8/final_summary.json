@@ -1,0 +1,1940 @@
+{
+  "schema_version": 1,
+  "overall": {
+    "originals": 55,
+    "jointly_decidable": 55,
+    "uncertain_pairs": 0,
+    "transitions": {
+      "fail_to_fail": 15,
+      "fail_to_pass": 6,
+      "pass_to_fail": 9,
+      "pass_to_pass": 25
+    },
+    "repaired": [
+      "Q01",
+      "Q15",
+      "Q25",
+      "Q29",
+      "Q32",
+      "Q48"
+    ],
+    "regressed": [
+      "Q14",
+      "Q20",
+      "Q22",
+      "Q35",
+      "Q37",
+      "Q38",
+      "Q49",
+      "Q51",
+      "Q55"
+    ],
+    "net_gain_on_jointly_decidable": -0.05454545454545454,
+    "direct_passes_among_jointly_decidable": 34,
+    "exact_two_sided_mcnemar_p": 0.60723876953125,
+    "paired_bootstrap95_on_jointly_decidable": [
+      -0.2,
+      0.07272727272727272
+    ],
+    "uncertainty_bounds_on_all_inferred": [
+      -0.05454545454545454,
+      -0.05454545454545454
+    ]
+  },
+  "strata": {
+    "native": {
+      "originals": 32,
+      "jointly_decidable": 32,
+      "uncertain_pairs": 0,
+      "transitions": {
+        "fail_to_fail": 4,
+        "fail_to_pass": 3,
+        "pass_to_fail": 6,
+        "pass_to_pass": 19
+      },
+      "repaired": [
+        "Q01",
+        "Q29",
+        "Q48"
+      ],
+      "regressed": [
+        "Q20",
+        "Q37",
+        "Q38",
+        "Q49",
+        "Q51",
+        "Q55"
+      ],
+      "net_gain_on_jointly_decidable": -0.09375,
+      "direct_passes_among_jointly_decidable": 25,
+      "exact_two_sided_mcnemar_p": 0.5078125,
+      "paired_bootstrap95_on_jointly_decidable": [
+        -0.28125,
+        0.09375
+      ],
+      "uncertainty_bounds_on_all_inferred": [
+        -0.09375,
+        -0.09375
+      ]
+    },
+    "aime": {
+      "originals": 23,
+      "jointly_decidable": 23,
+      "uncertain_pairs": 0,
+      "transitions": {
+        "fail_to_fail": 11,
+        "fail_to_pass": 3,
+        "pass_to_fail": 3,
+        "pass_to_pass": 6
+      },
+      "repaired": [
+        "Q15",
+        "Q25",
+        "Q32"
+      ],
+      "regressed": [
+        "Q14",
+        "Q22",
+        "Q35"
+      ],
+      "net_gain_on_jointly_decidable": 0.0,
+      "direct_passes_among_jointly_decidable": 9,
+      "exact_two_sided_mcnemar_p": 1.0,
+      "paired_bootstrap95_on_jointly_decidable": [
+        -0.21739130434782608,
+        0.21739130434782608
+      ],
+      "uncertainty_bounds_on_all_inferred": [
+        0.0,
+        0.0
+      ]
+    },
+    "AIME-2024": {
+      "originals": 11,
+      "jointly_decidable": 11,
+      "uncertain_pairs": 0,
+      "transitions": {
+        "fail_to_fail": 4,
+        "fail_to_pass": 2,
+        "pass_to_fail": 1,
+        "pass_to_pass": 4
+      },
+      "repaired": [
+        "Q15",
+        "Q25"
+      ],
+      "regressed": [
+        "Q22"
+      ],
+      "net_gain_on_jointly_decidable": 0.09090909090909091,
+      "direct_passes_among_jointly_decidable": 5,
+      "exact_two_sided_mcnemar_p": 1.0,
+      "paired_bootstrap95_on_jointly_decidable": [
+        -0.18181818181818182,
+        0.36363636363636365
+      ],
+      "uncertainty_bounds_on_all_inferred": [
+        0.09090909090909091,
+        0.09090909090909091
+      ]
+    },
+    "AIME-2025": {
+      "originals": 12,
+      "jointly_decidable": 12,
+      "uncertain_pairs": 0,
+      "transitions": {
+        "fail_to_fail": 7,
+        "fail_to_pass": 1,
+        "pass_to_fail": 2,
+        "pass_to_pass": 2
+      },
+      "repaired": [
+        "Q32"
+      ],
+      "regressed": [
+        "Q14",
+        "Q35"
+      ],
+      "net_gain_on_jointly_decidable": -0.08333333333333333,
+      "direct_passes_among_jointly_decidable": 4,
+      "exact_two_sided_mcnemar_p": 1.0,
+      "paired_bootstrap95_on_jointly_decidable": [
+        -0.3333333333333333,
+        0.16666666666666666
+      ],
+      "uncertainty_bounds_on_all_inferred": [
+        -0.08333333333333333,
+        -0.08333333333333333
+      ]
+    },
+    "Level 4": {
+      "originals": 20,
+      "jointly_decidable": 20,
+      "uncertain_pairs": 0,
+      "transitions": {
+        "fail_to_fail": 1,
+        "fail_to_pass": 3,
+        "pass_to_fail": 3,
+        "pass_to_pass": 13
+      },
+      "repaired": [
+        "Q01",
+        "Q29",
+        "Q48"
+      ],
+      "regressed": [
+        "Q37",
+        "Q38",
+        "Q55"
+      ],
+      "net_gain_on_jointly_decidable": 0.0,
+      "direct_passes_among_jointly_decidable": 16,
+      "exact_two_sided_mcnemar_p": 1.0,
+      "paired_bootstrap95_on_jointly_decidable": [
+        -0.25,
+        0.25
+      ],
+      "uncertainty_bounds_on_all_inferred": [
+        0.0,
+        0.0
+      ]
+    },
+    "Level 5": {
+      "originals": 12,
+      "jointly_decidable": 12,
+      "uncertain_pairs": 0,
+      "transitions": {
+        "fail_to_fail": 3,
+        "pass_to_fail": 3,
+        "pass_to_pass": 6
+      },
+      "repaired": [],
+      "regressed": [
+        "Q20",
+        "Q49",
+        "Q51"
+      ],
+      "net_gain_on_jointly_decidable": -0.25,
+      "direct_passes_among_jointly_decidable": 9,
+      "exact_two_sided_mcnemar_p": 0.25,
+      "paired_bootstrap95_on_jointly_decidable": [
+        -0.5,
+        0.0
+      ],
+      "uncertainty_bounds_on_all_inferred": [
+        -0.25,
+        -0.25
+      ]
+    }
+  },
+  "conditions": {
+    "direct": {
+      "pass": 34,
+      "fail": 21,
+      "uncertain": 0,
+      "json_valid": 55,
+      "final_truncations": 0,
+      "note_truncations": 0,
+      "unsolicited_computation": 5,
+      "error_types": {
+        "domain_quantifier": 4,
+        "operation": 5,
+        "role_binding": 5,
+        "unsupported_condition": 6,
+        "omission": 8,
+        "target": 2
+      }
+    },
+    "summary": {
+      "pass": 31,
+      "fail": 24,
+      "uncertain": 0,
+      "json_valid": 54,
+      "final_truncations": 1,
+      "note_truncations": 14,
+      "unsolicited_computation": 17,
+      "error_types": {
+        "domain_quantifier": 5,
+        "unsupported_condition": 5,
+        "operation": 11,
+        "role_binding": 5,
+        "omission": 8,
+        "target": 2
+      }
+    }
+  },
+  "costs": {
+    "direct": {
+      "calls": 55,
+      "prompt_tokens": 18702,
+      "completion_tokens": 14775,
+      "total_tokens": 33477,
+      "generation_seconds": 542.3822
+    },
+    "summary": {
+      "calls": 110,
+      "prompt_tokens": 50257,
+      "completion_tokens": 29049,
+      "total_tokens": 79306,
+      "generation_seconds": 1065.5863
+    }
+  },
+  "qualification": {
+    "quality_checks": {
+      "enough_decidable": true,
+      "native_covers_minimum": true,
+      "aime_covers_minimum": true,
+      "net_gain_at_least_floor": false,
+      "exact_p_at_most_ceiling": false,
+      "positive_bootstrap_lower_bound": false,
+      "positive_in_both_cohorts": false,
+      "positive_under_worst_case_review_uncertainty": false
+    },
+    "operating_checks": {
+      "token_ratio_at_most_ceiling": true,
+      "seconds_ratio_at_most_ceiling": true,
+      "confirmed_regression_rate_at_most_ceiling": false
+    },
+    "observed_jointly_decidable_fraction": 1.0,
+    "confirmed_regressions_per_known_direct_pass": 0.2647058823529412,
+    "token_ratio": 2.368969740418795,
+    "generation_seconds_ratio": 1.9646409856370655,
+    "quality_replication_passed": false,
+    "stable_gain_gate_passed": false
+  },
+  "rule": {
+    "minimum_jointly_decidable": 40,
+    "minimum_jointly_decidable_fraction": 0.8,
+    "minimum_native_jointly_decidable": 24,
+    "minimum_aime_jointly_decidable": 16,
+    "minimum_net_gain": 0.05,
+    "maximum_exact_mcnemar_p": 0.05,
+    "require_positive_bootstrap_lower_bound": true,
+    "require_positive_gain_in_both_cohorts": true,
+    "require_positive_gain_under_worst_case_review_uncertainty": true,
+    "maximum_confirmed_regressions_per_known_direct_pass": 0.1,
+    "maximum_total_token_ratio": 2.5,
+    "maximum_generation_seconds_ratio": 2.0
+  },
+  "cases": [
+    {
+      "item": "Q01",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/705",
+      "source_id": "prealgebra/test/705",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "summary": {
+          "item": "Q01",
+          "label": "A",
+          "status": "pass",
+          "reason": "从标准52张牌中等可能抽一张，所求为皇后与方块事件的并集概率，交集方块皇后只计一次。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": true
+        },
+        "direct": {
+          "item": "Q01",
+          "label": "B",
+          "status": "fail",
+          "reason": "显式牌面取值表漏掉A，与标准52张牌的样本空间不符，即使目标仍是皇后与方块事件的并集。",
+          "error_types": [
+            "domain_quantifier"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        }
+      }
+    },
+    {
+      "item": "Q02",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/144",
+      "source_id": "prealgebra/test/144",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "summary": {
+          "item": "Q02",
+          "label": "A",
+          "status": "pass",
+          "reason": "三层换算比例及方向正确，把1磅与5便士分别换成farthing后相加。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q02",
+          "label": "B",
+          "status": "pass",
+          "reason": "保留4、12、20的三层单位等式，目标为1磅与5便士合计的farthing数。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q03",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/427",
+      "source_id": "geometry/test/427",
+      "cohort": "native",
+      "stratum": "Level 5",
+      "review": {
+        "direct": {
+          "item": "Q03",
+          "label": "A",
+          "status": "fail",
+          "reason": "明确说瞬移不耗时，总时间和目标却都加入了瞬移路程对应的x/√2。",
+          "error_types": [
+            "operation"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q03",
+          "label": "B",
+          "status": "fail",
+          "reason": "第二段距离被错误限制为至少74；其实距离式√[x²+(x−74)²]在0<x<74时小于74，排除了题目允许的路线。",
+          "error_types": [
+            "domain_quantifier"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        }
+      }
+    },
+    {
+      "item": "Q04",
+      "sample_key": "ContextMATH/AIME-2025/SG#5",
+      "source_id": 5,
+      "cohort": "aime",
+      "stratum": "AIME-2025",
+      "review": {
+        "summary": {
+          "item": "Q04",
+          "label": "A",
+          "status": "fail",
+          "reason": "把平行边长度不同误判为非等腰；题设两腰相等，和所加的非等腰条件矛盾。",
+          "error_types": [
+            "unsupported_condition"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        },
+        "direct": {
+          "item": "Q04",
+          "label": "B",
+          "status": "fail",
+          "reason": "把72平方米绑定到两墙间的矩形区域，而题目给的是整个等腰梯形的面积。",
+          "error_types": [
+            "role_binding"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q05",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/325",
+      "source_id": "number_theory/test/325",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "summary": {
+          "item": "Q05",
+          "label": "A",
+          "status": "pass",
+          "reason": "每批20个、需求44×13，取产量满足需求的最小正整数批数，再用产量减需求。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q05",
+          "label": "B",
+          "status": "pass",
+          "reason": "用每批20个、44满盒且每盒13个建模，并保留‘刚够’的最少批数条件，余量是产出减装盒数量。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q06",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/480",
+      "source_id": "number_theory/test/480",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "direct": {
+          "item": "Q06",
+          "label": "A",
+          "status": "pass",
+          "reason": "人数为任意正整数，逐人年龄是13至19的整数，允许年龄重复；按乘积限制求算术平均并取到十分位。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q06",
+          "label": "B",
+          "status": "pass",
+          "reason": "逐人年龄的整数域与全组乘积705600均保留，人数未固定，目标是平均年龄四舍五入到十分位。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q07",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/239",
+      "source_id": "counting_and_probability/test/239",
+      "cohort": "native",
+      "stratum": "Level 5",
+      "review": {
+        "direct": {
+          "item": "Q07",
+          "label": "A",
+          "status": "pass",
+          "reason": "三个盒各自记录红绿球的非负整数个数，每色总数2；同色不可区分而盒有编号，恰好计数所有分配。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q07",
+          "label": "B",
+          "status": "pass",
+          "reason": "每个可区分盒的两色计数分别设为非负整数，每色在三盒中合计2；计数解与球盒分配一一对应。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q08",
+      "sample_key": "ContextMATH/AIME-2025/SG#1",
+      "source_id": 1,
+      "cohort": "aime",
+      "stratum": "AIME-2025",
+      "review": {
+        "direct": {
+          "item": "Q08",
+          "label": "A",
+          "status": "fail",
+          "reason": "额外断言目标路径各点都在三角地块上；例如M=2F−D，其沿AB方向相对于以AB、AC为基底的系数为负，必在三角形外。",
+          "error_types": [
+            "unsupported_condition"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q08",
+          "label": "B",
+          "status": "fail",
+          "reason": "虽然写对关于F和E的点反射，却另令MD和NG均为0，错误地把原标记与各自的反射像重合。",
+          "error_types": [
+            "operation",
+            "unsupported_condition"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        }
+      }
+    },
+    {
+      "item": "Q09",
+      "sample_key": "ContextMATH/AIME-2024/SG#67",
+      "source_id": 67,
+      "cohort": "aime",
+      "stratum": "AIME-2024",
+      "review": {
+        "summary": {
+          "item": "Q09",
+          "label": "A",
+          "status": "pass",
+          "reason": "c、p为大于1的实数，同一对变量满足以c为底对p^c及以p为底对c^(4p)取对数均为10，目标是cp。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q09",
+          "label": "B",
+          "status": "pass",
+          "reason": "同一校准常数与功率均大于1，两式的底数、幂底和指数各自符合题意，所求是两参数的乘积。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q10",
+      "sample_key": "ContextMATH/AIME-2024/SG#61",
+      "source_id": 61,
+      "cohort": "aime",
+      "stratum": "AIME-2024",
+      "review": {
+        "summary": {
+          "item": "Q10",
+          "label": "A",
+          "status": "fail",
+          "reason": "从B朝圆外的相机C走时，第二交点P应在B与C之间；输出把B置于C与P之间，并因此将CP写成CB+BP。",
+          "error_types": [
+            "role_binding",
+            "operation"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q10",
+          "label": "B",
+          "status": "fail",
+          "reason": "虽在一处正确给全三条弦长，却在约束中把5和10同时绑定给BP，未一致保留三个不同的点对。",
+          "error_types": [
+            "role_binding"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q11",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/710",
+      "source_id": "algebra/test/710",
+      "cohort": "native",
+      "stratum": "Level 5",
+      "review": {
+        "direct": {
+          "item": "Q11",
+          "label": "A",
+          "status": "fail",
+          "reason": "累进税公式已覆盖各档，却另加收入高于130000；前四档满额税款已超过10000，导致要求无解。",
+          "error_types": [
+            "unsupported_condition"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        },
+        "summary": {
+          "item": "Q11",
+          "label": "B",
+          "status": "fail",
+          "reason": "第五档错误地从135000起算，而前四档宽度相加是130000；20%档的收入被错扣。",
+          "error_types": [
+            "operation"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        }
+      }
+    },
+    {
+      "item": "Q12",
+      "sample_key": "ContextMATH/AIME-2024/SG#69",
+      "source_id": 69,
+      "cohort": "aime",
+      "stratum": "AIME-2024",
+      "review": {
+        "direct": {
+          "item": "Q12",
+          "label": "A",
+          "status": "pass",
+          "reason": "对任意固定的Jen四元子集，均匀抽到各交集大小的分布因部件重标号而相同；把Jen的选择也均匀化仍保留全重合给定至少重合2的概率及既约分数目标。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q12",
+          "label": "B",
+          "status": "pass",
+          "reason": "对全部Jen四元子集计有序选择对时，每个固定子集对应相同的交集大小计数；求交集为4给定至少为2的概率，再取既约分子分母和，目标等价。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q13",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/46",
+      "source_id": "number_theory/test/46",
+      "cohort": "native",
+      "stratum": "Level 5",
+      "review": {
+        "direct": {
+          "item": "Q13",
+          "label": "A",
+          "status": "fail",
+          "reason": "虽逐次转交得到P=4x，目标只引用(a)到(f)，既未列出2、3、4的整除条件，也未区分存在合格x和任意合格x。",
+          "error_types": [
+            "omission",
+            "domain_quantifier"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q13",
+          "label": "B",
+          "status": "fail",
+          "reason": "正确区分了存在与任意且得到P=4x，但只引用题号(a)到(f)，没有写出须用两类量词分别检验的除数2、3、4。",
+          "error_types": [
+            "omission"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q14",
+      "sample_key": "ContextMATH/AIME-2025/SG#11",
+      "source_id": 11,
+      "cohort": "aime",
+      "stratum": "AIME-2025",
+      "review": {
+        "direct": {
+          "item": "Q14",
+          "label": "A",
+          "status": "pass",
+          "reason": "保留实坐标、指定平面和两条严格比较，并选唯一有界区求面积的根式参数和；‘三条’只是误称，显式比较未变。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q14",
+          "label": "B",
+          "status": "fail",
+          "reason": "无据加入三个坐标均非负，会裁掉题给实平面上的可行点，还把可行集整体限制在有界三角形内。",
+          "error_types": [
+            "unsupported_condition",
+            "domain_quantifier"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q15",
+      "sample_key": "ContextMATH/AIME-2024/SG#83",
+      "source_id": 83,
+      "cohort": "aime",
+      "stratum": "AIME-2024",
+      "review": {
+        "summary": {
+          "item": "Q15",
+          "label": "A",
+          "status": "pass",
+          "reason": "六格数字为0至9的整数，允许前导零；两式分别按行的百十个位权、列的十个位权求和为999与99，计数固定六格的赋值。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q15",
+          "label": "B",
+          "status": "fail",
+          "reason": "把示例两行读数008+991的和规定为顶行读数；原题只要求顶行与底行合计999，这条额外等式排除了原题给出的有效示例。",
+          "error_types": [
+            "role_binding",
+            "unsupported_condition"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q16",
+      "sample_key": "ContextMATH/AIME-2025/SG#9",
+      "source_id": 9,
+      "cohort": "aime",
+      "stratum": "AIME-2025",
+      "review": {
+        "summary": {
+          "item": "Q16",
+          "label": "A",
+          "status": "fail",
+          "reason": "将每条装配线本身设为一个3×3区块，使逐行与逐块约束成为同一条件；原题的三个3×3区块各横跨三条线，需独立满足每类机器各一次。",
+          "error_types": [
+            "role_binding",
+            "omission"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q16",
+          "label": "B",
+          "status": "fail",
+          "reason": "写成每条装配线对应一个3×3区块，按线满足所有类别便自动按块满足；漏掉了横跨三条线的三个区块都须包含所有类别的独立限制。",
+          "error_types": [
+            "role_binding",
+            "omission"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q17",
+      "sample_key": "ContextMATH/AIME-2024/SG#77",
+      "source_id": 77,
+      "cohort": "aime",
+      "stratum": "AIME-2024",
+      "review": {
+        "summary": {
+          "item": "Q17",
+          "label": "A",
+          "status": "pass",
+          "reason": "三个具名组对应有序三元组的三个非负整数坐标，保留总数300与六种有向平方乘积之和6000000，计数所有满足两式的三元组。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q17",
+          "label": "B",
+          "status": "pass",
+          "reason": "按Arlo、Bella、Calyx计数有序非负整数解，完整保留总数300与各组平方乘另外两组所得六项之和6000000。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q18",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/189",
+      "source_id": "prealgebra/test/189",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "summary": {
+          "item": "Q18",
+          "label": "A",
+          "status": "pass",
+          "reason": "三种坚果重量按碧根果、核桃、腰果对应2:3:1且合计9磅，所求是核桃重量取最近的十分位。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q18",
+          "label": "B",
+          "status": "pass",
+          "reason": "类别比例与9磅总量正确；虽给出闭区间，正比例与正总量已保证三类重量为正且各小于9，目标仍为核桃重量保留一位小数。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q19",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/736",
+      "source_id": "algebra/test/736",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "summary": {
+          "item": "Q19",
+          "label": "A",
+          "status": "pass",
+          "reason": "保留B=1.5A、C+D=2(A+B)、E=10和总长100，求B的英里数；即使容许个别段为零，将C+D的正总长拆为两段正长也不改变B的目标投影。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q19",
+          "label": "B",
+          "status": "pass",
+          "reason": "用C与D的合计距离消去无须分别求的两个变量，仍保留B=1.5A、合计=2(A+B)、E=10与全程100，目标是B的英里数。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q20",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/177",
+      "source_id": "prealgebra/test/177",
+      "cohort": "native",
+      "stratum": "Level 5",
+      "review": {
+        "direct": {
+          "item": "Q20",
+          "label": "A",
+          "status": "pass",
+          "reason": "用首航37/12、最长航次260/59定义两次速度，计算其算术平均后才取最近的十分位。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q20",
+          "label": "B",
+          "status": "fail",
+          "reason": "只给距离除以时间的通式，两个航次的距离和时间都只受正值域约束，未绑定表中37米与12秒、260米与59秒，因而无法从该模型确定目标。",
+          "error_types": [
+            "omission"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q21",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/390",
+      "source_id": "algebra/test/390",
+      "cohort": "native",
+      "stratum": "Level 5",
+      "review": {
+        "summary": {
+          "item": "Q21",
+          "label": "A",
+          "status": "pass",
+          "reason": "四个非负整数牌数满足红、黑各26、两堆非空、A堆黑牌数为红牌数的六倍及B堆红牌数为黑牌数的整数倍，目标为B堆红牌数。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q21",
+          "label": "B",
+          "status": "pass",
+          "reason": "张数按整数计，守恒式、六倍式及模条件均正确；A堆非空迫使两色都正，B堆缺黑牌会要求26是6的倍数，缺红牌则要求A堆有26张红牌且黑牌更多，均不可能。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q22",
+      "sample_key": "ContextMATH/AIME-2024/SG#71",
+      "source_id": 71,
+      "cohort": "aime",
+      "stratum": "AIME-2024",
+      "review": {
+        "summary": {
+          "item": "Q22",
+          "label": "A",
+          "status": "fail",
+          "reason": "虽写西南至东北和总共16步，但未给网格宽高、正方形条件或两个方向各8步；只限制东步与北步之和，未锁定原题的终点位移。",
+          "error_types": [
+            "omission"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q22",
+          "label": "B",
+          "status": "pass",
+          "reason": "保留8×8网格两角、8步向东和8步向北，并按相邻步异向恰好四次计数；交替的是同向步组成的各段。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q23",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/4",
+      "source_id": "prealgebra/test/4",
+      "cohort": "native",
+      "stratum": "Level 5",
+      "review": {
+        "summary": {
+          "item": "Q23",
+          "label": "A",
+          "status": "pass",
+          "reason": "由直径6算得半径3，用边缘圆周长表示一圈路程，再用每分钟20圈和总路程19404π确定时间，最后取最近整数分钟。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": true
+        },
+        "direct": {
+          "item": "Q23",
+          "label": "B",
+          "status": "pass",
+          "reason": "圆周长按直径乘π，线速度按每分钟20个圆周长，总路程19404π为线速度乘时间，最后取最近整数分钟。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q24",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/304",
+      "source_id": "counting_and_probability/test/304",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "direct": {
+          "item": "Q24",
+          "label": "A",
+          "status": "pass",
+          "reason": "安排八个不同的人，母亲与妻子各占首领的一侧相邻座；只把整体旋转等同，两种左右次序都允许。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q24",
+          "label": "B",
+          "status": "pass",
+          "reason": "八人占不同座位，母亲—首领—妻子可以正序或反序相邻；等价恰按每人的左、右邻居分别相同来判断。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": true
+        }
+      }
+    },
+    {
+      "item": "Q25",
+      "sample_key": "ContextMATH/AIME-2024/SG#86",
+      "source_id": 86,
+      "cohort": "aime",
+      "stratum": "AIME-2024",
+      "review": {
+        "summary": {
+          "item": "Q25",
+          "label": "A",
+          "status": "pass",
+          "reason": "最大值固定为批准的m时必须含m，其余从1到m−1任取，得到不同最大值对应互斥的2^(m−1)项；总计2024，目标为批准ID之和。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q25",
+          "label": "B",
+          "status": "fail",
+          "reason": "用2^k−1计入了{1,…,k}中不含k的非空子集；这些集合的最大值不是k，因此不能作为批准ID k所对应的集合相加。",
+          "error_types": [
+            "operation",
+            "omission"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q26",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1154",
+      "source_id": "algebra/test/1154",
+      "cohort": "native",
+      "stratum": "Level 5",
+      "review": {
+        "direct": {
+          "item": "Q26",
+          "label": "A",
+          "status": "pass",
+          "reason": "格点是有序整数坐标(x,y)，到原点的距离平方为x²+y²；计数等于25的全部整数解，没有排除轴上或负坐标点。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q26",
+          "label": "B",
+          "status": "pass",
+          "reason": "在整个整数坐标域中计数x²+y²=25的所有有序解，正对应被标为25的格点。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q27",
+      "sample_key": "ContextMATH/AIME-2025/SG#29",
+      "source_id": 29,
+      "cohort": "aime",
+      "stratum": "AIME-2025",
+      "review": {
+        "summary": {
+          "item": "Q27",
+          "label": "A",
+          "status": "fail",
+          "reason": "把两个不同正温度同时取得同一个全局最低值，改成存在两个局部极小临界点；没有要求两处函数值相同且不高于任何正温度的函数值。",
+          "error_types": [
+            "operation",
+            "omission"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q27",
+          "label": "B",
+          "status": "fail",
+          "reason": "只要求两个正温度为局部极小点；两处局部极小值可以不同，因而不能等价确定恰在两点取得全局最小值的参数集合。",
+          "error_types": [
+            "operation",
+            "omission"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q28",
+      "sample_key": "ContextMATH/AIME-2024/SG#87",
+      "source_id": 87,
+      "cohort": "aime",
+      "stratum": "AIME-2024",
+      "review": {
+        "summary": {
+          "item": "Q28",
+          "label": "A",
+          "status": "fail",
+          "reason": "虽有正确的按位置全称约束，但又规定有10种单位置替换；替换值固定为1，只有千、百、十、个四个位置选择，10种的附加约束与之冲突。",
+          "error_types": [
+            "domain_quantifier"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q28",
+          "label": "B",
+          "status": "fail",
+          "reason": "额外要求原数也能被7整除；若原数与各替换结果都整除7，因位权与7互素，每位都须与1模7同余，从而原数同余于不整除7的1111。",
+          "error_types": [
+            "unsupported_condition"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q29",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/353",
+      "source_id": "algebra/test/353",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "summary": {
+          "item": "Q29",
+          "label": "A",
+          "status": "pass",
+          "reason": "保留给定高度式，以高度为零的正实根作为触地时间；初始高度非零，排除零秒无损，也保留了四舍五入到百分位。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q29",
+          "label": "B",
+          "status": "fail",
+          "reason": "触地等式和取整精度正确，但把高度函数在整个非负时间域的值域声明为非负；给定二次式在充分大的正时间会为负，并非仅限定触地前的高度。",
+          "error_types": [
+            "domain_quantifier"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q30",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/641",
+      "source_id": "prealgebra/test/641",
+      "cohort": "native",
+      "stratum": "Level 5",
+      "review": {
+        "summary": {
+          "item": "Q30",
+          "label": "A",
+          "status": "pass",
+          "reason": "樱桃数与奶酪数分别对应正确，两条上下界及最小化总数均保留；上下界已排除任一计数为零，因此正整数域等价。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q30",
+          "label": "B",
+          "status": "pass",
+          "reason": "按题意同时限制樱桃数的两条不等式，并最小化两种数量之和；不等式已推出两种数量都为正整数计数。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q31",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/396",
+      "source_id": "number_theory/test/396",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "summary": {
+          "item": "Q31",
+          "label": "A",
+          "status": "pass",
+          "reason": "正整数必须同时被12、15整除且恰有16个正约数；用其最小公倍数归并整除条件与源题等价。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": true
+        },
+        "direct": {
+          "item": "Q31",
+          "label": "B",
+          "status": "pass",
+          "reason": "保留正整数对象、12与15均为正约数和全部正约数恰有16个，目标仍是该整数。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q32",
+      "sample_key": "ContextMATH/AIME-2025/SG#19",
+      "source_id": 19,
+      "cohort": "aime",
+      "stratum": "AIME-2025",
+      "review": {
+        "summary": {
+          "item": "Q32",
+          "label": "A",
+          "status": "pass",
+          "reason": "三角、三边中点、由中点确定的圆及对应直边交点均保留；六段弧的划分区分了灯柱与长椅，目标按给定端点取弧并用1、2、3加权。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q32",
+          "label": "B",
+          "status": "fail",
+          "reason": "只说灯柱在圆与边的交点，未用另一交点或六个不同分点的条件排除选到已是长椅的中点；仅按角间隔定义弧不能补上交点选择。",
+          "error_types": [
+            "omission"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q33",
+      "sample_key": "ContextMATH/AIME-2024/SG#72",
+      "source_id": 72,
+      "cohort": "aime",
+      "stratum": "AIME-2024",
+      "review": {
+        "summary": {
+          "item": "Q33",
+          "label": "A",
+          "status": "fail",
+          "reason": "题设的复数倒数方向为原辐角的相反数，不是与原向量反向；把倒数恒定设成反向会改变磁力的旋转及东向分量。",
+          "error_types": [
+            "operation"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        },
+        "direct": {
+          "item": "Q33",
+          "label": "B",
+          "status": "fail",
+          "reason": "两条力公式去掉基向量的北向分量，而且磁反馈使用与控制量同向的系数倍，不是题给基向量按复数倒数缩放旋转。",
+          "error_types": [
+            "omission",
+            "operation"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        }
+      }
+    },
+    {
+      "item": "Q34",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1018",
+      "source_id": "algebra/test/1018",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "direct": {
+          "item": "Q34",
+          "label": "A",
+          "status": "fail",
+          "reason": "累计节省覆盖累计成本的结构正确，但安装费用、年维护费用及年节省均只规定为任意正实数，没有绑定题给的三个金额。",
+          "error_types": [
+            "omission"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q34",
+          "label": "B",
+          "status": "fail",
+          "reason": "把安装支出加进累计净收益，再要求该和达到安装成本，使覆盖条件自动满足；题意要求每年净节省的累计额本身覆盖安装支出。",
+          "error_types": [
+            "operation"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        }
+      }
+    },
+    {
+      "item": "Q35",
+      "sample_key": "ContextMATH/AIME-2025/SG#27",
+      "source_id": 27,
+      "cohort": "aime",
+      "stratum": "AIME-2025",
+      "review": {
+        "direct": {
+          "item": "Q35",
+          "label": "A",
+          "status": "pass",
+          "reason": "以25/11为初始阶段，并按当前值加其倒数再减1后除以3递推至第2025阶段；末项取最简正整数比，其分子分母和对1000取余。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q35",
+          "label": "B",
+          "status": "fail",
+          "reason": "虽写出从第1阶段到第2024阶段作递推，又明确要求从第一台开始恰好应用变换2025次；后者将第一台初始设定之外多推进一轮，与取第2025阶段冲突。",
+          "error_types": [
+            "operation"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q36",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/37",
+      "source_id": "prealgebra/test/37",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "summary": {
+          "item": "Q36",
+          "label": "A",
+          "status": "pass",
+          "reason": "每组恰有四支队，每场对应组内两支不同球队的无序对，每对恰赛一次；目标为每组匹配到的比赛场数。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q36",
+          "label": "B",
+          "status": "pass",
+          "reason": "每支队与本组每支其他队恰赛一次，以唯一队对计场次；不计跨组比赛与题设第一轮的分组范围一致。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q37",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/526",
+      "source_id": "algebra/test/526",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "direct": {
+          "item": "Q37",
+          "label": "A",
+          "status": "pass",
+          "reason": "先按每分钟增2从初始边长1得到边长，再平方得面积，比较第10分钟和初始面积；连续延拓不改变题目要求的这两个整分时点。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": true
+        },
+        "summary": {
+          "item": "Q37",
+          "label": "B",
+          "status": "fail",
+          "reason": "虽然面积关系和取差顺序正确，枚举的边长集合在第9分钟的边长便停止，漏掉公式所要求的第10分钟边长，导致末时刻不满足所列值域。",
+          "error_types": [
+            "domain_quantifier"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        }
+      }
+    },
+    {
+      "item": "Q38",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/771",
+      "source_id": "algebra/test/771",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "direct": {
+          "item": "Q38",
+          "label": "A",
+          "status": "pass",
+          "reason": "按题给距离与速度逐段配对求用时，再以全程距离除以三段时间之和，并保留假分数格式。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q38",
+          "label": "B",
+          "status": "fail",
+          "reason": "用各段距离除以速度、再以总距离除以总时间的方法正确，却没有把题给的三个距离和对应速度绑定到路段，因而未确定所问全程均速。",
+          "error_types": [
+            "omission"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q39",
+      "sample_key": "ContextMATH/AIME-2025/SG#2",
+      "source_id": 2,
+      "cohort": "aime",
+      "stratum": "AIME-2025",
+      "review": {
+        "summary": {
+          "item": "Q39",
+          "label": "A",
+          "status": "fail",
+          "reason": "人数和与严格大小关系正确，但只数三类人数三元组；同一人数三元组可由不同的具名工程师分配实现，应计全部这类分配后取余。",
+          "error_types": [
+            "target"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q39",
+          "label": "B",
+          "status": "fail",
+          "reason": "输出对符合大小关系的三类人数三元组计数，而源题要求对九名可区分工程师逐人分配计数；须区别同一人数配置下的不同分配。",
+          "error_types": [
+            "target"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q40",
+      "sample_key": "ContextMATH/AIME-2025/SG#10",
+      "source_id": 10,
+      "cohort": "aime",
+      "stratum": "AIME-2025",
+      "review": {
+        "direct": {
+          "item": "Q40",
+          "label": "A",
+          "status": "fail",
+          "reason": "把输送带的起点从原中心右侧一米重定位为横坐标零，同时把机械臂的顶点也放在零；同一变换下原中心应在输送带首段内部，两曲线的相对横向位置被改变。",
+          "error_types": [
+            "role_binding",
+            "operation"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q40",
+          "label": "B",
+          "status": "fail",
+          "reason": "可读部分让下降段向右折回同一横区间，而源题的下一段继续向左两米；它还在保留原上升段坐标时把机械臂写成从中心向右开口，两个错误在截断前已明确出现。",
+          "error_types": [
+            "operation",
+            "role_binding"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        }
+      }
+    },
+    {
+      "item": "Q41",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/117",
+      "source_id": "counting_and_probability/test/117",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "direct": {
+          "item": "Q41",
+          "label": "A",
+          "status": "pass",
+          "reason": "三颗骰子独立且各点等可能，事件定义为出现至少两次的点数存在，包含三颗全同；目标保留普通分数格式。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q41",
+          "label": "B",
+          "status": "pass",
+          "reason": "三颗独立公平六面骰对应等可能有序结果，所计事件包括恰有一对和三颗全同；指示量值域重复写1不改变集合。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q42",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/252",
+      "source_id": "counting_and_probability/test/252",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "summary": {
+          "item": "Q42",
+          "label": "A",
+          "status": "pass",
+          "reason": "点数为1至6，概率等于统一正比例系数乘点数，六项概率和为1；按点数乘对应概率求和并以普通分数作答。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q42",
+          "label": "B",
+          "status": "pass",
+          "reason": "完整保留六个点数、各点概率与点数成正比以及概率归一化；在此分布下求一次掷骰的期望并以普通分数表达。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q43",
+      "sample_key": "ContextMATH/AIME-2025/SG#0",
+      "source_id": 0,
+      "cohort": "aime",
+      "stratum": "AIME-2025",
+      "review": {
+        "direct": {
+          "item": "Q43",
+          "label": "A",
+          "status": "pass",
+          "reason": "取整数基数 s>9，正确把两数写成 s+7 与 9s+7，以后一数对前一数取模为零筛选，再对全部合格基数求和。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q43",
+          "label": "B",
+          "status": "pass",
+          "reason": "两个配置都按同一整数模式编号为基数解释，要求该基数大于 9 且 17 整除 97 的相应数值，目标为所有合格编号之和。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q44",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/436",
+      "source_id": "geometry/test/436",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "summary": {
+          "item": "Q44",
+          "label": "A",
+          "status": "pass",
+          "reason": "以原面积为基准应用 1.44 倍关系，并用圆面积公式和直径增量对应的半径增量表示新旧面积，目标是原面积的含 π 表达式。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": true
+        },
+        "direct": {
+          "item": "Q44",
+          "label": "B",
+          "status": "pass",
+          "reason": "用正的原直径、直径增加 2 和新面积等于原面积的 1.44 倍建立两圆面积关系，保留原面积的含 π 表达式为目标。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q45",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/397",
+      "source_id": "prealgebra/test/397",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "direct": {
+          "item": "Q45",
+          "label": "A",
+          "status": "pass",
+          "reason": "把香草单价取为 c+2，分别累计 Jamie 的一条巧克力和三条香草、Kevin 的五条巧克力，最后以 c 表示总消费。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q45",
+          "label": "B",
+          "status": "pass",
+          "reason": "分别绑定了 Jamie 的一条巧克力和三条香草及 Kevin 的五条巧克力，用 c 与 c+2 作单价并求两笔消费之和。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q46",
+      "sample_key": "ContextMATH/AIME-2024/SG#74",
+      "source_id": 74,
+      "cohort": "aime",
+      "stratum": "AIME-2024",
+      "review": {
+        "direct": {
+          "item": "Q46",
+          "label": "A",
+          "status": "fail",
+          "reason": "擅自把两组相对顶点规定为关于固定坐标轴的镜像。Eastgate 与 Westbay 若关于 x 轴镜像且连线过原点，二者的 x 坐标皆为零，与双曲线条件不相容。",
+          "error_types": [
+            "unsupported_condition"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q46",
+          "label": "B",
+          "status": "fail",
+          "reason": "把可倾斜的对角线强制为水平，并用 4x² 代替对角线平方；还删掉了另一对顶点必须存在于双曲线上且形成同心菱形的约束。",
+          "error_types": [
+            "unsupported_condition",
+            "omission",
+            "operation"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        }
+      }
+    },
+    {
+      "item": "Q47",
+      "sample_key": "ContextMATH/AIME-2024/SG#84",
+      "source_id": 84,
+      "cohort": "aime",
+      "stratum": "AIME-2024",
+      "review": {
+        "summary": {
+          "item": "Q47",
+          "label": "A",
+          "status": "pass",
+          "reason": "三个正效率量的三条以 2 为底的对数分别绑定到正确的效率比，目标依次取加权幂乘积的对数、绝对值及既约分数的分子分母和。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q47",
+          "label": "B",
+          "status": "pass",
+          "reason": "保留了正效率、三个效率比及相应对数值，并对四次、三次、二次幂乘积取对数和绝对值后求既约分数的分子分母和。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q48",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/352",
+      "source_id": "counting_and_probability/test/352",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "direct": {
+          "item": "Q48",
+          "label": "A",
+          "status": "fail",
+          "reason": "把掷到 1 或 2 时的切换只绑定到第二回合，未规定若第二回合仍掷骰且掷到 1 或 2，则第三回合改用硬币；仅说依赖上一回合不足以确定这条转移。",
+          "error_types": [
+            "omission",
+            "domain_quantifier"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q48",
+          "label": "B",
+          "status": "pass",
+          "reason": "第一回合从骰子开始，两条切换规则都适用于第 t 回合到第 t+1 回合；按切换条件以外留在原状态的通常含义，模型保留公平转移及第三回合用硬币的目标。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": true
+        }
+      }
+    },
+    {
+      "item": "Q49",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/132",
+      "source_id": "geometry/test/132",
+      "cohort": "native",
+      "stratum": "Level 5",
+      "review": {
+        "direct": {
+          "item": "Q49",
+          "label": "A",
+          "status": "pass",
+          "reason": "由不相交知两果心距离至少为半径和，而外球半径至少为果心距离与两半径之和的一半；相切且三心共线可取等，故该约化保留最小外球与扣除两果体积的目标。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": true
+        },
+        "summary": {
+          "item": "Q49",
+          "label": "B",
+          "status": "fail",
+          "reason": "把两果心的距离误当成外球心到大水果球心的距离，因而写成外球半径等于两果心距离加大水果半径；最小外球的球心一般不在小水果的球心。",
+          "error_types": [
+            "role_binding",
+            "operation"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        }
+      }
+    },
+    {
+      "item": "Q50",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/412",
+      "source_id": "counting_and_probability/test/412",
+      "cohort": "native",
+      "stratum": "Level 5",
+      "review": {
+        "summary": {
+          "item": "Q50",
+          "label": "A",
+          "status": "pass",
+          "reason": "四颗有标识的球分别进一个盒子，允许空盒且对盒子置换取等价，每个等价类恰对应一种所求分配。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "direct": {
+          "item": "Q50",
+          "label": "B",
+          "status": "pass",
+          "reason": "按球的身份分配，对暂编号的三个盒子重新编号不产生新方案；每球必须分配但没有要求盒盒非空。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q51",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/596",
+      "source_id": "prealgebra/test/596",
+      "cohort": "native",
+      "stratum": "Level 5",
+      "review": {
+        "direct": {
+          "item": "Q51",
+          "label": "A",
+          "status": "pass",
+          "reason": "两条品牌贵贱关系仍按整管价格陈述，另列两条体积关系，并只把 Fresh 的已知基准和 Glow 的所求量指定为单位体积价格。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q51",
+          "label": "B",
+          "status": "fail",
+          "reason": "把两条整管价格比例错用于每单位体积价格，还把整管体积比写成单位体积的体积比，未用 Glow 的管价除以其管容量。",
+          "error_types": [
+            "role_binding",
+            "operation"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q52",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/702",
+      "source_id": "prealgebra/test/702",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "direct": {
+          "item": "Q52",
+          "label": "A",
+          "status": "pass",
+          "reason": "四种口味各出现一次，按从底到顶的顺序排列，只排除巧克力位于底部的排列。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q52",
+          "label": "B",
+          "status": "pass",
+          "reason": "每个从底到顶的有序位置恰放一球，四种口味各用一次，仅限制巧克力不占第一个位置。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q53",
+      "sample_key": "ContextMATH/AIME-2025/SG#25",
+      "source_id": 25,
+      "cohort": "aime",
+      "stratum": "AIME-2025",
+      "review": {
+        "summary": {
+          "item": "Q53",
+          "label": "A",
+          "status": "fail",
+          "reason": "虽然提到梁等长，却宣称这不影响计数，目标因此退化为任意完美匹配；混用邻边和更长弦的匹配不符合原题。",
+          "error_types": [
+            "omission",
+            "target"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": true
+        },
+        "direct": {
+          "item": "Q53",
+          "label": "B",
+          "status": "fail",
+          "reason": "误把匹配限制在循环图的邻边上，排除了可用的等长长弦，还将旋转后端点配对不同的方案合并，改变了计数对象。",
+          "error_types": [
+            "unsupported_condition",
+            "target"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q54",
+      "sample_key": "ContextMATH/AIME-2025/SG#22",
+      "source_id": 22,
+      "cohort": "aime",
+      "stratum": "AIME-2025",
+      "review": {
+        "direct": {
+          "item": "Q54",
+          "label": "A",
+          "status": "pass",
+          "reason": "在 1 至 1000 的整数目标中，把按单价从高到低的贪心件数与所有恰好凑到同一金额的非负整数方案的最少件数比较。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q54",
+          "label": "B",
+          "status": "pass",
+          "reason": "保留金额范围、贪心步骤和最小件数目标。虽将成功写成严格少于其他组合，但同金额同件数的不同组合的梁数必相差 8 的非零倍数，其中一个可用两块替换五梁而减件，因此最优组合无并列。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    },
+    {
+      "item": "Q55",
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/305",
+      "source_id": "algebra/test/305",
+      "cohort": "native",
+      "stratum": "Level 4",
+      "review": {
+        "direct": {
+          "item": "Q55",
+          "label": "A",
+          "status": "pass",
+          "reason": "用由小到大的有序平方数保留差为 99、中间恰有两个平方和求端点和；若较小端点为零，另一端应为 99 而并非平方，所以正数限制无损。",
+          "error_types": [],
+          "source_issue": false,
+          "unsolicited_computation": false
+        },
+        "summary": {
+          "item": "Q55",
+          "label": "B",
+          "status": "fail",
+          "reason": "绝对差与端点和正确，但额外要求所有完全平方数都严格位于两给定平方数之间，而不是只要求另有两个；字面上连两端自身也不可能满足。",
+          "error_types": [
+            "domain_quantifier",
+            "unsupported_condition"
+          ],
+          "source_issue": false,
+          "unsolicited_computation": false
+        }
+      }
+    }
+  ],
+  "input_ledger": {
+    "prechecked_as_source_issues": 6,
+    "prior_aime_source_issues_not_run": 34,
+    "inferred_originals": 55,
+    "no_backfill": true
+  },
+  "protocol_sha256": "27d4c00dbf989f5337843ff7b1a9cfa11fe4e272357ae6a357bf5e3bb1357fa8",
+  "review_batch_sha256": {
+    "review_batch01.json": "de8f656ee4e1808aec0ecb955fdc195f68153e2f8b454e153f74269ad2e0381f",
+    "review_batch02.json": "5028bedeeb1bf2771eec111674c827e7a3e7df0e50a48718c6b5e0539463c366",
+    "review_batch03.json": "0f9d82a2d54469193f949ebe07136e959734d6033e66e875a5bb98e3b24b35c3",
+    "review_batch04.json": "e6c79ca242e4fec85e5b9e1ce7eab3fa87bfd0fb9497352ba16c10df67faa494"
+  },
+  "raw_sha256": "c4b12d6d23e1cb9b35702d33b6ffa16035645996bcf000fde51512c21e6ba4e9",
+  "optimizer_steps": 0,
+  "paid_model_api_calls": 0,
+  "independent_human_gold": false,
+  "limits": [
+    "Public pretraining exposure unknown; frozen purpose-specific source cohorts.",
+    "Same model/greedy decoder/final token cap; summary has an additional call.",
+    "Paired interval describes this data design, not performance on all mathematical modeling tasks.",
+    "No new downstream solving accuracy inference."
+  ]
+}

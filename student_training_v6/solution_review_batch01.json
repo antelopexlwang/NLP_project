@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "batch": 1,
+  "source_solutions_sha256": "40b574f2ed123b64c8f8bbd2e81dab89d4f42293e73a2542298988542bde29ab",
+  "heldout_solutions_used": false,
+  "old_model_outputs_or_scores_used_as_gold": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 12,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG明确定义正整数、整除且严格小于总额，并要求连续两次求真因子和；题解将284分解为2²×71，先求220，再用220=2²×5×11求第二次和。数值、两阶段次序和目标完全对应，不依赖电气物理条件。",
+      "warnings": []
+    },
+    {
+      "source_id": 24,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG与原题均为每年年末投入20000、第三次投入后至少66200；三笔款分别增长两年、一年和零年。r由题解明确定义为年增长/利率，x=1+r；在通常非负资金增长因子的金融域内，二次不等式的最小可行增长率及所要求的百分数格式一致。已核验边界现金流恰达目标。",
+      "warnings": ["题解排除负增长因子分支时仅写‘寻找利率百分数’；这里按资金年度增长因子非负的通常含义理解，不把负因子反复变号当作投资收益模型。"]
+    },
+    {
+      "source_id": 34,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG唯一变化参数是共同边长，可直接对应x；单个立方体贡献为10x³−1/(2x²)，五个相同单元相乘正是五次幂，目标是展开式中与边长无关的项。题解选择两项x³及三项x⁻²，指数抵消与组合系数均正确；边长为正不改变常数项。",
+      "warnings": []
+    },
+    {
+      "source_id": 44,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG三段位移是原方向共1英里、垂直方向3/4英里，旋转或选择左/右转均不改变直线距离。原题解正文已给出这两条直角边，并将A、B用于起止位置，足以独立应用勾股定理；Bill可按唯一行进者角色对应rover。小数与四舍五入目标一致。",
+      "warnings": ["题解附有Asymptote示意图并提及左右两图，但起止角色、两条边长与全部计算均由正文给出，不需要渲染图或补充图上条件。"]
+    },
+    {
+      "source_id": 55,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG明确原信号是多项式、滤波器为输入频率减1、总信号为给定四次多项式，Complexity就是次数；f可唯一对应原信号。非零多项式乘积的次数相加得到四次减一次，且已检验给定总信号在输入1处为零，题设存在性没有矛盾。",
+      "warnings": []
+    },
+    {
+      "source_id": 62,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG逐分量给出(2x+3y,−2y)，要求对所有二维输入力成立的最小正实数倍率；题解明确v=(x,y)，使用欧氏大小，量词与目标一致。判别式得到最大平方倍率16；独立检验16(x²+y²)−(4x²+12xy+13y²)=3(2x−y)²，且(1,2)达到等号。",
+      "warnings": ["商式仅适用于非零输入向量；零向量原不等式显然成立，不影响最小常数。SG‘水平平面’的措辞按其随后明确给出的两个平面分量理解。"]
+    },
+    {
+      "source_id": 67,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG的南北间距变为原来的3/5，东西间距增加原间距的一半，与原题两条矩形尺度分别乘0.6、1.5等价。A由题解定义为原正方形面积，面积比例0.9与所求相对原面积的减少百分比一致。",
+      "warnings": []
+    },
+    {
+      "source_id": 84,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG的时间、源信号常数A和滤波器系数B分别唯一对应t、a、b；两多项式、乘积五个系数及所求常数之和完全一致。题解比较常数项和一次项得到参数，并已独立检查所得参数也满足其余系数。大小写映射不需要改变数学任务。",
+      "warnings": []
+    },
+    {
+      "source_id": 85,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "挖掘固定圆截面隧道与在固定圆截面水箱内增加液位，均满足一小时新增体积=πr²×一小时轴向增长；SG给出同样的20π立方米/小时和4米/小时。题解已定义r、体积及高度差，水位变化可唯一对应钻进长度，半径正值及最简根式目标相同，无须额外储水假设。",
+      "warnings": []
+    },
+    {
+      "source_id": 88,
+      "decision": "invalid_solution",
+      "solution_correct": false,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG温度取整个实数范围，两个分支及阈值与原题相同，a、x可分别唯一对应灵敏度和外温。但题解在尚未确定a符号时宣称抛物线分支只取非负值，并据此断言必须a>0，这个必要性结论错误：a=−1时，x<−1分支−x−2的值域为(−1,+∞)，x≥−1分支−x²的值域为(−∞,0]，两者已经覆盖全部实数。虽正参数分析所得最大值仍可正确，不能以最终数相同接受含错误域排除的原生推导。",
+      "warnings": ["线性分支x<a的端点不包含在该分支值域内，原文将其写成小于等于。","附图代码使用0.5a(x−a)²+a³而非原定义ax²，不能当作精确函数图；图并非上述代数审核所必需。","建议主助手核查错误必要条件是否属于必须修复的实质性论证错误；本批不改写题解。"]
+    },
+    {
+      "source_id": 93,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG稳定值为零的边界方程、水平/垂直坐标的平方与线性系数，以及半径1均与原题一致；x、y、c分别唯一对应两坐标和调节常数。配方得到中心平移后的平方和=34−c，令其等于半径平方的推导正确。米只是坐标的名义长度单位，不更改条件。",
+      "warnings": []
+    },
+    {
+      "source_id": 103,
+      "decision": "invalid_solution",
+      "solution_correct": false,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG保留人口水平[0,1]、繁殖因子[0,4]、一步不等于原值而两步返回的存在量词，λ、x、f角色清楚，分解和排除固定点的主要思路正确。但原生题解最后用于界定根位置的式子明确写成(λ²+λ)/λ=1+1/λ<4/3；左端实际是λ+1，λ=4时为5而非5/4，按原文不等式不成立。前文曾正确给出根和分母λ²，因此这是可定位的分母笔误，不表明最终参数区间错误；仍不将含假等式的原文直接认作正确辅助监督，也不在本批替它改写。",
+      "warnings": ["此项是局部公式笔误，主助手应核查是否按统一口径转为needs_adaptation，而非与整体解法错误混为一谈。","已用授权训练题的代数独立检查主要分解、边界排除及部分可行二周期；没有查阅答案网站或其他题解。"]
+    },
+    {
+      "source_id": 123,
+      "decision": "needs_adaptation",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": false,
+      "note": "SG已给出6与8的直角三角形、两条中线交点及同一个四边形目标，数学条件足以确定面积。原题解的三角形相减与数值正确，但A/B/C/D/E/F、x轴和F纵坐标2依赖原题图的标记及坐标，正文没有建立它们与公园角点/中点/交点的对应，也没有说明交点纵坐标为何为2。需显式图形角色映射并说明中线交点或联立直线计算，才能作为无需原图的SG监督；不因结果吻合把2作为SG新给定。",
+      "warnings": ["原题Asymptote代码含F=(8/3,2)，这不是SG明确给出的交点坐标。","独立联立两条中线得到该交点，说明SG可推导它；本批没有生成补证明或适配后的标签。"]
+    },
+    {
+      "source_id": 130,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG给出18周期、编号0至17、从0逆向退11213141步，正是求负整数的模18非负代表。题解以模9与奇偶性选取相差13的18倍数，负号处理及两个中间整数均正确；所求位置编号与原题n范围一致。",
+      "warnings": []
+    },
+    {
+      "source_id": 136,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG明确所有输出正、三项幂和分别96、144、216、求所有可能源数量之和；a_i对应各源正实输出，n对应有限源数。Cauchy-Schwarz恰取等号，正性使所有输出相同，进而唯一确定n；已核验等值输出也满足三项幂和，因此不是只证明必要条件。只有一个可行数量，求其和与报告该数量一致。",
+      "warnings": []
+    },
+    {
+      "source_id": 140,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG订单号为任意正整数，杆长为n+7和2n+1，无损切成共同等长段的最大长度对应这两个整数长度的最大公约数。即使SG未额外要求段长为整数，有限整数段数也使最大可行段长等于整数gcd，不引入额外域限制。题解定义d、用线性组合13给上界，并由正订单n=6证明可达，目标是跨所有订单的最大值。",
+      "warnings": []
+    },
+    {
+      "source_id": 151,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG三节点的两两平方距离为9、16、25，目标明确是每行坐标附1的行列式平方。题解把各(x_i,y_i)定义为三顶点，以行列式的一半表示有向面积；3、4、5直角三角形面积及平方计算正确。SG未逐项指定哪一对对应哪一个距离，但节点置换或镜像不改变面积及行列式平方，不能视作缺失必要条件。",
+      "warnings": []
+    },
+    {
+      "source_id": 152,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG的三中线交点、过交点平行南边的轨道，以及东边中点/该侧轨道交点/交点构成的小三角形，对应G、E、N的唯一数学角色。原题解正文明确E是AC中点、G是ABC重心、GN平行BC，并以E为中心比较ENG和ECB；这里AC可直接对应选定东侧、BC对应南侧，N对应该侧轨道交点，左右侧交换也不改变结果。半面积与重心中线比例1/3使面积缩放为1/9，图仅示意，所有必要关系由SG和正文支持。",
+      "warnings": ["题解含Asymptote图，但无需读取图中数值或使用未给定的形状；没有把示意图坐标当作公园真实坐标。"]
+    },
+    {
+      "source_id": 158,
+      "decision": "direct_reuse",
+      "solution_correct": true,
+      "scenario_equivalent": true,
+      "standalone_variable_binding": true,
+      "note": "SG每期价格等于期号、购买100至200间所有7倍数的期刊，因此总价就是原题的倍数和。105与196为首末项，公差7、14项与等差和计算正确；100和200均非7倍数，between端点开闭不影响结果。n在题解内明确定义为项序号/项数，无其他角色歧义。",
+      "warnings": []
+    }
+  ]
+}

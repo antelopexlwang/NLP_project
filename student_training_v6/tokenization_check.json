@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "conditions": {
+    "modeling_repeated": {
+      "examples": 74,
+      "task_counts": {
+        "modeling": 74
+      },
+      "maximum_total_tokens": 865,
+      "completion_tokens": 18688,
+      "optimizer_steps_if_later_authorized": 57,
+      "paired_original_groups_per_epoch": 19,
+      "equal_task_slots_in_each_update": true,
+      "all_prompt_tokens_excluded_from_labels": true
+    },
+    "modeling_plus_solving": {
+      "examples": 74,
+      "task_counts": {
+        "modeling": 37,
+        "solving_candidate_not_training_ready": 37
+      },
+      "maximum_total_tokens": 1074,
+      "completion_tokens": 18331,
+      "optimizer_steps_if_later_authorized": 57,
+      "paired_original_groups_per_epoch": 19,
+      "equal_task_slots_in_each_update": true,
+      "all_prompt_tokens_excluded_from_labels": true
+    }
+  },
+  "source_solutions_sha256": "40b574f2ed123b64c8f8bbd2e81dab89d4f42293e73a2542298988542bde29ab",
+  "preflight_units_sha256": "292bea24a4c456f1714742b49bed315a87dcceae28555afc15e99542562ab6a0",
+  "actual_model_generation_or_training": false,
+  "optimizer_steps_executed": 0,
+  "training_allowed": false,
+  "all37_auxiliary_labels_ready": false
+}

@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "protocol_sha256": "868b6aa52eaa262418b3b26c734c5e7260b980839d4a53909b46688f6e8c4036",
+  "batch": 4,
+  "student_outputs_used": false,
+  "final_answers_used": false,
+  "samples": [
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#15",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 15,
+      "id": 15,
+      "decision": "reject",
+      "reason": "原题明确六点按A、B、C、D、E、F的顺序共线；SG只说公路上六个连续站点，并把给定长度说成沿公路距离，没有声明公路笔直或站点共线。弯曲公路上的路程不能代替原题直线距离，因此仅凭SG不能保持三角形BGE的面积约束。",
+      "required": [
+        "A、B、C、D、E、F按此顺序共线，G不在该直线上。",
+        "AC=26，BD=22，CE=31，DF=33，AF=73。",
+        "CG=40，DG=30；目标为三角形BGE的面积。"
+      ],
+      "target": "三角形BGE的面积"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#16",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 16,
+      "id": 16,
+      "decision": "uncertain",
+      "reason": "SG保留正整数编号、除数n+2及三个因子的描述，但第二因子仅称为“a linear increase of 3 based on the bin number”，没有明确写成n+3；该表述也可能指以3为斜率的增长。不能仅凭该措辞确认被除数恰为3(n+3)(n²+9)，也不据此猜定另一表达式。",
+      "required": [
+        "n为正整数。",
+        "n+2整除3(n+3)(n²+9)。",
+        "对全部满足整除条件的n求和。"
+      ],
+      "target": "满足条件的全部正整数n之和"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#17",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 17,
+      "id": 17,
+      "decision": "uncertain",
+      "reason": "SG保留2×2铺排及每块两红边两蓝边，但原题是对网格中12条不同单位线段统一着色。SG改说逐块瓷砖的边框，没有明确相邻瓷砖的公共边只能获得一个共同颜色；既可能按共享网格边理解，也可能按每块瓷砖自己的边框理解，无法确认计数对象一致。",
+      "required": [
+        "四个单位正方形组成固定的2×2网格。",
+        "网格的12条不同单位线段各取红、蓝之一，公共边只有一次颜色赋值。",
+        "每个单位正方形恰有两条红边和两条蓝边，计数这些网格着色。"
+      ],
+      "target": "满足条件的网格着色数"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#18",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 18,
+      "id": 18,
+      "decision": "uncertain",
+      "reason": "SG保留k=4至63、目标5^(k²−1)和5^(k²−4)、基数k与k+1以及逐项作比再连乘，但把对数描述为自身相乘所需的次数，没有明确实数指数/对数的含义。该措辞可以是对数的通俗表达，也可以是重复相乘的操作次数，后者不等同于原题的实数对数；因此不能确认函数语义完全一致。",
+      "required": [
+        "k遍历整数4至63。",
+        "P=∏[k=4..63] log_k(5^(k²−1))/log_(k+1)(5^(k²−4))，其中log为实数对数。",
+        "P=m/n，m、n为互素正整数，求m+n。"
+      ],
+      "target": "连乘所得最简分数的分子与分母之和"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#19",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 19,
+      "id": 19,
+      "decision": "accept",
+      "reason": "入口、喷泉、游乐区依次对应A、B、C，角84°、60°、36°与三边中点均保留；圆经过三个中点，另三个灯柱为其与相应直边的另外交点。SG先说明六点分成六段小圆弧，再以对应端点给出DE、2HJ、3FG的组合，能够由文字确定圆、交点与目标，不依赖原图。",
+      "required": [
+        "三角形ABC的角A=84°、角B=60°、角C=36°；D、E、F分别为BC、AC、AB中点。",
+        "圆为DEF的外接圆；G、H、J分别为它与BD、AE、AF除相应中点外的交点。",
+        "目标为六段小圆弧中的弧DE+2弧HJ+3弧FG，弧以度计。"
+      ],
+      "target": "弧DE+2弧HJ+3弧FG的度数"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#20",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 20,
+      "id": 20,
+      "decision": "reject",
+      "reason": "SG保留半径6与15、内切、BC为大圆直径、AD垂直BC、矩形方向及相邻近侧三角形等面积，但只说矩形结构“Within Anya's Oasis”，没有保留矩形内接小圆，即四个顶点均在小圆上的约束。任意放在圆内的矩形并不满足内接条件，面积不再由同一组关系限定。",
+      "required": [
+        "小圆中心A、半径6，与半径15的大圆内切于B；C、D在大圆上，BC为直径且BC⊥AD。",
+        "矩形EFGH内接小圆，EF⊥BC；C靠近GH而非EF，D靠近FG而非EH。",
+        "三角形DGF与CHG面积相等；矩形面积=m/n，m、n互素正整数。"
+      ],
+      "target": "矩形面积最简分数的m+n"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#21",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 21,
+      "id": 21,
+      "decision": "reject",
+      "reason": "原题从2025正因数集合的全部子集随机选择B，并把非空列为所求事件的一部分；SG明确规定“selected group must include at least one component”，把抽样空间限制为非空组。即使把首次同步解释为最小公倍数、随机组解释为等概率子集，该条件化仍改变所求概率。",
+      "required": [
+        "A为2025的全部正整数因数组成的集合。",
+        "B从A的全部子集中等概率选择，抽样空间包含空集。",
+        "事件为B非空且lcm(B)=2025；其概率=m/n，m、n互素正整数。"
+      ],
+      "target": "事件概率最简分数的m+n"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#22",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 22,
+      "id": 22,
+      "decision": "accept",
+      "reason": "SG仅把面值1、10、25的硬币换成单价1、10、25的材料并改变名义货币单位；无限供应、每次选不超过剩余目标的最大单价、恰好达到目标、比较件数最少的判据及1至1000的范围均保留。材料不可拆分且单价为整数，使可达到的目标仍为该范围的整数；42的示例也一致。",
+      "required": [
+        "可无限使用值为1、10、25的单位，N为1≤N≤1000的整数。",
+        "贪心法每一步选择不超过尚缺总值的最大面值，直至总值恰为N。",
+        "成功当且仅当不存在总值同为N且单位数严格更少的组合。"
+      ],
+      "target": "贪心法成功的N的个数"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#23",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 23,
+      "id": 23,
+      "decision": "reject",
+      "reason": "SG用每转五次的正弦与二级系统覆盖七圈的定性描述替代精确函数，没有给出二级状态等于7π·sin(5x)的映射、比例常数及相位。“七圈”或波动很快本身不能唯一指定该嵌套函数；因而零点与切轴点的计数不能从SG充分确定。",
+      "required": [
+        "f(x)=sin(7π·sin(5x))，实数x满足0<x<2π。",
+        "n计数此开区间内满足f(x)=0的不同x。",
+        "t计数这些零点中曲线与x轴相切的点，目标为n+t。"
+      ],
+      "target": "零点数与其中切轴点数之和"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#24",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 24,
+      "id": 24,
+      "decision": "uncertain",
+      "reason": "16个连续槽位、选8个及禁止某个已占槽位上下同时被占的邻接规则均保留。但原题明确N是被选椅子位置的子集数，SG问8台服务器的安装方式，没有明确只按占用槽位集合计数、不区分服务器身份。不能确认其目标是位置子集数还是服务器到槽位的分配数，也不把设备名称自行解释成有标签或无标签。",
+      "required": [
+        "从线性排列的16个位置中选择恰好8个位置。",
+        "不得出现三个连续位置均被选择，即任何已选位置不得同时有两个已选邻居。",
+        "N只计所选位置子集，不计人或服务器的排列，目标为N模1000。"
+      ],
+      "target": "合法8位置子集数模1000"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#25",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 25,
+      "id": 25,
+      "decision": "accept",
+      "reason": "圆周上24个等间隔灯柱等价于正24边形的顶点；每柱恰接一根梁对应每顶点恰为一条线段的端点，因此共有12条。所有梁统一长度保留等长条件，没有添加不可交叉、限定某个长度或其他原题没有的条件；目标仍为连接方案数。",
+      "required": [
+        "S为圆周上24个等间隔点，即正24边形的顶点集。",
+        "选取12条长度彼此相等的连接顶点的线段。",
+        "每个顶点恰为一条所选线段的端点，计数全部这种线段集合。"
+      ],
+      "target": "等长完美匹配线段集合的个数"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#26",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 26,
+      "id": 26,
+      "decision": "reject",
+      "reason": "原题限定11条直边构成的非凸简单多边形，并对每个i=2..10明确给出三角形面积及cos(∠A_iA_1A_(i+1))=12/13。SG反而说边界部分向内弯曲、周界蜿蜒，没有保留简单直边多边形；方向投影的描述还未清楚指定所有相邻射线的同一余弦关系，所称区域也未明确为直线三角形。这些必要几何条件不能从SG唯一恢复。",
+      "required": [
+        "A1A2…A11为按此顺序连接直线段的非凸简单11边形，周长20。",
+        "每个i=2..10均满足面积(A_i A1 A_(i+1))=1及cos(∠A_i A1 A_(i+1))=12/13。",
+        "A1A2+A1A11=(m√n−p)/q；m、n、p、q为正整数，n无平方因子且无素数同时整除m、p、q。"
+      ],
+      "target": "表示A1A2+A1A11的m+n+p+q"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#27",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 27,
+      "id": 27,
+      "decision": "accept",
+      "reason": "SG把序列项改称2025个校准阶段的设置；第一项25/11、后续取当前值与其倒数再减1之和的三分之一，均可直接对应原递推。以第一台为第一阶段后，第2025阶段对应x2025；最终最简正整数比及分子分母和模1000的目标保持一致。英寸只是名义单位，不另行施加物理域限制。",
+      "required": [
+        "x1=25/11。",
+        "x_(k+1)=(x_k+1/x_k−1)/3，最终取第2025项。",
+        "x2025=m/n，m、n为互素正整数，目标为(m+n)模1000。"
+      ],
+      "target": "第2025项最简分数的分子分母和模1000"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#28",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 28,
+      "id": 28,
+      "decision": "reject",
+      "reason": "SG保留Alpha处直角、Beta到Gamma距离38及五个等于14的距离，目标四边形也对应BKLC；但只要求两标记在“cornered plot”内部，没有明确该地块为由Alpha、Beta、Gamma围成的三角形。仅在两直角墙围出的角域内不等于在三角形ABC内部，缺失由BC给出的内侧约束，不能把原题内部点条件自行补入。",
+      "required": [
+        "ABC为角A=90°的三角形，BC=38。",
+        "K、L均严格在三角形ABC内部，AK=AL=BK=CL=KL=14。",
+        "四边形按B、K、L、C顺序连接，其面积=n√3，n为正整数。"
+      ],
+      "target": "四边形BKLC面积的√3系数n"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2025/SG#29",
+      "source_dataset": "ContextMATH/AIME-2025/SG",
+      "source_id": 29,
+      "id": 29,
+      "decision": "accept",
+      "reason": "SG明确保留正温度T上的完整函数(T−18)(T−72)(T−98)(T−d)/T，要求全局最低值恰在两个不同正T取得，并求三个参数之和。SG未直写d>0，但不靠“dimension”名称推定正性：对实参数d<0，T趋向0正侧时函数无下界，d=0时成为三次多项式且不可能有两个不同的内部全局极小点，故所述条件本身排除d≤0。该参数域省写不改变符合条件的参数集或目标，未计算参数值。",
+      "required": [
+        "实参数k>0，f(x)=(x−18)(x−72)(x−98)(x−k)/x，定义域为全部正实数x。",
+        "f在该定义域的全局最小值恰由两个不同x取得。",
+        "恰有三个满足条件的k，目标为这三个k之和。"
+      ],
+      "target": "使全局最小值恰在两点取得的三个参数之和"
+    }
+  ]
+}

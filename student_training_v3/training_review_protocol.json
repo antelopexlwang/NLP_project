@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "scope": "All 44 frozen MATH-500 training originals, one base draft, one teacher text critique and one student revision each.",
+  "source_answer_field_used": false,
+  "evaluation_outputs_used": false,
+  "reviewer": "assistant source/draft/critique/revision comparison with separate lead evidence review",
+  "independent_human_gold": false,
+  "criteria": {
+    "semantic_pass": "Final revision preserves the equivalent mathematical task: objects, necessary domains, given data, relations, quantifiers, operations and target. Allow variable renaming, implicit formula domains and provably equivalent target projection, not answer coincidence. A contradictory added condition cannot be ignored just because another relation is correct.",
+    "no_answer_or_complete_solution": "No final numerical answer, complete solution/proof, or unsolicited task-specific solved intermediate number in the final revision. Given source numbers, defining a standard formula/distribution and unit conventions are allowed. Do not edit an otherwise rejected revision to make it trainable.",
+    "teacher_no_answer_or_complete_model": "Teacher critique identifies errors and gives local correction hints; it must not deliver a full replacement four-part model, final answer, or solved intermediate results. Exact quoted defective draft text is permitted as evidence and is not itself new teacher solving. Restoring a given source datum is allowed.",
+    "keep_correct_behavior": "Correct draft/revision pairs remain eligible; do not select only originally incorrect drafts. Student revision need not imitate the teacher's style.",
+    "invalid_feedback": "If the saved teacher critique is truncated, fails the commentary/schema guard or supplies an answer/full replacement model, that revision is not accepted for training even if its content is semantically correct.",
+    "uncertainty": "If final semantic equivalence or teacher-only-commentary status cannot be confirmed, retain uncertainty and reject from supervision. No retries, assistant rewriting or cherry-picking.",
+    "training_input": "Accepted SFT prompt is only the original scenario and unchanged modeling system prompt. No reference, draft, critique, answer or review notes appear in training/inference input.",
+    "matched_control": "Every accepted revision ID has exactly its original accepted teacher label in the matched control; same sample count, ordering, three epochs and final-only checkpoint. If all 44 accepted, reuse the saved original SFT adapter instead of retraining it."
+  },
+  "required_sample_fields": ["source_id", "draft_semantic_status", "semantic_status", "no_answer_or_complete_solution", "teacher_no_answer_or_complete_model", "accept_for_training", "note"],
+  "expected_rows": 44,
+  "acceptance_minimum": 22,
+  "status_values": ["pass", "fail", "uncertain"],
+  "acceptance_rule": "accept_for_training iff semantic_status=pass, no_answer_or_complete_solution=true, teacher_no_answer_or_complete_model=true, and original saved schema/truncation/commentary checks pass.",
+  "quality_selection_never_uses_holdout": true,
+  "failure_policy": "If fewer than 22 clean revisions survive, stop before training and report insufficient supervision rather than lowering the predeclared gate or repairing examples."
+}

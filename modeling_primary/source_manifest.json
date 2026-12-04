@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "dataset": "EleutherAI/hendrycks_math",
+  "dataset_url": "https://huggingface.co/datasets/EleutherAI/hendrycks_math",
+  "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+  "publisher_license_metadata": "mit",
+  "license_evidence": "Public Hugging Face API metadata contains license:mit; this records the publisher metadata, not a separate claim about every original contest's rights.",
+  "split": "test",
+  "permitted_read_columns": ["problem", "level", "type"],
+  "raw_files_include_solution_column": true,
+  "solution_column_read_for_selection_or_modeling": false,
+  "model_pretraining_exposure": "unknown; public benchmark, not a claim of globally unseen problems",
+  "original_question_policy": "Use untouched problem text, source-qualified IDs and original-level deduplication; no generated story variants or numerical perturbations.",
+  "files": [
+    {"dataset_file":"algebra/test-00000-of-00001.parquet","local_file":"modeling_primary/source/algebra_test.parquet","bytes":353114,"sha256":"0e04a850dac9cfc758eac0c80afd2d0cc65e29ea72f916c8ac1045b12af937f5"},
+    {"dataset_file":"counting_and_probability/test-00000-of-00001.parquet","local_file":"modeling_primary/source/counting_and_probability_test.parquet","bytes":175032,"sha256":"c324818949c75a6227c0328a8499d58023cbbf6757cfc1736f5ab24cc8d87966"},
+    {"dataset_file":"geometry/test-00000-of-00001.parquet","local_file":"modeling_primary/source/geometry_test.parquet","bytes":263835,"sha256":"98720f3a8134ad9784fd8951195245264495df03ffc5c9485a9a54ff5ae2431a"},
+    {"dataset_file":"intermediate_algebra/test-00000-of-00001.parquet","local_file":"modeling_primary/source/intermediate_algebra_test.parquet","bytes":394797,"sha256":"e859f72486c951c2017da880541ca729940eaa986b0364eb23e238983df9bfeb"},
+    {"dataset_file":"number_theory/test-00000-of-00001.parquet","local_file":"modeling_primary/source/number_theory_test.parquet","bytes":182003,"sha256":"ba156c9c9fa2040836ba12135fd964e6e67d6bccd8c469ec4a3ad941f8f6fbe9"},
+    {"dataset_file":"prealgebra/test-00000-of-00001.parquet","local_file":"modeling_primary/source/prealgebra_test.parquet","bytes":267729,"sha256":"301e5d8ade5c7b5038032532e498bdc9dca799e7f1061a63f2e7d980803240cc"},
+    {"dataset_file":"precalculus/test-00000-of-00001.parquet","local_file":"modeling_primary/source/precalculus_test.parquet","bytes":242241,"sha256":"da37474ba3761ae5727af3844a7ba963a735bd6a14c65e6137593669a4fe3b9c"}
+  ]
+}

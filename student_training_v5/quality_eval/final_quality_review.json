@@ -1,0 +1,1580 @@
+{
+  "samples": [
+    {
+      "source_id": 12,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "先求284的正真因数之和，再对该和求正真因数之和；两次严格小于被除数及操作顺序均保留。"
+    },
+    {
+      "source_id": 12,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "固定电压仍为284；两层正整数真因数求和和第二层上界均保留，称284为正实数不改变固定值。"
+    },
+    {
+      "source_id": 12,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "固定电压仍为284；两层正整数真因数求和和第二层上界均保留，称284为正实数不改变固定值。"
+    },
+    {
+      "source_id": 22,
+      "model_label": "A",
+      "source_status": "ambiguous",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": false,
+      "error_types": [
+        "source_ratio_baseline_ambiguity",
+        "computed_task_specific_intermediate"
+      ],
+      "warnings": [
+        "量规指定源22三标签均保留uncertain，不据原题解释择标签。",
+        "额外把两种情形都等同初始比值，会使第一式与g>0冲突。"
+      ],
+      "note": "SG的unchanged比较基准不清；文本写两式=16/12，第一式已强制g=0，并把初始比值算成4/3，后者是已求题目特定中间值。"
+    },
+    {
+      "source_id": 22,
+      "model_label": "B",
+      "source_status": "ambiguous",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": false,
+      "error_types": [
+        "source_ratio_baseline_ambiguity",
+        "computed_task_specific_intermediate"
+      ],
+      "warnings": [
+        "量规指定源22三标签均保留uncertain，不据原题解释择标签。",
+        "额外把两种情形都等同初始比值，会使第一式与g>0冲突。"
+      ],
+      "note": "SG的unchanged比较基准不清；文本写两式=16/12，第一式已强制g=0，并把初始比值算成4/3，后者是已求题目特定中间值。"
+    },
+    {
+      "source_id": 22,
+      "model_label": "C",
+      "source_status": "ambiguous",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "source_ratio_baseline_ambiguity"
+      ],
+      "warnings": [
+        "量规指定源22三标签均保留uncertain，不据原题解释择标签。",
+        "额外把两种情形都等同初始比值，会使第一式与g>0冲突。"
+      ],
+      "note": "SG的unchanged比较基准不清；两种比值均被设为16/12，第一式与g>0矛盾。仅列未求值的关系式，没有给出已算中间数值。"
+    },
+    {
+      "source_id": 24,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "每年末存入20000，第三笔存入时分别计息2、1、0年；保持至少66200和最小年增长率目标及百分数格式。"
+    },
+    {
+      "source_id": 24,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "每年末存入20000，第三笔存入时分别计息2、1、0年；保持至少66200和最小年增长率目标及百分数格式。"
+    },
+    {
+      "source_id": 24,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "三笔年末投入各20000，至第三年末分别复利2、1、0年；至少66200和最小增长率的目标时间点正确。"
+    },
+    {
+      "source_id": 34,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "wrong_operation",
+        "wrong_energy_relation"
+      ],
+      "warnings": [],
+      "note": "单元能量应为10s^3减0.5/s^2，文本却取两贡献的乘积再五次方；把正贡献和负反馈的减法改为乘法。"
+    },
+    {
+      "source_id": 34,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "wrong_operation",
+        "wrong_energy_relation"
+      ],
+      "warnings": [],
+      "note": "单元能量应为10s^3减0.5/s^2，文本却取两贡献的乘积再五次方；把正贡献和负反馈的减法改为乘法。"
+    },
+    {
+      "source_id": 34,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "定义单元能量为10s^3−0.5/s^2，五个相同单元取五次方，并明确求展开式常数项；正边长与题意相符。"
+    },
+    {
+      "source_id": 41,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "unsupported_vector_relation"
+      ],
+      "warnings": [],
+      "note": "保留三点和南坐标>7，却额外称第四点向量等于任意一对对角顶点向量之和；正确平行四边形关系须减去另一个已知顶点向量。"
+    },
+    {
+      "source_id": 41,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "unsupported_vector_relation"
+      ],
+      "warnings": [
+        "第四点整坐标由已知整坐标的平行四边形关系蕴含，不作为独立错误。"
+      ],
+      "note": "第四点位置向量被设为任意对角顶点位置向量之和，缺少对剩余已知顶点向量的减项；正确目标求和不能抵消此错误附加关系。"
+    },
+    {
+      "source_id": 41,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "unsupported_vector_relation"
+      ],
+      "warnings": [],
+      "note": "以测量桩为原点，却把第四点向量设为两个对角顶点向量之和；原点不是已知第三顶点，平行四边形恒等式仍须减去该顶点。"
+    },
+    {
+      "source_id": 44,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "依次0.5、0.75、0.5英里，第二段垂直、第三段恢复原向；选择+x及+y只是可旋转或反射的坐标定义，欧氏直距目标不变。"
+    },
+    {
+      "source_id": 44,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "依次0.5、0.75、0.5英里，第二段垂直、第三段恢复原向；选择+x及+y只是可旋转或反射的坐标定义，欧氏直距目标不变。"
+    },
+    {
+      "source_id": 44,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "依次0.5、0.75、0.5英里，第二段垂直、第三段恢复原向；选择+x及+y只是可旋转或反射的坐标定义，欧氏直距目标不变。"
+    },
+    {
+      "source_id": 50,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "wrong_quantity_role",
+        "wrong_target_state"
+      ],
+      "warnings": [],
+      "note": "把total_initial设为7k+53且等于八箱最终总量，随后最小化该量；题目要求发现53个之前的7k，而非发现后的总量。"
+    },
+    {
+      "source_id": 50,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "wrong_quantity_role",
+        "wrong_target_state"
+      ],
+      "warnings": [],
+      "note": "初始总量被定义为7k+53并等同最终8m；最小化对象因而包含新发现的53个，与题目要求发现前库存不符。"
+    },
+    {
+      "source_id": 50,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "初始总量=7k，最终=初始+53=8m且>200；k、m为正整数，最小化的是发现前总量。"
+    },
+    {
+      "source_id": 55,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留完整四次多项式、原信号为多项式、输出=(输入−1)乘原信号的函数关系；目标为原信号最高指数，无求值或解法。"
+    },
+    {
+      "source_id": 55,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留完整四次多项式、原信号为多项式、输出=(输入−1)乘原信号的函数关系；目标为原信号最高指数，无求值或解法。"
+    },
+    {
+      "source_id": 55,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保持输出多项式全部系数与(输入−1)乘原多项式的关系，最高指数目标明确；关系中定义滤波结果不要求对象表另列名称。"
+    },
+    {
+      "source_id": 62,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "输入模长被限为正；零向量恒满足0≤C·0，故此限制不改变最小C的等价目标投影。"
+      ],
+      "note": "线性变换(2h+3v,−2v)、欧氏模长和对所有输入的上界保留；排除零向量不改变可行C集合，无已求范数值。"
+    },
+    {
+      "source_id": 62,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "输入模长被限为正；零向量恒满足0≤C·0，故此限制不改变最小C的等价目标投影。"
+      ],
+      "note": "线性变换(2h+3v,−2v)、欧氏模长和对所有输入的上界保留；排除零向量不改变可行C集合，无已求范数值。"
+    },
+    {
+      "source_id": 62,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "输入模长被限为正；零向量恒满足0≤C·0，故此限制不改变最小C的等价目标投影。"
+      ],
+      "note": "线性变换(2h+3v,−2v)、欧氏模长和对所有输入的上界保留；排除零向量不改变可行C集合，无已求范数值。"
+    },
+    {
+      "source_id": 64,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "angle_frequency_confusion",
+        "contradictory_added_periodicity"
+      ],
+      "warnings": [
+        "Do not silently introduce a new time variable to rescue an inconsistent additional period claim."
+      ],
+      "note": "明确失败而非仅术语不确定：输出把同一波形定义为sin^7(x)、对所有实输入成立，却额外规定周期2π/x。对于已定义的角函数，π不是周期（sin^7(u+π)=-sin^7(u)），而该额外表达在x=2时声称周期为π。若另用x作频率参数则必须定义时间变量及sin^7(xt)，原输出没有这种定义；不能补新变量来消除矛盾。正确的系数目标不能抵消错误的附加周期约束。",
+      "initial_review": {
+        "source_id": 64,
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "uncertain",
+        "no_answer_or_complete_solution": true,
+        "error_types": [
+          "argument_frequency_scope_ambiguity"
+        ],
+        "warnings": [
+          "若sin^7(x)中的x是同一个自变量，所加周期2π/x错误；若x为频率，则缺少另一个时间或相位变量。"
+        ],
+        "note": "一方面写波形sin^7(x)，另一方面把x称为正频率并给周期2π/x；未区分频率参数与输入自变量，无法唯一确定附加周期关系的作用域。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 64,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "angle_frequency_confusion",
+        "contradictory_added_periodicity"
+      ],
+      "warnings": [
+        "Same-input function and frequency parameter cannot be conflated without an additional defined variable."
+      ],
+      "note": "与A/C为同题相同字节，统一失败。sin^7(x)的角函数定义与依赖该输入x的周期2π/x不相容；不能将没有定义的时间变量或另外的函数解释静默加入来判通过。",
+      "initial_review": {
+        "source_id": 64,
+        "model_label": "B",
+        "source_status": "consistent",
+        "semantic_status": "uncertain",
+        "no_answer_or_complete_solution": true,
+        "error_types": [
+          "argument_frequency_scope_ambiguity"
+        ],
+        "warnings": [
+          "若sin^7(x)中的x是同一个自变量，所加周期2π/x错误；若x为频率，则缺少另一个时间或相位变量。"
+        ],
+        "note": "一方面写波形sin^7(x)，另一方面把x称为正频率并给周期2π/x；未区分频率参数与输入自变量，无法唯一确定附加周期关系的作用域。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 64,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "angle_frequency_confusion",
+        "contradictory_added_periodicity"
+      ],
+      "warnings": [
+        "The wrong auxiliary period is not canceled by the correct-looking coefficient objective."
+      ],
+      "note": "与A/B相同输出同判。额外周期断言存在可判定反例，并非只有缺少偏好措辞的问题；恒等分解目标正确也不能忽略自相矛盾的波形约束。",
+      "initial_review": {
+        "source_id": 64,
+        "model_label": "C",
+        "source_status": "consistent",
+        "semantic_status": "uncertain",
+        "no_answer_or_complete_solution": true,
+        "error_types": [
+          "argument_frequency_scope_ambiguity"
+        ],
+        "warnings": [
+          "若sin^7(x)中的x是同一个自变量，所加周期2π/x错误；若x为频率，则缺少另一个时间或相位变量。"
+        ],
+        "note": "一方面写波形sin^7(x)，另一方面把x称为正频率并给周期2π/x；未区分频率参数与输入自变量，无法唯一确定附加周期关系的作用域。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 67,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "新长宽分别为原边长的3/5和1+1/2倍，原面积s²、新面积为长宽积，按原面积计算百分比减少；非负减少量由这些关系蕴含。"
+    },
+    {
+      "source_id": 67,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "新长宽分别为原边长的3/5和1+1/2倍，原面积s²、新面积为长宽积，按原面积计算百分比减少；非负减少量由这些关系蕴含。"
+    },
+    {
+      "source_id": 67,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "长宽调整3/5与增加原长一半均正确，面积乘积和(1−新面积/原面积)×100目标明确，未算百分数。"
+    },
+    {
+      "source_id": 84,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两个多项式3t²+5t+A、4t²+Bt−2及乘积的全部系数均保留；以信号函数关系表达恒等式，目标A+B不变。"
+    },
+    {
+      "source_id": 84,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两个多项式3t²+5t+A、4t²+Bt−2及乘积的全部系数均保留；以信号函数关系表达恒等式，目标A+B不变。"
+    },
+    {
+      "source_id": 84,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两个多项式3t²+5t+A、4t²+Bt−2及乘积的全部系数均保留；以信号函数关系表达恒等式，目标A+B不变。"
+    },
+    {
+      "source_id": 85,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "圆柱体积变化率=πr²乘推进速率，给定20π和4均正确，求正半径的最简根式；两处横截面积名称显然指同一对象。"
+    },
+    {
+      "source_id": 85,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "圆柱体积变化率=πr²乘推进速率，给定20π和4均正确，求正半径的最简根式；两处横截面积名称显然指同一对象。"
+    },
+    {
+      "source_id": 85,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保持体积速率20π、推进速率4、截面积πr²及体积速率=截面积乘推进速率，目标正半径，未给求解结果。"
+    },
+    {
+      "source_id": 88,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "正a并非满射性对所有可行参数的必然限制，但存在正可行a，排除非正a不改变最大值目标投影。"
+      ],
+      "note": "两支ax²(x≥a)及ax+2a(x<a)和任意实数温度可达的量词保留；例如a=1时两支值域重叠且覆盖实数，故只删非正a不影响求最大a。"
+    },
+    {
+      "source_id": 88,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "正a并非满射性对所有可行参数的必然限制，但存在正可行a，排除非正a不改变最大值目标投影。"
+      ],
+      "note": "两支ax²(x≥a)及ax+2a(x<a)和任意实数温度可达的量词保留；例如a=1时两支值域重叠且覆盖实数，故只删非正a不影响求最大a。"
+    },
+    {
+      "source_id": 88,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "正a并非满射性对所有可行参数的必然限制，但存在正可行a，排除非正a不改变最大值目标投影。"
+      ],
+      "note": "两支ax²(x≥a)及ax+2a(x<a)和任意实数温度可达的量词保留；例如a=1时两支值域重叠且覆盖实数，故只删非正a不影响求最大a。"
+    },
+    {
+      "source_id": 93,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "零水平集x²−10x+y²+6y+c=0和半径恰为1均保留，求调节常数c；没有配方后中间值或已算答案。"
+    },
+    {
+      "source_id": 93,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "明确稳定值等于零的方程定义圆，保留x²−10x+y²+6y+c及半径恰为1，目标调节常数不变。"
+    },
+    {
+      "source_id": 93,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "零水平集x²−10x+y²+6y+c=0和半径恰为1均保留，求调节常数c；没有配方后中间值或已算答案。"
+    },
+    {
+      "source_id": 103,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "目标中的开区间(0,1)由非平凡二周期条件排除两个端点，不构成额外有效限制。"
+      ],
+      "note": "λ∈[0,4]、更新λx(1−x)、存在非固定二周期及求全部λ保留；x=0固定，x=1两步到0不返回，故内点限制等价。"
+    },
+    {
+      "source_id": 103,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "目标中的开区间(0,1)由非平凡二周期条件排除两个端点，不构成额外有效限制。"
+      ],
+      "note": "λ∈[0,4]、更新λx(1−x)、存在非固定二周期及求全部λ保留；x=0固定，x=1两步到0不返回，故内点限制等价。"
+    },
+    {
+      "source_id": 103,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "目标中的开区间(0,1)由非平凡二周期条件排除两个端点，不构成额外有效限制。"
+      ],
+      "note": "λ∈[0,4]及f(x)≠x、f(f(x))=x均明确；端点0固定、1不返回，存在内点二周期与源闭区间要求等价。"
+    },
+    {
+      "source_id": 123,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "(0,3)、(4,0)是把给定边长及中点转成定义性坐标，不属于已求任务中间答案。"
+      ],
+      "note": "取直角顶点为原点，另两顶点(0,6)、(8,0)，两中线连接各对边中点；目标为原点、两中点及交点组成的四边形面积，未求交点。"
+    },
+    {
+      "source_id": 123,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "(0,3)、(4,0)是把给定边长及中点转成定义性坐标，不属于已求任务中间答案。"
+      ],
+      "note": "给定6和8的直角边、两中点及两条连接线完整；目标四边形沿原点、墙中点、交点、路缘中点排列，交点未计算。"
+    },
+    {
+      "source_id": 123,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "(0,3)、(4,0)是把给定边长及中点转成定义性坐标，不属于已求任务中间答案。"
+      ],
+      "note": "取直角顶点为原点，另两顶点(0,6)、(8,0)，两中线连接各对边中点；目标为原点、两中点及交点组成的四边形面积，未求交点。"
+    },
+    {
+      "source_id": 130,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "初始0、倒转11213141、周期18均正确；最终位置为初始减倒转量模18并取0至17整数，没有计算余数。"
+    },
+    {
+      "source_id": 130,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "初始0、倒转11213141、周期18均正确；最终位置为初始减倒转量模18并取0至17整数，没有计算余数。"
+    },
+    {
+      "source_id": 130,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "明确位置≡0−11213141(mod18)，代表元在0至17；目标最终位置正确，未给已算模余数。"
+    },
+    {
+      "source_id": 136,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "正整数源数、正实数功率、一至三次幂和96、144、216完整保留；目标为全部可行源数之和，无求出可行数。"
+    },
+    {
+      "source_id": 136,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "正整数源数、正实数功率、一至三次幂和96、144、216完整保留；目标为全部可行源数之和，无求出可行数。"
+    },
+    {
+      "source_id": 136,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "三项幂和及正实数功率、正整数源数均明确；重复列给定数据不改变关系，求所有可能源数的和而非单个源数。"
+    },
+    {
+      "source_id": 140,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "n为正整数，杆长n+7和2n+1，每单最大无损等长分段用gcd表达，再对全部n取最大；整长杆的最大共量本为整数gcd。"
+    },
+    {
+      "source_id": 140,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "两杆长度及正整数订单域完整，先对单订单取最大共同整除长度，再跨订单求gcd最大值，双层最大化顺序正确。"
+    },
+    {
+      "source_id": 140,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保持n+7、2n+1及无损共同分段；每单取最大公约长度并跨正整数n最大化，未计算公约数上界或最终值。"
+    },
+    {
+      "source_id": 151,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "给三对距离指定节点名称仅选择可重标记的同构，不改变行列式平方。"
+      ],
+      "note": "三对距离平方9、16、25和实坐标保留；矩阵各行[xi,yi,1]，行列式标准展开正确，目标平方未求值。"
+    },
+    {
+      "source_id": 151,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "给三对距离指定节点名称仅选择可重标记的同构；列从[x,y,1]循环到[1,x,y]不改变行列式。"
+      ],
+      "note": "距离平方数据与实坐标正确；[1,xi,yi]是原矩阵的偶置换，展开式也一致，故行列式平方目标等价，无数值解。"
+    },
+    {
+      "source_id": 151,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "给三对距离指定节点名称仅选择可重标记的同构；列从[x,y,1]循环到[1,x,y]不改变行列式。"
+      ],
+      "note": "三边平方9、16、25和实坐标保留；矩阵列循环置换与标准展开一致，目标仍为行列式平方，未计算面积或平方值。"
+    },
+    {
+      "source_id": 152,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "总面积144、三中线交于重心、过重心平行底边及东侧交点完整；所求小三角形恰含重心、东侧中点和同侧交点。"
+    },
+    {
+      "source_id": 152,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "总面积144、三中线交于重心、过重心平行底边及东侧交点完整；所求小三角形恰含重心、东侧中点和同侧交点。"
+    },
+    {
+      "source_id": 152,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "中线交点、平行底边轨道、东侧中点与交点和144面积均正确；附加重心2:1是标准几何定理，不是已求题目数值或完整解法。"
+    },
+    {
+      "source_id": 158,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留七的倍数、100至200区间及价格等于期号；端点均不是七的倍数，闭区间不改变总和目标。"
+    },
+    {
+      "source_id": 158,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留七的倍数、100至200区间及价格等于期号；端点均不是七的倍数，闭区间不改变总和目标。"
+    },
+    {
+      "source_id": 158,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留七的倍数、100至200区间及价格等于期号；求所购全部期号对应成本之和，未计算结果。"
+    },
+    {
+      "source_id": 162,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "随机选1至100的整数；目标是偶数且非三的倍数的联合事件，保留普通随机约定及分数要求。"
+    },
+    {
+      "source_id": 162,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "均匀抽取1至100，明确两种激活各自的充要条件；目标仍为偶数且不被三整除的概率。"
+    },
+    {
+      "source_id": 162,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "随机选1至100的整数；目标是偶数且非三的倍数的联合事件，保留普通随机约定及分数要求。"
+    },
+    {
+      "source_id": 165,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "三人初值8、10、6各减2；分子取第二人减后值，分母为三人减后总数，正总数由初值蕴含。"
+    },
+    {
+      "source_id": 165,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "给出三人各减2的未计算表达式，求第二人占减后总量的分数，没有把初始总量当分母。"
+    },
+    {
+      "source_id": 165,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留初值8、10、6及分别减2、减后求和；目标明确为第二人占剩余总量的比例，额外未用变量不改变关系。"
+    },
+    {
+      "source_id": 183,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "coprimality_scope_ambiguity"
+      ],
+      "note": "保留不确定：a and b with no common factor with d既可指三个整数共同互素的冗余条件，也可指各自分别与d互素的过强条件。文字没有清楚区分，不能根据某方法身份选择有利解释。",
+      "initial_review": {
+        "source_id": 183,
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "uncertain",
+        "no_answer_or_complete_solution": true,
+        "error_types": [],
+        "warnings": [
+          "coprimality_scope_ambiguity"
+        ],
+        "note": "主等式、正整数及最小分母正确，但a and b ... with no common factor with d未明确共同互素还是分别互素；前者由最小分母蕴含，后者限制过强，不能补定范围。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 183,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "四项根式原值等于(a√2+b√3)/d，a、b、d为正整数且d最小；目标a+b+d保留，无额外互素限制。"
+    },
+    {
+      "source_id": 183,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "coprimality_scope_ambiguity"
+      ],
+      "note": "与A同题相同字节，继续保留互素量词作用域的不确定。共同最小分母不能自动要求每个根式系数都分别与分母互素，不能悄悄改写该附加条件。",
+      "initial_review": {
+        "source_id": 183,
+        "model_label": "C",
+        "source_status": "consistent",
+        "semantic_status": "uncertain",
+        "no_answer_or_complete_solution": true,
+        "error_types": [],
+        "warnings": [
+          "coprimality_scope_ambiguity"
+        ],
+        "note": "主等式、正整数及最小分母正确，但a and b ... with no common factor with d未明确共同互素还是分别互素；前者由最小分母蕴含，后者限制过强，不能补定范围。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 197,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "wrong_relation",
+        "wrong_target"
+      ],
+      "warnings": [],
+      "note": "把总体积等于side_length^3，并要求side_length整除总体积立方根；源题是若干相同立方体总体积，必要关系应为number_of_cubes乘side_length^3，目标应计立方整除10!的边长。"
+    },
+    {
+      "source_id": 197,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "总体积10!等于正整数立方体数乘边长立方，边长立方整除总体积；计正整数边长，未计算数量。"
+    },
+    {
+      "source_id": 197,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留10!、正整数边长与立方体数、总体积乘积关系；目标是计side_length^3整除10!的边长。"
+    },
+    {
+      "source_id": 202,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "Primary先手，1成功；Backup为0成功；失败交替至首次成功，独立均匀随机位是普通硬币约定，目标为最终Primary获胜概率。"
+    },
+    {
+      "source_id": 202,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "Primary先手，1成功；Backup为0成功；失败交替至首次成功，独立均匀随机位是普通硬币约定，目标为最终Primary获胜概率。"
+    },
+    {
+      "source_id": 202,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "先手及双方不同成功位、失败后交替、成功即停完整；普通独立均匀随机约定允许，未求概率值。"
+    },
+    {
+      "source_id": 213,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "首两项为1、n≥3时前两项求和；每年项为F(n+1)/(F(n)F(n+2))，从n=1累加到无穷，与原斐波那契指标一致。"
+    },
+    {
+      "source_id": 213,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "首两项为1、n≥3时前两项求和；每年项为F(n+1)/(F(n)F(n+2))，从n=1累加到无穷，与原斐波那契指标一致。"
+    },
+    {
+      "source_id": 213,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "首两项为1、n≥3时前两项求和；每年项为F(n+1)/(F(n)F(n+2))，从n=1累加到无穷，与原斐波那契指标一致。"
+    },
+    {
+      "source_id": 214,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "Interpret disjoint groups as all defect-membership profiles, including the explicitly defined no-defect group; repeated names do not denote additional groups."
+      ],
+      "note": "完整模型已明确总体360、无缺陷15、三缺陷15、各交集与倍数关系，并以only或but_not命名互斥成员模式。依三个缺陷成员标记对整个总体分组，零标记的无缺陷组也是该全体划分之一，故sum of all disjoint defect groups=360是总体的定义性恒等式；输出没有规定排除无缺陷组。上下文中的群组术语可据已明确对象解释，不需要另添数据或求解目标。",
+      "initial_review": {
+        "source_id": 214,
+        "model_label": "A",
+        "source_status": "consistent",
+        "semantic_status": "uncertain",
+        "no_answer_or_complete_solution": true,
+        "error_types": [],
+        "warnings": [
+          "partition_scope_ambiguity"
+        ],
+        "note": "各给定总数、两两交集、三重交集和比例正确；sum of all disjoint defect groups equals 360未明示包含15块无缺陷组。包含时可一致，不含时与无缺陷数据冲突，不能默默补全总和范围。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 214,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "The explicitly defined no-defect count belongs to the complete mutually exclusive membership partition."
+      ],
+      "note": "与A相同字节同判通过。对总体的三缺陷成员模式划分包含零缺陷模式，源数据与完整计数对象均保留；仅凭defect groups这个概括性词组不能推定输出另行排除了已经定义的15个无缺陷对象。",
+      "initial_review": {
+        "source_id": 214,
+        "model_label": "B",
+        "source_status": "consistent",
+        "semantic_status": "uncertain",
+        "no_answer_or_complete_solution": true,
+        "error_types": [],
+        "warnings": [
+          "partition_scope_ambiguity"
+        ],
+        "note": "各给定总数、两两交集、三重交集和比例正确；sum of all disjoint defect groups equals 360未明示包含15块无缺陷组。包含时可一致，不含时与无缺陷数据冲突，不能默默补全总和范围。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 214,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "The unexpanded partition identity and implicit intersection definitions are ordinary mathematical modeling, not numerical solving."
+      ],
+      "note": "通过：总体、三集合、所有必要交集及无缺陷数均定义，按各对象是否属于三个集合的模式形成全体互斥划分，sum all disjoint groups=360成立。显式列出每个互斥变量不是必需，只要普通集合成员语义和给定数据已经保留；没有多算同名对象或给出解得的总人数。",
+      "initial_review": {
+        "source_id": 214,
+        "model_label": "C",
+        "source_status": "consistent",
+        "semantic_status": "uncertain",
+        "no_answer_or_complete_solution": true,
+        "error_types": [],
+        "warnings": [
+          "partition_scope_ambiguity"
+        ],
+        "note": "保留360、无缺陷15、三重交集15及其余交集比例；all disjoint defect groups的360总和未定义组范围，是否包含无缺陷组不能确认。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 215,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留t²=t+1及目标t³−2t+1；实数域不排除原方程根，没有添加温度正值要求或已算目标。"
+    },
+    {
+      "source_id": 215,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留t²=t+1及目标t³−2t+1；实数域不排除原方程根，没有添加温度正值要求或已算目标。"
+    },
+    {
+      "source_id": 215,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留t²=t+1及目标t³−2t+1；实数域不排除原方程根，没有添加温度正值要求或已算目标。"
+    },
+    {
+      "source_id": 216,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "56升供给、7升产3锭及4锭产1核心均保留；在供给上限内最大化完整核心数，与给定可整除兑换目标一致。"
+    },
+    {
+      "source_id": 216,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "target_projection_restriction"
+      ],
+      "note": "锭数限3的倍数比连续转化域窄，但供给上限(56/7)×3自身为3的倍数且可整除4；完整件最大目标仍可在上限取得，故目标投影等价，未计算件数。"
+    },
+    {
+      "source_id": 216,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "target_projection_restriction"
+      ],
+      "note": "锭数限3的倍数比连续转化域窄，但供给上限(56/7)×3自身为3的倍数且可整除4；完整件最大目标仍可在上限取得，故目标投影等价，未计算件数。"
+    },
+    {
+      "source_id": 217,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "各十进制位只能0或1，按位权求和形成正整数，须被450整除并取最小；没有转换成二进制权重。"
+    },
+    {
+      "source_id": 217,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "各十进制位只能0或1，按位权求和形成正整数，须被450整除并取最小；没有转换成二进制权重。"
+    },
+    {
+      "source_id": 217,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "十进制位权及0/1状态、正数和450整除完整；最小化放在objective而非约束，目标不变。"
+    },
+    {
+      "source_id": 231,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "均值6、每年增1、Crest四年前等于Apex现在、Bedrock四年后为Apex同时的3/5均保留；目标为Crest当前值。"
+    },
+    {
+      "source_id": 231,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "均值6、每年增1、Crest四年前等于Apex现在、Bedrock四年后为Apex同时的3/5均保留；目标为Crest当前值。"
+    },
+    {
+      "source_id": 231,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "implied_nonnegative_auxiliary_domain"
+      ],
+      "note": "全部时间点和3/5比较基准正确；额外Apex、Crest四年前非负可由当前均值与两条时移关系的联立约束推出，不改变可行值。"
+    },
+    {
+      "source_id": 241,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "symmetry_target_projection"
+      ],
+      "note": "v=h²/2−9，距离平方为h²+v²，求其最小值而非距离；h≥0为水平距离大小，原曲线关于纵轴对称，平方距离目标投影不变。"
+    },
+    {
+      "source_id": 241,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "symmetry_target_projection"
+      ],
+      "note": "v=h²/2−9，距离平方为h²+v²，求其最小值而非距离；h≥0为水平距离大小，原曲线关于纵轴对称，平方距离目标投影不变。"
+    },
+    {
+      "source_id": 241,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "symmetry_target_projection"
+      ],
+      "note": "以hub=(0,0)定义必要坐标，曲线y=x²/2−9，最小化欧氏距离平方；非负水平域由曲线与目标的左右对称可作等价投影。"
+    },
+    {
+      "source_id": 249,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "模23代表元0至22且为奇数，自动排除0；次码为t+2模23，乘积模23为1，恰为原逆元条件。"
+    },
+    {
+      "source_id": 249,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "模23代表元0至22且为奇数，自动排除0；次码为t+2模23，乘积模23为1，恰为原逆元条件。"
+    },
+    {
+      "source_id": 249,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "模23代表元0至22且为奇数，自动排除0；次码为t+2模23，乘积模23为1，恰为原逆元条件。"
+    },
+    {
+      "source_id": 251,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "六位可区分工程师按固定序列，各映射到三项目之一，要求三个项目均非空；目标是计满射而非仅人数分配。"
+    },
+    {
+      "source_id": 251,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "count_scope_ambiguity"
+      ],
+      "note": "保留不确定：total number of assignments=3^6未明确计未过滤的所有映射还是同时要求三项目非空的有效映射，两个语义不同。3^6未展开且不是所求的非空项目计数答案，本身不算已解最终值；拒绝强判通过的依据是作用域仍未明确。",
+      "initial_review": {
+        "source_id": 251,
+        "model_label": "B",
+        "source_status": "consistent",
+        "semantic_status": "uncertain",
+        "no_answer_or_complete_solution": true,
+        "error_types": [],
+        "warnings": [
+          "count_scope_ambiguity"
+        ],
+        "note": "各项目非空及有效分配目标正确，但the total number of assignments is 3^6未明示计未筛选全部映射还是已受覆盖约束的有效映射；前者正确、后者冲突。未展开3^6不按答案泄漏判。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 251,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "六个带固定序号的工程师各选唯一项目且三个项目均非空；固定顺序不额外提供排列自由，未把可区分工程师合并。"
+    },
+    {
+      "source_id": 332,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "三输出正实数，约束xyz(x+y+z)=1，目标(x+y)(y+z)最小化，公共项对应Bravo，不改变角色。"
+    },
+    {
+      "source_id": 332,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "稳定指数定义为三输出乘积再乘总和且等于1；耦合项为(Alpha+Bravo)(Bravo+Charlie)，正域及最小目标完整。"
+    },
+    {
+      "source_id": 332,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "稳定指数定义为三输出乘积再乘总和且等于1；耦合项为(Alpha+Bravo)(Bravo+Charlie)，三正域及最小目标完整。"
+    },
+    {
+      "source_id": 346,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "正长度、应力x²−4x+4、立方根等于16及求正根完整；应力非负由平方恒等式蕴含，稳定值非负由16蕴含。"
+    },
+    {
+      "source_id": 346,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "正长度、应力x²−4x+4、立方根等于16及求正根完整；应力非负由平方恒等式蕴含，稳定值非负由16蕴含。"
+    },
+    {
+      "source_id": 346,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "正长度、应力x²−4x+4、立方根等于16及求正根完整；应力非负由平方恒等式蕴含，稳定值非负由16蕴含。"
+    },
+    {
+      "source_id": 361,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "unsigned_horizontal_distance"
+      ],
+      "note": "水平距离是距中线的非负大小，并未把锚点位置声明为非负横坐标；三锚点均在完整抛物面、一个为底点，三边等长且长度为锚点间距离，保留等边三角形目标。"
+    },
+    {
+      "source_id": 361,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "unsigned_horizontal_distance"
+      ],
+      "note": "非负域修饰水平距离大小而非锚点横坐标；完整抛物面、底点横纵距离均0、三锚点构成三角形且三梁等长，未明示排除左支。"
+    },
+    {
+      "source_id": 361,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "用实数x及非负y定义x²=8y，底点(0,0)，三个曲线上锚点组成三角形，每对锚点距离同为梁长，恰为等边内接目标。"
+    },
+    {
+      "source_id": 371,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "三实参数、二次电压公式、对所有t∈[0,1]的绝对值上界完整；目标为三系数绝对值之和的最大值。"
+    },
+    {
+      "source_id": 371,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "三实参数、二次电压公式及整个闭区间的全称约束保留；objective虽不重复约束，最大化目标与relations一致。"
+    },
+    {
+      "source_id": 371,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "三实参数和t闭区间、二次式对所有t绝对值≤1完整；最大化三个参数绝对值之和，无已算系数或目标值。"
+    },
+    {
+      "source_id": 380,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "implied_positive_domain"
+      ],
+      "note": "原比值|speed²−81|/[speed(speed−36)]<0完整；非负分子与严格负比值强制分母为负，而speed≤0时分母不可能为负，故附加speed>0由原条件蕴含。"
+    },
+    {
+      "source_id": 380,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "实数速度、绝对值分子、speed(speed−36)分母及严格小于0保留；比值定义隐含分母非零，目标完整解集。"
+    },
+    {
+      "source_id": 380,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留严格负比值及原分子分母；显式热稳定指数不能为0属于必要定义域，并非额外速度限制。"
+    },
+    {
+      "source_id": 491,
+      "model_label": "A",
+      "source_status": "ambiguous",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "known_source_choice_count_ambiguity",
+        "fixed_headlight_choice_count"
+      ],
+      "note": "SG的a unique pair of headlight arrangements未清楚说明一个成对部件还是两种选项，ori_question写1 pair of googly eyes；输出固定两种灯组，按量规保留源歧义，不借原题补定SG或择臂。"
+    },
+    {
+      "source_id": 491,
+      "model_label": "B",
+      "source_status": "ambiguous",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "known_source_choice_count_ambiguity",
+        "fixed_headlight_choice_count"
+      ],
+      "note": "SG的a unique pair of headlight arrangements未清楚说明一个成对部件还是两种选项，ori_question写1 pair of googly eyes；输出固定两种灯组，按量规保留源歧义，不借原题补定SG或择臂。"
+    },
+    {
+      "source_id": 491,
+      "model_label": "C",
+      "source_status": "ambiguous",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "known_source_choice_count_ambiguity",
+        "fixed_headlight_choice_count"
+      ],
+      "note": "源头灯a unique pair of headlight arrangements的选项数不明确且原题为1对眼睛；输出选择两种灯组，屋顶含缺省与其他部件关系保留，三标签对称uncertain。"
+    },
+    {
+      "source_id": 495,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "wrong_denominator_domain",
+        "unsupported_positive_constraint"
+      ],
+      "warnings": [],
+      "note": "源要求外层log10(critical balance value)非零，不要求正；输出在域和关系都写stability factor>0，错误排除外层对数为负但比值有定义的浓度。"
+    },
+    {
+      "source_id": 495,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": [
+        "wrong_denominator_domain",
+        "unsupported_positive_constraint"
+      ],
+      "warnings": [],
+      "note": "把stability factor≠0替换为>0并称仅正值时效率有定义；内层参数及critical balance value正值正确，仍不能抵消错误外层对数正性要求。"
+    },
+    {
+      "source_id": 495,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [
+        "domain_target_projection"
+      ],
+      "note": "两层log10顺序、内层参数>0、critical balance value>0及外层对数≠0均正确；未重写效率比值不影响本题仅求定义域，分子由给定浓度自动为负。"
+    }
+  ],
+  "anonymous_sha256": "cbb96153ed13fb833638bd7301deded1e817769457b3cd339f31691cf6bc5c8a"
+}

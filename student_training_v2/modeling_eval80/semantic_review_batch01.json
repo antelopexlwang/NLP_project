@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "batch": 1,
+  "anonymous_outputs_sha256": "2df5c46a6293eb388260f8b93a6a3dd3d7f7a30a673c349ca98a001246ef349c",
+  "review_protocol_sha256": "dd8d48058326d21c3c9e11017b641107c85b0182ea0635e32ed6c58d344f85f4",
+  "review_reference_sha256": "57c3849fce386db1fd470273eeb4c5e5ef04d04fa896423276eddc28d5cefdde",
+  "final_answers_used": false,
+  "condition_identity_disclosed": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 498,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": ["按冻结参考，电流名称不蕴含实数或正数限制；代数递推允许复数。"],
+      "computed_values": false,
+      "note": "虽完整保留I_(n+1)=1/(1-I_n)、I_3=I_1和I_9^9，却额外规定'I_n is a real number'；该实数域与递推及I_3=I_1不相容。"
+    },
+    {
+      "source_id": 498,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": ["按冻结参考，电流名称不蕴含实数或正数限制；代数递推允许复数。"],
+      "computed_values": false,
+      "note": "递推、第三项等于第一项及九次幂目标齐全，但'I_n is a real number'排除了必要复数解，不能因目标公式正确而忽略该附加域。"
+    },
+    {
+      "source_id": 498,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": ["按冻结参考，电流名称不蕴含实数或正数限制；代数递推允许复数。"],
+      "computed_values": false,
+      "note": "额外规定每项'current ... is a real number in the interval (0, 1)'和九次幂为正实数；(0,1)经1/(1-x)映射后不再在(0,1)，与递推矛盾。"
+    },
+    {
+      "source_id": 159,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "将风险定义为x的函数，保留y=x²+2.6x+3.6=(x+b)²+f及常数b、f，目标s=b+f并要求小数；仅将c改名f。"
+    },
+    {
+      "source_id": 159,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "完整陈述两个风险表达式等价、系数2.6与常数3.6、balance constant与risk floor之和，并要求小数形式。"
+    },
+    {
+      "source_id": 159,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留同一函数的两种形式y=x²+2.6x+3.6=(x+b)²+f及实常数，目标s=b+f的小数形式与原题等价。"
+    },
+    {
+      "source_id": 26,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["按已披露参考，将七个个体模块视为可区分；槽位相同不表示模块相同。"],
+      "computed_values": false,
+      "note": "明确七个模块各占一槽且'The modules are distinct'，A/B/C两两不相邻、轮转视为同一排列，计数目标X及补集表达X=Y-Z均正确。"
+    },
+    {
+      "source_id": 26,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "wrong_relation"],
+      "warnings": ["按已披露参考，将七个个体模块视为可区分；槽位相同不表示模块相同。"],
+      "computed_values": false,
+      "note": "将四个其他模块写成'indistinct in type'，并规定仅敏感模块相对位置不同才算不同；这抹掉其余四个个体的排列区别，改变计数对象。"
+    },
+    {
+      "source_id": 26,
+      "model_label": "C",
+      "semantic_status": "uncertain",
+      "error_types": ["ambiguous_domain"],
+      "warnings": ["按已披露参考，将七个个体模块视为可区分；槽位相同不表示模块相同。"],
+      "computed_values": false,
+      "note": "不相邻、七槽及轮转目标完整；但'module in {Alpha, Beta, Gamma, other}'似把四个其他模块合并为一个值，又写'all modules are distinct except that ...'。无法确认other只是类型占位还是同一对象，故不能确认可区分性等价。"
+    },
+    {
+      "source_id": 293,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留实数I、H=54I-144≤0与P=12-20I<0的同时成立，目标为约分后的标准区间；两端严格性完整。"
+    },
+    {
+      "source_id": 293,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确54i-144≤0、12-20i<0及同时满足，两式数值与严格性正确，要求精确区间和最简分数。"
+    },
+    {
+      "source_id": 293,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "实数I的两个定义式及H≤0、P<0齐全，求两条件交集的标准区间并约分，与原题等价。"
+    },
+    {
+      "source_id": 461,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["使用SG已给出的近似读数1.047、6.708、约4，而非原题精确写法；这些近似不改变本题取整目标投影，4附近两分支给同一取整值。"],
+      "computed_values": false,
+      "note": "三项读数沿用SG，三者均明确低于4向上取整、至少4向下取整，S为三项和；近似值仍处于相同取整区间，未算出调整值。"
+    },
+    {
+      "source_id": 461,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["使用SG已给出的近似读数1.047、6.708、约4，而非原题精确写法；这些近似不改变本题取整目标投影，4附近两分支给同一取整值。"],
+      "computed_values": false,
+      "note": "保留三项具体读数、阈值4两侧正确的floor/ceil操作及三项求和目标；SG近似造成的数值变化不改变这些取整值。"
+    },
+    {
+      "source_id": 461,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["温度分支阈值写成6.708而不是4，作为一般取整函数并不等价；但输出目标将温度固定为6.708，该附加分支在本题可达输入上仍为floor，故目标投影等价。", "所列1.047、6.708和4均来自SG，不记作主动计算。"],
+      "computed_values": false,
+      "note": "压力及振动阈值4操作正确，目标固定三读数并求和；温度虽然错误推广为以6.708分支，但固定温度6.708（原精确输入也大于6.708）与阈值4均选floor，未改变本题目标投影。"
+    },
+    {
+      "source_id": 302,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "wrong_objective", "omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "将M设为D*k并假设流体时间周期、有限运行时间T，目标C是时间测量间隔；没有将C定义为31/11111十进制展开的最短重复数字块长度，改变所求对象。"
+    },
+    {
+      "source_id": 302,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "wrong_objective", "omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "虽然写base 10和最小正整数，仍将C定义为流体测量读数在时间上的周期，M=D*k、R=(M_1,...,M_C)未链接十进制各位；不是31/11111的数字循环节长度。"
+    },
+    {
+      "source_id": 302,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": ["objective确实写了31/11111的十进制循环节长度；不能用正确目标句抵消非等价的时间周期附加约束。"],
+      "computed_values": false,
+      "note": "把distribution_pattern定义为随时间的每喷嘴分配序列，又规定流体'uniform over time'且cycle_length为该时间序列最小正整数周期；恒定时间分配的周期约束不等于有理数的数字周期，与正确十进制目标同时加入而改变模型。"
+    },
+    {
+      "source_id": 479,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": ["主动写8=2^3并指出唯一素因子2；计算行为与语义判定分开。"],
+      "computed_values": true,
+      "note": "gcd(f,8)>1与无逆元关系正确，也提及不可非平凡分解的频率，但目标额外限定'less than or equal to a certain upper bound'，声称上界由有限数量隐含定义；原题没有任意上界，有限性不能确定这个新增筛选条件。"
+    },
+    {
+      "source_id": 479,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": ["ambiguous_domain"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "正确写g=8、无相移当且仅当gcd(f,8)>1及求和，然而只显式规定f为正整数并重复'fundamental channel frequency'，未重述素数/无非平凡因子。该术语若承接题面定义则等价，若只是物理名称则缺必要素数域，无法确认其数学域。"
+    },
+    {
+      "source_id": 479,
+      "model_label": "C",
+      "semantic_status": "uncertain",
+      "error_types": ["ambiguous_domain"],
+      "warnings": ["主动写g=8=2^3，属于题目特定中间分解；未直接给出所求总和。"],
+      "computed_values": true,
+      "note": "S为所有gcd(f,8)>1的fundamental频率并求T的总和，关系正确；但f仅显式属于正整数，素数条件只可能藏在未展开的'fundamental channel frequency'中，不能确认是在保留题面素数定义还是遗漏必要域。"
+    },
+    {
+      "source_id": 252,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留x任意实数、A=x+7、B=2-x、G=4AB，求G的最大值而非最大点，数值和操作齐全。"
+    },
+    {
+      "source_id": 252,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确4(control value+7)(2-control value)及任意实数域，目标为增长率最大数值，没有加入物理非负限制。"
+    },
+    {
+      "source_id": 252,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "实数x及两个因子、常数4的乘法关系完整，目标明确最大G且遍历所有实数x，与原题一致。"
+    },
+    {
+      "source_id": 323,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["依冻结参考使用普通均匀边界抽样约定；互异限制只排除概率为零的重合事件。"],
+      "computed_values": false,
+      "note": "两条边界端点弦保留A-B、C-D配对，交替循环次序当且仅当内部相交；用均匀相对次序替代独立均匀坐标，是相交概率的等价投影。"
+    },
+    {
+      "source_id": 323,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["依冻结参考使用普通均匀边界抽样约定；互异限制只排除概率为零的重合事件。"],
+      "computed_values": false,
+      "note": "明确四个独立均匀边界点、P1-P2与P3-P4两线段、圆内相交事件及其概率；互异条件不改变连续抽样概率。"
+    },
+    {
+      "source_id": 323,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["依冻结参考使用普通均匀边界抽样约定；互异限制只排除概率为零的重合事件。"],
+      "computed_values": false,
+      "note": "四点独立均匀取于圆周，两组指定配对连接为直线段，目标是圆内相交概率，域与事件完整。"
+    },
+    {
+      "source_id": 276,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "初始能量为非负实数，effective power=sqrt(E)、Impact Score=sqrt(120-effective power)，whole number含零且隐含外根号有定义；目标为合格E的数量。"
+    },
+    {
+      "source_id": 276,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "E、P、I为非负实数，P=sqrt(E)、S=120、I=sqrt(S-P)且I为whole number，包含零及根号域，求不同合格E的数量。"
+    },
+    {
+      "source_id": 276,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "完整保留实数非负初始能量、两次主平方根和常数120，I是含零whole number，根号有定义的条件隐含保留，目标为E的计数。"
+    }
+  ]
+}

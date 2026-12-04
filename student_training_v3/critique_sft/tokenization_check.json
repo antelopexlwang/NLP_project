@@ -1,0 +1,5 @@
+{
+  "examples": 37,
+  "maximum_tokens": 865,
+  "completion_only": true
+}

@@ -1,0 +1,18 @@
+{
+  "protocol_sha256": "c9a6056840becb15a52266bd7d74891824470787d6097ccc878c13ad53a9bc77",
+  "quality_review_protocol_sha256": "b534368b2cf265915076117ce6c93deb9c2c27d95d8ba25aff4716a6d156e3a0",
+  "training_source_sha256": "a50dee90fdb59d7ed2a6bb283cef6c358949818246c46ce8e127742c5bd27ab4",
+  "files_sha256": {
+    "student_audit.py": "0150eed24a53898b3285f042333615c8a86ac482ad55fe8a5534d94248ebb853",
+    "test_student_audit.py": "e87a4f37a2a074b6b05bd2f808759e1e55a22b8254e825f37a0b3b5fc5841262",
+    "student_critique.py": "fba65fcc98c69fc55911efdf1dec8eca148093ee254c8fbf1ed6ccaf55870350",
+    "test_student_critique.py": "dc20f36fab363f614f8b090b4c60b142071e1ff7fc155b549f1a73608205faae",
+    "student_train.py": "3d88d6dd0b8f9e72785d9f79d7465181387c1fe29457591963d8306074250786",
+    "modeling_pilot.py": "0938736307be70ea2cfcb39e36465a3a7bbd8de787daf32555a0086c73bbdc89",
+    "student_setup.py": "decab68625614ee859860752852fb3428865dee061e29ed1a7b5316599d2e33d",
+    "requirements-student.txt": "ae2d62d416c79c696dfdc7d08c3d269376f0210509b0b3599159bbd2e93ca224"
+  },
+  "teacher_calls_started": false,
+  "student_outputs_seen": false,
+  "training_performed": false
+}

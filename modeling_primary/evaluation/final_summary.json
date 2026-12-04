@@ -1,0 +1,563 @@
+{
+  "schema_version": 1,
+  "primary_originals": 100,
+  "conditions": {
+    "base": {
+      "samples": 100,
+      "semantic_pass": 88,
+      "semantic_fail": 12,
+      "semantic_uncertain": 0,
+      "pass_fraction_lower_upper_with_uncertainty": [
+        0.88,
+        0.88
+      ],
+      "strict_schema_valid": 100,
+      "truncated": 0,
+      "completion_tokens_total": 23952,
+      "completion_tokens_median": 231.5,
+      "generation_seconds_excluding_load": 856.7467,
+      "by_subject_descriptive": {
+        "Algebra": {
+          "samples": 30,
+          "pass": 27,
+          "fail": 3,
+          "uncertain": 0
+        },
+        "Counting & Probability": {
+          "samples": 6,
+          "pass": 6,
+          "fail": 0,
+          "uncertain": 0
+        },
+        "Geometry": {
+          "samples": 8,
+          "pass": 8,
+          "fail": 0,
+          "uncertain": 0
+        },
+        "Intermediate Algebra": {
+          "samples": 22,
+          "pass": 18,
+          "fail": 4,
+          "uncertain": 0
+        },
+        "Number Theory": {
+          "samples": 16,
+          "pass": 14,
+          "fail": 2,
+          "uncertain": 0
+        },
+        "Prealgebra": {
+          "samples": 13,
+          "pass": 11,
+          "fail": 2,
+          "uncertain": 0
+        },
+        "Precalculus": {
+          "samples": 5,
+          "pass": 4,
+          "fail": 1,
+          "uncertain": 0
+        }
+      },
+      "by_level_descriptive": {
+        "Level 4": {
+          "samples": 60,
+          "pass": 56,
+          "fail": 4,
+          "uncertain": 0
+        },
+        "Level 5": {
+          "samples": 40,
+          "pass": 32,
+          "fail": 8,
+          "uncertain": 0
+        }
+      },
+      "by_native_style_descriptive": {
+        "geometric_description": {
+          "samples": 30,
+          "pass": 29,
+          "fail": 1,
+          "uncertain": 0
+        },
+        "mathematical_relational": {
+          "samples": 44,
+          "pass": 38,
+          "fail": 6,
+          "uncertain": 0
+        },
+        "native_story": {
+          "samples": 26,
+          "pass": 21,
+          "fail": 5,
+          "uncertain": 0
+        }
+      }
+    },
+    "matched_teacher": {
+      "samples": 100,
+      "semantic_pass": 86,
+      "semantic_fail": 14,
+      "semantic_uncertain": 0,
+      "pass_fraction_lower_upper_with_uncertainty": [
+        0.86,
+        0.86
+      ],
+      "strict_schema_valid": 98,
+      "truncated": 1,
+      "completion_tokens_total": 27255,
+      "completion_tokens_median": 244.0,
+      "generation_seconds_excluding_load": 1893.9862,
+      "by_subject_descriptive": {
+        "Algebra": {
+          "samples": 30,
+          "pass": 28,
+          "fail": 2,
+          "uncertain": 0
+        },
+        "Counting & Probability": {
+          "samples": 6,
+          "pass": 5,
+          "fail": 1,
+          "uncertain": 0
+        },
+        "Geometry": {
+          "samples": 8,
+          "pass": 7,
+          "fail": 1,
+          "uncertain": 0
+        },
+        "Intermediate Algebra": {
+          "samples": 22,
+          "pass": 18,
+          "fail": 4,
+          "uncertain": 0
+        },
+        "Number Theory": {
+          "samples": 16,
+          "pass": 13,
+          "fail": 3,
+          "uncertain": 0
+        },
+        "Prealgebra": {
+          "samples": 13,
+          "pass": 12,
+          "fail": 1,
+          "uncertain": 0
+        },
+        "Precalculus": {
+          "samples": 5,
+          "pass": 3,
+          "fail": 2,
+          "uncertain": 0
+        }
+      },
+      "by_level_descriptive": {
+        "Level 4": {
+          "samples": 60,
+          "pass": 51,
+          "fail": 9,
+          "uncertain": 0
+        },
+        "Level 5": {
+          "samples": 40,
+          "pass": 35,
+          "fail": 5,
+          "uncertain": 0
+        }
+      },
+      "by_native_style_descriptive": {
+        "geometric_description": {
+          "samples": 30,
+          "pass": 27,
+          "fail": 3,
+          "uncertain": 0
+        },
+        "mathematical_relational": {
+          "samples": 44,
+          "pass": 39,
+          "fail": 5,
+          "uncertain": 0
+        },
+        "native_story": {
+          "samples": 26,
+          "pass": 20,
+          "fail": 6,
+          "uncertain": 0
+        }
+      }
+    },
+    "critique_sft": {
+      "samples": 100,
+      "semantic_pass": 80,
+      "semantic_fail": 19,
+      "semantic_uncertain": 1,
+      "pass_fraction_lower_upper_with_uncertainty": [
+        0.8,
+        0.81
+      ],
+      "strict_schema_valid": 100,
+      "truncated": 0,
+      "completion_tokens_total": 22129,
+      "completion_tokens_median": 209.0,
+      "generation_seconds_excluding_load": 1567.2046,
+      "by_subject_descriptive": {
+        "Algebra": {
+          "samples": 30,
+          "pass": 23,
+          "fail": 7,
+          "uncertain": 0
+        },
+        "Counting & Probability": {
+          "samples": 6,
+          "pass": 5,
+          "fail": 1,
+          "uncertain": 0
+        },
+        "Geometry": {
+          "samples": 8,
+          "pass": 7,
+          "fail": 0,
+          "uncertain": 1
+        },
+        "Intermediate Algebra": {
+          "samples": 22,
+          "pass": 17,
+          "fail": 5,
+          "uncertain": 0
+        },
+        "Number Theory": {
+          "samples": 16,
+          "pass": 14,
+          "fail": 2,
+          "uncertain": 0
+        },
+        "Prealgebra": {
+          "samples": 13,
+          "pass": 11,
+          "fail": 2,
+          "uncertain": 0
+        },
+        "Precalculus": {
+          "samples": 5,
+          "pass": 3,
+          "fail": 2,
+          "uncertain": 0
+        }
+      },
+      "by_level_descriptive": {
+        "Level 4": {
+          "samples": 60,
+          "pass": 53,
+          "fail": 7,
+          "uncertain": 0
+        },
+        "Level 5": {
+          "samples": 40,
+          "pass": 27,
+          "fail": 12,
+          "uncertain": 1
+        }
+      },
+      "by_native_style_descriptive": {
+        "geometric_description": {
+          "samples": 30,
+          "pass": 25,
+          "fail": 4,
+          "uncertain": 1
+        },
+        "mathematical_relational": {
+          "samples": 44,
+          "pass": 35,
+          "fail": 9,
+          "uncertain": 0
+        },
+        "native_story": {
+          "samples": 26,
+          "pass": 20,
+          "fail": 6,
+          "uncertain": 0
+        }
+      }
+    }
+  },
+  "primary_comparison": "critique_sft_minus_matched_teacher",
+  "comparisons_exploratory": {
+    "critique_sft_minus_matched_teacher": {
+      "known_pairs": 99,
+      "uncertain_pairs_excluded_from_test": 1,
+      "fixed_ids": [
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/90",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/355",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/21",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/258",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/735",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/382",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/284",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/259"
+      ],
+      "regressed_ids": [
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/41",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/180",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/416",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/249",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/779",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/295",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/255",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/719",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/397",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/288",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/617",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/253",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/351"
+      ],
+      "net_pass_change_on_known_pairs": -5,
+      "both_pass": 72,
+      "both_fail": 6,
+      "exact_mcnemar_p_exploratory": 0.38331031799316406,
+      "paired_bootstrap_95_percent_interval_pp": [
+        -14.141,
+        4.04
+      ],
+      "bootstrap_original_unit": true,
+      "bootstrap_repetitions": 20000,
+      "bootstrap_seed": 20261129,
+      "holm_adjusted_p_exploratory": 0.7666206359863281
+    },
+    "critique_sft_minus_base": {
+      "known_pairs": 99,
+      "uncertain_pairs_excluded_from_test": 1,
+      "fixed_ids": [
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/90",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/7",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1177",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/169"
+      ],
+      "regressed_ids": [
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/416",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/249",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/779",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/413",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/295",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/406",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/255",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/397",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/253",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/525",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/351"
+      ],
+      "net_pass_change_on_known_pairs": -7,
+      "both_pass": 76,
+      "both_fail": 8,
+      "exact_mcnemar_p_exploratory": 0.11846923828125,
+      "paired_bootstrap_95_percent_interval_pp": [
+        -15.152,
+        0.0
+      ],
+      "bootstrap_original_unit": true,
+      "bootstrap_repetitions": 20000,
+      "bootstrap_seed": 20261129,
+      "holm_adjusted_p_exploratory": 0.35540771484375
+    },
+    "matched_teacher_minus_base": {
+      "known_pairs": 100,
+      "uncertain_pairs_excluded_from_test": 0,
+      "fixed_ids": [
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/41",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/180",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/7",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1177",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/719",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/288",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/617",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/169"
+      ],
+      "regressed_ids": [
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:precalculus/test/413",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/406",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/355",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/21",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/258",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:intermediate_algebra/test/735",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/525",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/382",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/284",
+        "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/259"
+      ],
+      "net_pass_change_on_known_pairs": -2,
+      "both_pass": 78,
+      "both_fail": 4,
+      "exact_mcnemar_p_exploratory": 0.8145294189453125,
+      "paired_bootstrap_95_percent_interval_pp": [
+        -10.0,
+        6.0
+      ],
+      "bootstrap_original_unit": true,
+      "bootstrap_repetitions": 20000,
+      "bootstrap_seed": 20261129,
+      "holm_adjusted_p_exploratory": 0.8145294189453125
+    }
+  },
+  "matched_training": {
+    "matched_teacher": {
+      "condition": "matched_teacher",
+      "source_training_result_sha256": "9683d7b59ada7af3e39b35ffa4e182e091026c2e3d85f019ce35e816b4d51037",
+      "heldout_sha256": "04f5e3311668dddad3db5e5f04d36eadca82a3a1ed07ffc7090a5f6963413a5a",
+      "result": {
+        "condition": "matched_teacher",
+        "examples": 37,
+        "source_ids": [
+          12,
+          24,
+          34,
+          44,
+          55,
+          62,
+          67,
+          84,
+          85,
+          88,
+          93,
+          103,
+          123,
+          130,
+          136,
+          140,
+          151,
+          152,
+          158,
+          162,
+          165,
+          197,
+          202,
+          213,
+          214,
+          215,
+          216,
+          217,
+          231,
+          241,
+          249,
+          332,
+          346,
+          361,
+          371,
+          380,
+          495
+        ],
+        "optimizer_steps": 30,
+        "epochs": 3.0,
+        "seed": 42,
+        "training_loss": 0.4158961594104767,
+        "elapsed_seconds": 62.432,
+        "peak_allocated_gib": 9.2286,
+        "adapter_weights_changed": true,
+        "base_weights_updated": false,
+        "adapter_files_sha256": {
+          "README.md": "67df6b362e5b8097deff1c8d484164157cdc0886423a1417c3215336c826db4f",
+          "adapter_config.json": "8d70c9f12cddeb9eba2658e32e7729a59873fad53bc6f07f6ca894e3f43bb3bd",
+          "adapter_model.safetensors": "feb73bc6a0fec3e7f98052d65f035c403a03bf219565985beee5b942f3d7e3e8"
+        },
+        "protocol_sha256": "868b6aa52eaa262418b3b26c734c5e7260b980839d4a53909b46688f6e8c4036",
+        "implementation_sha256": "f0e839e2f8b33c22c607874d0f9ce06991e2491125352c93788731a207c9b3e4",
+        "training_manifest_sha256": "21a5db304e7d6c0da10164f7799cde1927fa45720b308b3595048afaf0363ecd",
+        "checkpoint_policy": "One fixed seed42, final checkpoint only; no test-based selection or hyperparameter search"
+      },
+      "base_parameter_fingerprint_before": "38bd4400dc65d20851b0523c16c989bd4ea557715c5da61ea722d136a971c785",
+      "base_parameter_fingerprint_after": "38bd4400dc65d20851b0523c16c989bd4ea557715c5da61ea722d136a971c785",
+      "all_original_base_parameter_tensors_verified": 398,
+      "base_tensor_values_unchanged": true
+    },
+    "critique_sft": {
+      "condition": "critique_sft",
+      "source_training_result_sha256": "71b62d19ce5ef03d676b3c42eaefee212a475eb712d3bc9df74da980ce048f82",
+      "heldout_sha256": "04f5e3311668dddad3db5e5f04d36eadca82a3a1ed07ffc7090a5f6963413a5a",
+      "result": {
+        "condition": "critique_sft",
+        "examples": 37,
+        "source_ids": [
+          12,
+          24,
+          34,
+          44,
+          55,
+          62,
+          67,
+          84,
+          85,
+          88,
+          93,
+          103,
+          123,
+          130,
+          136,
+          140,
+          151,
+          152,
+          158,
+          162,
+          165,
+          197,
+          202,
+          213,
+          214,
+          215,
+          216,
+          217,
+          231,
+          241,
+          249,
+          332,
+          346,
+          361,
+          371,
+          380,
+          495
+        ],
+        "optimizer_steps": 30,
+        "epochs": 3.0,
+        "seed": 42,
+        "training_loss": 0.0799041452507178,
+        "elapsed_seconds": 61.23,
+        "peak_allocated_gib": 9.3824,
+        "adapter_weights_changed": true,
+        "base_weights_updated": false,
+        "adapter_files_sha256": {
+          "README.md": "67df6b362e5b8097deff1c8d484164157cdc0886423a1417c3215336c826db4f",
+          "adapter_config.json": "edb567304e4b55b0e2e8399ad9c5f92c223d4f362491a7520d875d87535db1e2",
+          "adapter_model.safetensors": "ac91451ab9e9c65acbf587588860f7263f4fe650983693f68559bb7e93b7ea20"
+        },
+        "protocol_sha256": "868b6aa52eaa262418b3b26c734c5e7260b980839d4a53909b46688f6e8c4036",
+        "implementation_sha256": "f0e839e2f8b33c22c607874d0f9ce06991e2491125352c93788731a207c9b3e4",
+        "training_manifest_sha256": "21a5db304e7d6c0da10164f7799cde1927fa45720b308b3595048afaf0363ecd",
+        "checkpoint_policy": "One fixed seed42, final checkpoint only; no test-based selection or hyperparameter search"
+      },
+      "base_parameter_fingerprint_before": "38bd4400dc65d20851b0523c16c989bd4ea557715c5da61ea722d136a971c785",
+      "base_parameter_fingerprint_after": "38bd4400dc65d20851b0523c16c989bd4ea557715c5da61ea722d136a971c785",
+      "all_original_base_parameter_tensors_verified": 398,
+      "base_tensor_values_unchanged": true
+    }
+  },
+  "new_teacher_api_calls": 0,
+  "gpu_cost_billed_verified": false,
+  "initial_review_batch_sha256": {
+    "semantic_review_batch01.json": "36f0666e859b196a7343a7ada039db718dbd5c2840625c236412b86f6c17d46c",
+    "semantic_review_batch02.json": "7075ecc0360057630f53fe0f1d10b06edc4acfe6f89a97296a059f8d8aeead5b",
+    "semantic_review_batch03.json": "7053d9ac39268e72aebfb4c3b4ec2c07fd85898ae744dd48158c8b0afba3c2bc",
+    "semantic_review_batch04.json": "8adac0a32537ebc0b0cfbc65641d6c794eb59efc67705ba519ae3fff4b2552a2"
+  },
+  "lead_adjudication_sha256": "0202317b975ccf8eeffd0b52865ffd6d552b68e22f7b85d978e891424d4c8c97",
+  "anonymous_outputs_sha256": "7d9dab433e0192afe9e13894cf4d24fa2a090b7d3c462abb24ec0336d380b414",
+  "semantic_review_protocol_sha256": "2e076b36af114bc66d466255f2a87e6cce83cb2da0e5e835526c46997883b5f5",
+  "heldout_sha256": "04f5e3311668dddad3db5e5f04d36eadca82a3a1ed07ffc7090a5f6963413a5a",
+  "source_native_style_counts": {
+    "geometric_description": 30,
+    "mathematical_relational": 44,
+    "native_story": 26
+  },
+  "source_issue_originals": [],
+  "independent_human_gold": false,
+  "public_pretraining_exposure": "unknown",
+  "interpretation": "Final seed42 matching37-label comparison on pre-sealed native text originals; not identical SG distribution or expert gold. Training losses are not comparable evidence of new-question accuracy. Do not tune on these100 now-exposed outputs."
+}

@@ -1,0 +1,10 @@
+{
+  "samples": 100,
+  "raw_sha256": "0710194eb62a8200421bc3a08c6a0aec77c345a405cc371776f2f43f945d5bbf",
+  "strict_schema_valid": 100,
+  "truncated": 0,
+  "completion_tokens": 22129,
+  "generation_seconds_excluding_load": 1567.2046,
+  "semantic_accuracy": null,
+  "continued_from_saved_examples": 0
+}

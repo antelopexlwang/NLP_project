@@ -1,0 +1,92 @@
+{
+  "candidates_sha256": "3c61447441762c0b5821b06b64e0699a1e9ef85b8b7be9fddf8d1e91d951ab60",
+  "source_answers_used": false,
+  "model_outputs_used": false,
+  "samples": [
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/252",
+      "status": "consistent",
+      "reason": "普通六面骰的点数为1至6，题面用2点与1点的例子明确概率正比于各自点数，归一化便能确定分布。所求是一次掷骰的期望，以普通分数表示。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/526",
+      "status": "consistent",
+      "reason": "边长从1厘米起、每分钟增加2厘米，比较的是十分钟后边长的平方减初始边长的平方，并要求不写单位。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/177",
+      "status": "consistent",
+      "reason": "表内两行分别给出首飞和最长飞行的距离、时间，足以定义各自平均速度x和y。题目要求两者的算术平均并取至十分位，不是把两段距离和时间各自合并。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/427",
+      "status": "consistent",
+      "reason": "非负实数x确定两段直线路径的端点；按给定的各段速度求用时，瞬移不耗时。两段用时之和给出明确的最小化目标，不是最小化路程。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/239",
+      "status": "consistent",
+      "reason": "同色球不可区分、红绿各两颗、三个盒子可区分，且没有非空要求；一种分配由每盒的红球数和绿球数确定。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/596",
+      "status": "consistent",
+      "reason": "题面逐一指定管装总价和体积的百分比参照品牌，并给出Fresh的单位体积价格。Glow与Fresh的总价比和体积比足以确定所求美分单价，Bright与Glow的体积关系不必用上。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/451",
+      "status": "ambiguous",
+      "reason": "每个位置随机选三种之一可以理解为分别独立抽取，也可用相关的随机选择实现，甚至每个位置都等可能时也能让六个位置共享一次抽取。两种机制对恰四株芦荟或恰五株罗勒的并事件给出不同概率，源参考指定的独立性并未写明。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/436",
+      "status": "consistent",
+      "reason": "圆形披萨是直径及含π输出的通常竞赛含义；直径增加2英寸，面积增加的44%以原面积为基准。两条关系足以确定正的原直径和所求原面积。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/48",
+      "status": "mismatch",
+      "reason": "题面只给单张成功概率及至少一张成功的门槛，缺少各张成败的联合规律；若各张同成同败，门槛永远达不到。源参考所加的独立性是反推最少张数的实质条件。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/771",
+      "status": "consistent",
+      "reason": "三段各给定路程与对应速度，因此总时间是三段各自的路程除以速度后相加。用全程距离除以总时间即可定义平均速度，输出为假分数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/396",
+      "status": "consistent",
+      "reason": "12和15必须是同一正整数的约数，故其质因数指数有明确下界。恰有16个正约数只允许提高质因数2的指数，不能引入其他质因数或提高3、5的指数，目标整数唯一。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/480",
+      "status": "consistent",
+      "reason": "年龄只取13至19；给定乘积的质因数中没有13、17、19，因子7和5分别锁定14和15的出现次数，剩余质因数再确定其他年龄的次数。无需另外给人数，所求平均年龄取至十分位。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/710",
+      "status": "consistent",
+      "reason": "首段免收，此后各比例只用于题面指定的相应收入区段，而不是整笔收入。正的累计付款落在收入到付款的严格递增区间，足以唯一反推收入。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/4",
+      "status": "consistent",
+      "reason": "苍蝇坐在圆形扇叶外缘随转动，因此每圈的路程是由6英尺直径确定的圆周长。恒定每分钟20圈和给出的累计路程足以确定时间，再取最近整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/397",
+      "status": "consistent",
+      "reason": "香草棒的单价比巧克力棒的c美元高2美元；Jamie与Kevin买的两种棒的数量都已指定。各品类按数量乘单价再相加，所求为关于c的合计金额。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/353",
+      "status": "consistent",
+      "reason": "题面直接给出以秒计时的离地高度函数，触地是非负时间内首次高度为零。初始高度为正且之后单调下降，不需补充物理参数；结果取至百分位。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/390",
+      "status": "consistent",
+      "reason": "两色总数各26，A堆非空且其黑牌数是红牌数的六倍，这限定了A堆张数并确定B堆的余量。B堆黑牌不可能为零，以其整除B堆红牌的条件能唯一筛出目标。"
+    }
+  ]
+}

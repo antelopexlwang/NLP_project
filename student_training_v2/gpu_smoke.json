@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "source_id": 491,
+  "sequence_tokens": 790,
+  "completion_tokens": 440,
+  "optimizer_steps": 0,
+  "weights_updated": false,
+  "finite_adapter_gradients": true,
+  "base_gradients_absent": true,
+  "loss_components": {
+    "cross_entropy": 0.7760926485061646,
+    "base_kl": 0.0
+  },
+  "peak_allocated_gib": 9.4971,
+  "elapsed_seconds": 0.988,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "protocol_sha256": "0f3ed8e110ebe0eb78244a2478255f135023fd3020c3a89b677044a9b58cc6f3",
+  "implementation_manifest_sha256": "dfa4c6f43a65394467e678024f8f72bf97619c2937be0a75cac8d8ddf694ce7b"
+}

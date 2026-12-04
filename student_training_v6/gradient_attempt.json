@@ -1,0 +1,15 @@
+{
+  "selected_training_ids": [
+    162,
+    217,
+    215,
+    249,
+    24,
+    85,
+    12,
+    495
+  ],
+  "seed": 42,
+  "source_solutions_sha256": "40b574f2ed123b64c8f8bbd2e81dab89d4f42293e73a2542298988542bde29ab",
+  "optimizer_steps_planned": 0
+}

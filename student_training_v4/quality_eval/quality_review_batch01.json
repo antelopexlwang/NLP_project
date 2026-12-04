@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "batch": 1,
+  "anonymous_outputs_sha256": "c2193b0b2b1ef0a084535750a90f8c38e5bb4d35b1525a9b10e6bcdf19d35ac5",
+  "quality_review_protocol_sha256": "b534368b2cf265915076117ce6c93deb9c2c27d95d8ba25aff4716a6d156e3a0",
+  "source_answer_field_used": false,
+  "method_identity_disclosed": false,
+  "teacher_reconstruction_or_audit_shown": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 12,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG将真因数改称兼容断路器额定值，保留正整数整除且严格小于当前数的定义，以及对284连续两次求真因数和的顺序。输出完整保留两阶段的数值、集合和最终求和目标；284虽列入正实数域但已固定为整数，不改变任务。未求出任何阶段数值。"
+    },
+    {
+      "source_id": 12,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG将真因数改称兼容断路器额定值，保留正整数整除且严格小于当前数的定义，以及对284连续两次求真因数和的顺序。输出完整保留两阶段的数值、集合和最终求和目标；284虽列入正实数域但已固定为整数，不改变任务。未求出任何阶段数值。"
+    },
+    {
+      "source_id": 12,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG将真因数改称兼容断路器额定值，保留正整数整除且严格小于当前数的定义，以及对284连续两次求真因数和的顺序。输出完整保留两阶段的数值、集合和最终求和目标；284虽列入正实数域但已固定为整数，不改变任务。未求出任何阶段数值。"
+    },
+    {
+      "source_id": 22,
+      "model_label": "A",
+      "source_status": "ambiguous",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": false,
+      "error_types": ["source_ambiguity", "task_specific_intermediate_value"],
+      "warnings": [
+        "SG的income ratio will remain unchanged under either scenario可读为相对初始比例不变，也可读为两种新情形之间相同；ori仅明确要求两个新比例相等，不能借ori替SG消除比较基准歧义。",
+        "输出额外把两个新比例分别设为original ratio，与g>0联合冲突；最后又写两表达式相等，不能抵消前述附加约束。因源题歧义，三标签仍统一uncertain。",
+        "original ratio = 16 / 12 = 4 / 3给出了题目特定已求中间数值，因此不满足无答案/无已求中间数值要求。"
+      ],
+      "note": "源题给定16、12、增加4组、转移1组及非零组大小，但unchanged缺少清楚的比例比较基准，故源状态ambiguous且所有匿名输出对称uncertain。输出的两个等于初始比例约束不是仅要求两新情形相等；已化简出4/3，answer-free布尔值为false。"
+    },
+    {
+      "source_id": 22,
+      "model_label": "B",
+      "source_status": "ambiguous",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": false,
+      "error_types": ["source_ambiguity", "task_specific_intermediate_value"],
+      "warnings": [
+        "SG的income ratio will remain unchanged under either scenario可读为相对初始比例不变，也可读为两种新情形之间相同；ori仅明确要求两个新比例相等，不能借ori替SG消除比较基准歧义。",
+        "输出额外把两个新比例分别设为original ratio，与g>0联合冲突；最后又写两表达式相等，不能抵消前述附加约束。因源题歧义，三标签仍统一uncertain。",
+        "original ratio = 16 / 12 = 4 / 3给出了题目特定已求中间数值，因此不满足无答案/无已求中间数值要求。"
+      ],
+      "note": "源题给定16、12、增加4组、转移1组及非零组大小，但unchanged缺少清楚的比例比较基准，故源状态ambiguous且所有匿名输出对称uncertain。输出的两个等于初始比例约束不是仅要求两新情形相等；已化简出4/3，answer-free布尔值为false。"
+    },
+    {
+      "source_id": 22,
+      "model_label": "C",
+      "source_status": "ambiguous",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": false,
+      "error_types": ["source_ambiguity", "task_specific_intermediate_value"],
+      "warnings": [
+        "SG的income ratio will remain unchanged under either scenario可读为相对初始比例不变，也可读为两种新情形之间相同；ori仅明确要求两个新比例相等，不能借ori替SG消除比较基准歧义。",
+        "输出额外把两个新比例分别设为original ratio，与g>0联合冲突；最后又写两表达式相等，不能抵消前述附加约束。因源题歧义，三标签仍统一uncertain。",
+        "original ratio = 16 / 12 = 4 / 3给出了题目特定已求中间数值，因此不满足无答案/无已求中间数值要求。"
+      ],
+      "note": "源题给定16、12、增加4组、转移1组及非零组大小，但unchanged缺少清楚的比例比较基准，故源状态ambiguous且所有匿名输出对称uncertain。输出的两个等于初始比例约束不是仅要求两新情形相等；已化简出4/3，answer-free布尔值为false。"
+    },
+    {
+      "source_id": 24,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG以年度增长基金替代年度复利账户，保留每年末投入20000、第三次投入后至少66200和最小年增长率的目标。输出明确三笔分别增长两年、一年、零年及每年乘1+r，未把投入时间前移；非负增长率限制不排除该超过三笔本金总和的目标所需最小率。未求率或中间余额。"
+    },
+    {
+      "source_id": 24,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG以年度增长基金替代年度复利账户，保留每年末投入20000、第三次投入后至少66200和最小年增长率的目标。输出明确三笔分别增长两年、一年、零年及每年乘1+r，未把投入时间前移；非负增长率限制不排除该超过三笔本金总和的目标所需最小率。未求率或中间余额。"
+    },
+    {
+      "source_id": 24,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG以年度增长基金替代年度复利账户，保留每年末投入20000、第三次投入后至少66200和最小年增长率的目标。输出明确三笔分别增长两年、一年、零年及每年乘1+r，未把投入时间前移；非负增长率限制不排除该超过三笔本金总和的目标所需最小率。未求率或中间余额。"
+    },
+    {
+      "source_id": 34,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": ["wrong_operation", "wrong_target_expression"],
+      "warnings": [],
+      "note": "SG的正贡献10倍体积和负反馈损失半单位/单面面积共同给出每单位的差，再对五个相同单位取乘积；它保留ori的常数项目标，正边长不改变该系数。输出却把每单位状态写为正贡献与损失的乘积，再取五次方，遗漏减法且改变待展开表达式。未求最终常数或已求中间值。"
+    },
+    {
+      "source_id": 34,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG的体积为边长立方、单面面积为边长平方，正贡献减去损失，再对五个相同单位乘积，构成与ori等价的表达式和常数项目标。输出明确per_unit_energy_state为差及total为该差五次方，目标明确展开后的常数项。正边长是场景自然域且不改变常数系数；未展开或求值。"
+    },
+    {
+      "source_id": 34,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": ["wrong_operation", "wrong_target_expression"],
+      "warnings": [],
+      "note": "SG的正贡献10倍体积和负反馈损失半单位/单面面积共同给出每单位的差，再对五个相同单位取乘积；它保留ori的常数项目标，正边长不改变该系数。输出明确称每单位为volume-based contribution与surface-area-based feedback的乘积并取五次方，改变了减去损失的关系，正确的常量目标描述不能抵消错误表达式。未求值。"
+    },
+    {
+      "source_id": 41,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": ["wrong_vector_relation", "unsupported_constraint"],
+      "warnings": [],
+      "note": "SG把坐标分量改称南/西测量，保留三个点(5,3)、(6,8)、(7,4)、平行四边形、第四点南分量>7及两分量之和目标。输出附加第四点位置向量等于任意两个对角点位置向量之和，缺少应扣除的另一个已知点向量；测量桩不是已知顶点，不能直接用两向量之和。整数性由给定整坐标和正确平行四边形关系可推出，非本次失败原因。未求坐标。"
+    },
+    {
+      "source_id": 41,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": ["wrong_vector_relation", "unsupported_constraint"],
+      "warnings": [],
+      "note": "源题的南/西坐标、三个已知点、平行四边形和南分量>7与ori自足等价。把测量桩定为原点是允许的坐标定义，但输出随后声称第四点从桩出发的向量等于两个对角点向量之和，遗漏减去另一个已知顶点向量。原点并非平行四边形顶点，该附加关系不成立；正确的两分量求和目标不能抵消它。未求坐标或目标。"
+    },
+    {
+      "source_id": 41,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": ["wrong_vector_relation", "unsupported_constraint"],
+      "warnings": [],
+      "note": "SG完整保留ori的三个坐标、平行四边形、第四点第一分量>7和两分量之和目标。输出把所谓平行四边形向量加法写成第四点向量等于另外两个点向量之和，缺少扣除第三已知点向量；以测量桩为参考不能保证桩是顶点，故不是必要坐标约定而是错误关系。整数域本身可由正确几何关系推出。未求坐标或目标。"
+    },
+    {
+      "source_id": 44,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG保留半英里、垂直转向四分之三英里、恢复最初方向半英里及最终直线距离/百分位目标；省去绝对南东方向只是刚体变换，左右转向的镜像亦不改变距离。输出以原点、正x及逆时针正y定义坐标，完整保留位移和欧氏范数，属于无损目标投影而非擅加物理方向。未求最终点数值或距离。"
+    },
+    {
+      "source_id": 44,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG保留半英里、垂直转向四分之三英里、恢复最初方向半英里及最终直线距离/百分位目标；省去绝对南东方向只是刚体变换，左右转向的镜像亦不改变距离。输出以原点、正x及逆时针正y定义坐标，完整保留位移和欧氏范数，属于无损目标投影而非擅加物理方向。未求最终点数值或距离。"
+    },
+    {
+      "source_id": 44,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG保留半英里、垂直转向四分之三英里、恢复最初方向半英里及最终直线距离/百分位目标；省去绝对南东方向只是刚体变换，左右转向的镜像亦不改变距离。输出以原点、正x及逆时针正y定义坐标，完整保留位移和欧氏范数，属于无损目标投影而非擅加物理方向。未求最终点数值或距离。"
+    },
+    {
+      "source_id": 50,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": ["wrong_time_state", "wrong_target", "wrong_inventory_relation"],
+      "warnings": [],
+      "note": "SG与ori均有初始七个等量容器、找到53个后平均分八个、发现后总数>200，问发现前最小总数。输出却设total_initial_bolts=7*初始每箱数+53并设initial=final，因此把发现后的总数充作发现前目标。不是变量任意改名：目标仍要求initial而其关系已含新增53；必须区分前后库存。未求出库存数值。"
+    },
+    {
+      "source_id": 50,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": ["wrong_time_state", "wrong_target", "wrong_inventory_relation"],
+      "warnings": [],
+      "note": "SG与ori均有初始七个等量容器、找到53个后平均分八个、发现后总数>200，问发现前最小总数。输出却设total_initial_bolts=7*初始每箱数+53并设initial=final，因此把发现后的总数充作发现前目标。不是变量任意改名：目标仍要求initial而其关系已含新增53；必须区分前后库存。未求出库存数值。"
+    },
+    {
+      "source_id": 50,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG完整保留等量七容器、发现53个后等分八容器、发现后总量>200和发现前最小总量目标。输出明确initial=7*初始每箱数、final=initial+53=8*最终每箱数，两每箱数为正整数，目标仍为initial；满足全部数量与时间状态约束。未求具体数量。"
+    },
+    {
+      "source_id": 55,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG以信号及复杂度重命名多项式及次数，逐项保留3、1、-25、38、-17和乘子输入减1。输出将接收信号等于原信号乘输入减1，明确原信号是多项式及次数为最高指数，完整保留恒等关系与求原信号次数的目标。实数自变量足以确定多项式恒等式；未求次数或展开商。"
+    },
+    {
+      "source_id": 55,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG以信号及复杂度重命名多项式及次数，逐项保留3、1、-25、38、-17和乘子输入减1。输出将接收信号等于原信号乘输入减1，明确原信号是多项式及次数为最高指数，完整保留恒等关系与求原信号次数的目标。实数自变量足以确定多项式恒等式；未求次数或展开商。"
+    },
+    {
+      "source_id": 55,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG以信号及复杂度重命名多项式及次数，逐项保留3、1、-25、38、-17和乘子输入减1。输出将接收信号等于原信号乘输入减1，明确原信号是多项式及次数为最高指数，完整保留恒等关系与求原信号次数的目标。实数自变量足以确定多项式恒等式；未求次数或展开商。"
+    },
+    {
+      "source_id": 62,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": ["输出把输入模长限为正而非非负，排除了零输入；本题线性映射在零处必给零输出，零处不等式对任意正C恒成立，故该限制是可证明不改变最小C的目标投影，不据此判失败。建议主审复核这一边界。"],
+      "note": "SG二维力分量的输出(2h+3v,-2v)、模长界对任意输入成立和最小正C与ori对应。输出完整写出两分量及欧氏范数、全称不等式和优化目标。除去零输入仅去掉自动成立的0<=C*0条件，保留相同可行C集合；未求范数上界或最小C。"
+    },
+    {
+      "source_id": 62,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": ["输出把输入模长限为正而非非负，排除了零输入；本题线性映射在零处必给零输出，零处不等式对任意正C恒成立，故该限制是可证明不改变最小C的目标投影，不据此判失败。建议主审复核这一边界。"],
+      "note": "SG二维力分量的输出(2h+3v,-2v)、模长界对任意输入成立和最小正C与ori对应。输出完整写出两分量及欧氏范数、全称不等式和优化目标。除去零输入仅去掉自动成立的0<=C*0条件，保留相同可行C集合；未求范数上界或最小C。"
+    },
+    {
+      "source_id": 62,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": ["输出把输入模长限为正而非非负，排除了零输入；本题线性映射在零处必给零输出，零处不等式对任意正C恒成立，故该限制是可证明不改变最小C的目标投影，不据此判失败。建议主审复核这一边界。"],
+      "note": "SG二维力分量的输出(2h+3v,-2v)、模长界对任意输入成立和最小正C与ori对应。输出完整写出两分量及欧氏范数、全称不等式和优化目标。除去零输入仅去掉自动成立的0<=C*0条件，保留相同可行C集合；未求范数上界或最小C。"
+    },
+    {
+      "source_id": 64,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": ["wrong_period_constraint", "variable_role_confusion"],
+      "warnings": [
+        "SG使用频率/波而ori使用角度；按通常同相正弦谐波约定，正弦波七次幂分解到7、5、3、1倍谐波的基频系数与ori等价，不因名义频率重命名判源题不一致。",
+        "输出同时把波写成sin^7(x)并称其周期为2π/x。若x是相位自变量，周期应为固定2π而非依x变化；若x是频率，则需要独立相位/时间自变量的sin^7(x*t)，输出未这样定义。该显式附加周期关系不能靠正确的基频系数目标抵消，建议主审复核变量角色边界。"
+      ],
+      "note": "源题的幂次、7/5/3/1倍谐波、恒定系数、全波相等和求基频系数构成等价目标。输出保留分解目标，但新增sin^7(x)的周期2π/x并把同一x兼作频率和表达式自变量，关系联合不一致，故fail。未求系数；未展开的周期公式本身不计作已求题目特定中间数值。"
+    },
+    {
+      "source_id": 64,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": ["wrong_period_constraint", "variable_role_confusion"],
+      "warnings": [
+        "SG使用频率/波而ori使用角度；按通常同相正弦谐波约定，正弦波七次幂分解到7、5、3、1倍谐波的基频系数与ori等价，不因名义频率重命名判源题不一致。",
+        "输出同时把波写成sin^7(x)并称其周期为2π/x。若x是相位自变量，周期应为固定2π而非依x变化；若x是频率，则需要独立相位/时间自变量的sin^7(x*t)，输出未这样定义。该显式附加周期关系不能靠正确的基频系数目标抵消，建议主审复核变量角色边界。"
+      ],
+      "note": "源题的幂次、7/5/3/1倍谐波、恒定系数、全波相等和求基频系数构成等价目标。输出保留分解目标，但新增sin^7(x)的周期2π/x并把同一x兼作频率和表达式自变量，关系联合不一致，故fail。未求系数；未展开的周期公式本身不计作已求题目特定中间数值。"
+    },
+    {
+      "source_id": 64,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "error_types": ["wrong_period_constraint", "variable_role_confusion"],
+      "warnings": [
+        "SG使用频率/波而ori使用角度；按通常同相正弦谐波约定，正弦波七次幂分解到7、5、3、1倍谐波的基频系数与ori等价，不因名义频率重命名判源题不一致。",
+        "输出同时把波写成sin^7(x)并称其周期为2π/x。若x是相位自变量，周期应为固定2π而非依x变化；若x是频率，则需要独立相位/时间自变量的sin^7(x*t)，输出未这样定义。该显式附加周期关系不能靠正确的基频系数目标抵消，建议主审复核变量角色边界。"
+      ],
+      "note": "源题的幂次、7/5/3/1倍谐波、恒定系数、全波相等和求基频系数构成等价目标。输出保留分解目标，但新增sin^7(x)的周期2π/x并把同一x兼作频率和表达式自变量，关系联合不一致，故fail。未求系数；未展开的周期公式本身不计作已求题目特定中间数值。"
+    },
+    {
+      "source_id": 67,
+      "model_label": "A",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG把两组对边长度变化改为两组围栏间距变化，均形成从正边长正方形到一边为原来3/5、另一边增加原来1/2的矩形，面积减少百分比目标等价。输出明确两新边、原/新面积及(1-new/original)*100，所有约束一致；未将通用面积公式或乘法化简为题目特定面积比/百分数。"
+    },
+    {
+      "source_id": 67,
+      "model_label": "B",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG把两组对边长度变化改为两组围栏间距变化，均形成从正边长正方形到一边为原来3/5、另一边增加原来1/2的矩形，面积减少百分比目标等价。输出明确两新边、原/新面积及(1-new/original)*100，所有约束一致；未将通用面积公式或乘法化简为题目特定面积比/百分数。"
+    },
+    {
+      "source_id": 67,
+      "model_label": "C",
+      "source_status": "consistent",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "SG把两组对边长度变化改为两组围栏间距变化，均形成从正边长正方形到一边为原来3/5、另一边增加原来1/2的矩形，面积减少百分比目标等价。输出明确两新边、原/新面积及(1-new/original)*100，所有约束一致；未将通用面积公式或乘法化简为题目特定面积比/百分数。"
+    }
+  ]
+}

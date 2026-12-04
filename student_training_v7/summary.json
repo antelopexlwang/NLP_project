@@ -1,0 +1,259 @@
+{
+  "semantic_counts": {
+    "summary": {
+      "pass": 11,
+      "uncertain": 9,
+      "fail": 1
+    },
+    "direct": {
+      "pass": 8,
+      "uncertain": 9,
+      "fail": 4
+    },
+    "grounded": {
+      "pass": 10,
+      "uncertain": 9,
+      "fail": 2
+    }
+  },
+  "grounded_note_span_coverage_not_semantic": {
+    "complete_once": 20,
+    "covered": 105,
+    "total": 105
+  },
+  "stratified_counts": {
+    "SG reserve/summary": {
+      "pass": 4,
+      "uncertain": 7
+    },
+    "SG reserve/direct": {
+      "pass": 3,
+      "uncertain": 7,
+      "fail": 1
+    },
+    "SG reserve/grounded": {
+      "pass": 4,
+      "uncertain": 7
+    },
+    "Native story/grounded": {
+      "uncertain": 2,
+      "pass": 6,
+      "fail": 2
+    },
+    "Native story/summary": {
+      "uncertain": 2,
+      "pass": 7,
+      "fail": 1
+    },
+    "Native story/direct": {
+      "uncertain": 2,
+      "pass": 5,
+      "fail": 3
+    }
+  },
+  "source_counts": {
+    "consistent": 12,
+    "ambiguous": 6,
+    "mismatch": 3
+  },
+  "error_counts_on_failed_outputs": {
+    "direct": {
+      "operation": 2,
+      "omission": 1,
+      "unsupported_condition": 1
+    },
+    "summary": {
+      "omission": 1,
+      "unsupported_condition": 1
+    },
+    "grounded": {
+      "omission": 1,
+      "unsupported_condition": 2
+    }
+  },
+  "technical_counts": {
+    "direct": {
+      "calls": 21,
+      "prompt_tokens_sum": 6895,
+      "completion_tokens_sum": 5690,
+      "inference_seconds_sum": 202.156,
+      "valid_final_json": 21,
+      "final_truncations": 0,
+      "note_truncations": 0,
+      "unsolicited_computation": 1
+    },
+    "summary": {
+      "calls": 42,
+      "prompt_tokens_sum": 18877,
+      "completion_tokens_sum": 10278,
+      "inference_seconds_sum": 364.097,
+      "valid_final_json": 21,
+      "final_truncations": 0,
+      "note_truncations": 2,
+      "unsolicited_computation": 2
+    },
+    "grounded": {
+      "calls": 42,
+      "prompt_tokens_sum": 17747,
+      "completion_tokens_sum": 8128,
+      "inference_seconds_sum": 288.015,
+      "valid_final_json": 21,
+      "final_truncations": 0,
+      "note_truncations": 0,
+      "unsolicited_computation": 1
+    }
+  },
+  "comparisons": {
+    "grounded_minus_summary": {
+      "transitions": {
+        "fail_to_fail": 1,
+        "pass_to_fail": 1,
+        "pass_to_pass": 10,
+        "uncertain_to_uncertain": 9
+      },
+      "repaired_fail_to_pass": 0,
+      "regressed_pass_to_fail": 1,
+      "exact_mcnemar_p_excluding_uncertain": 1.0,
+      "matched_decidable": 12
+    },
+    "grounded_minus_direct": {
+      "transitions": {
+        "fail_to_fail": 2,
+        "fail_to_pass": 2,
+        "pass_to_pass": 8,
+        "uncertain_to_uncertain": 9
+      },
+      "repaired_fail_to_pass": 2,
+      "regressed_pass_to_fail": 0,
+      "exact_mcnemar_p_excluding_uncertain": 0.5,
+      "matched_decidable": 12
+    },
+    "summary_minus_direct": {
+      "transitions": {
+        "fail_to_fail": 1,
+        "fail_to_pass": 3,
+        "pass_to_pass": 8,
+        "uncertain_to_uncertain": 9
+      },
+      "repaired_fail_to_pass": 3,
+      "regressed_pass_to_fail": 0,
+      "exact_mcnemar_p_excluding_uncertain": 0.25,
+      "matched_decidable": 12
+    }
+  },
+  "items": {
+    "Q01": {
+      "direct": "pass",
+      "summary": "pass",
+      "grounded": "pass"
+    },
+    "Q02": {
+      "direct": "uncertain",
+      "summary": "uncertain",
+      "grounded": "uncertain"
+    },
+    "Q03": {
+      "direct": "uncertain",
+      "summary": "uncertain",
+      "grounded": "uncertain"
+    },
+    "Q04": {
+      "direct": "pass",
+      "summary": "pass",
+      "grounded": "pass"
+    },
+    "Q05": {
+      "direct": "uncertain",
+      "summary": "uncertain",
+      "grounded": "uncertain"
+    },
+    "Q06": {
+      "direct": "pass",
+      "summary": "pass",
+      "grounded": "pass"
+    },
+    "Q07": {
+      "direct": "uncertain",
+      "summary": "uncertain",
+      "grounded": "uncertain"
+    },
+    "Q08": {
+      "direct": "fail",
+      "summary": "pass",
+      "grounded": "pass"
+    },
+    "Q09": {
+      "direct": "uncertain",
+      "summary": "uncertain",
+      "grounded": "uncertain"
+    },
+    "Q10": {
+      "direct": "uncertain",
+      "summary": "uncertain",
+      "grounded": "uncertain"
+    },
+    "Q11": {
+      "direct": "uncertain",
+      "summary": "uncertain",
+      "grounded": "uncertain"
+    },
+    "Q12": {
+      "direct": "uncertain",
+      "summary": "uncertain",
+      "grounded": "uncertain"
+    },
+    "Q13": {
+      "direct": "pass",
+      "summary": "pass",
+      "grounded": "pass"
+    },
+    "Q14": {
+      "direct": "pass",
+      "summary": "pass",
+      "grounded": "pass"
+    },
+    "Q15": {
+      "direct": "fail",
+      "summary": "fail",
+      "grounded": "fail"
+    },
+    "Q16": {
+      "direct": "pass",
+      "summary": "pass",
+      "grounded": "pass"
+    },
+    "Q17": {
+      "direct": "fail",
+      "summary": "pass",
+      "grounded": "fail"
+    },
+    "Q18": {
+      "direct": "fail",
+      "summary": "pass",
+      "grounded": "pass"
+    },
+    "Q19": {
+      "direct": "pass",
+      "summary": "pass",
+      "grounded": "pass"
+    },
+    "Q20": {
+      "direct": "uncertain",
+      "summary": "uncertain",
+      "grounded": "uncertain"
+    },
+    "Q21": {
+      "direct": "pass",
+      "summary": "pass",
+      "grounded": "pass"
+    }
+  },
+  "review_sha256": {
+    "review_batch01.json": "c4b7ac2998ab21a9140e3ac6015b5afe6232f96faef050c8bac9211dda8111b9",
+    "review_batch02.json": "55eb64af1ca25a07192d6c6abdd11f23d72e11f64429c1fd4896449b1d0f60d5",
+    "review_batch03.json": "51a3ecc4222e477d4293d85d3137064a9349c58c2cd84ba99be62968c050a930"
+  },
+  "review_is_assistant_not_independent_human_gold": true,
+  "optimizer_steps": 0,
+  "paid_api_calls": 0
+}

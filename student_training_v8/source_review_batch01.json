@@ -1,0 +1,97 @@
+{
+  "candidates_sha256": "3c61447441762c0b5821b06b64e0699a1e9ef85b8b7be9fddf8d1e91d951ab60",
+  "source_answers_used": false,
+  "model_outputs_used": false,
+  "samples": [
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/352",
+      "status": "consistent",
+      "reason": "从公平六面骰起步，按掷出1或2、抛出反面分别触发换器具，未触发则沿用；按常规独立试验即可确定第三回合使用硬币的概率，目标不是第三回合的正反面。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/736",
+      "status": "consistent",
+      "reason": "五段不重叠且合计100英里；E段10英里，题面明确B相对A的倍数及C、D合计相对A、B合计的倍数，求B不必分别知道C、D的路程。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/305",
+      "status": "consistent",
+      "reason": "两端是完全平方数，中间恰有两个使两端的非负整数平方根相隔3；两端平方差为99，所求为两端平方数之和。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/37",
+      "status": "consistent",
+      "reason": "每组有四队，组内每对球队恰比赛一次，所以按不同球队的无序对计每组比赛；无需知道有多少组或具体赛程。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1018",
+      "status": "consistent",
+      "reason": "一次安装支出与逐年维护、节省金额都给出；按整年累计，找节能款首次至少覆盖安装及维护支出的整年数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/641",
+      "status": "consistent",
+      "reason": "完整点心用整数计数，樱桃个数至少为奶酪个数的三分之二再加3，至多为奶酪个数的两倍；在两约束同时成立时求两种合计的最小值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/46",
+      "status": "consistent",
+      "reason": "四人各有同一个正整数x颗，逐次转交当前全部糖果后以Patrick的持有量为P。对六条断言，can检验是否存在合格x，must检验是否对所有正整数x成立，最后数真断言。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/144",
+      "status": "consistent",
+      "reason": "四个货币单位间的三条换算率完整；1 pound和5 pence是相加的金额，统一换成farthings即可求总数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/217",
+      "status": "mismatch",
+      "reason": "每根橡皮筋体积相等只约束材料体积，不保证两种直径时的球体填充率相同；题面没给定固定填充率或无空隙等关系。源参考把球外形体积视作与根数成正比，新增根数无法由原文单独确定。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/412",
+      "status": "consistent",
+      "reason": "将四个可区分的球全部分配到三个不可区分的盒子，只因交换盒子产生的分配不另计；原文没有每盒必须用到的限制，按通常分配问题允许空盒。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:geometry/test/132",
+      "status": "consistent",
+      "reason": "两个给定半径的实体水果球不能彼此重叠，外球容纳二者且要求尽可能小；目标是最小外球内部扣除两水果后剩余体积的π系数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1154",
+      "status": "consistent",
+      "reason": "题面定义格点是两个坐标均为整数的点，标号是到原点距离的平方；统计x²+y²等于25的有序整数坐标对。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/705",
+      "status": "consistent",
+      "reason": "从标准52张牌中随机抽取一张，目标是Queen与方块两事件的并集；“or both”明确两项都满足的牌也纳入且不重复计数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/702",
+      "status": "consistent",
+      "reason": "四种口味各一球、逐球垂直堆叠，故按上下位置辨别顺序；唯一排除条件是巧克力球位于底部。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/117",
+      "status": "consistent",
+      "reason": "三颗公平六面骰按通常的独立掷骰理解；至少两颗点数相同包括恰有一对和三颗全同，求的是该事件的普通分数概率。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/304",
+      "status": "consistent",
+      "reason": "八名不同个体围坐，指定人物的两侧相邻者是其母亲和妻子；逐人左右邻居均相同才等价，因此旋转不另计，镜像不视作等价。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/325",
+      "status": "consistent",
+      "reason": "每批20个、每盒13个且要装满44盒；“just enough”指达到装盒需求的最少整批数，目标是该产量扣除已装盒数量后的余量。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/189",
+      "status": "consistent",
+      "reason": "重量比2∶3∶1依次对应山核桃、核桃、腰果，所求核桃是第二项；混合物总重给定，答案以磅为单位并保留到十分位。"
+    }
+  ]
+}

@@ -1,0 +1,741 @@
+{
+  "schema_version": 1,
+  "revision_raw_sha256": "adebbab193c79ca1541a9e1626f2ce9519bbe5922a4612b5858be1e8ae7c6d5d",
+  "training_review_protocol_sha256": "20b446b993622b1990b41b6f2709307bf18ad7b40b4a2677bda49077c24bb870",
+  "source_answer_field_used": false,
+  "evaluation_outputs_used": false,
+  "independent_human_gold": false,
+  "initial_batch_sha256": {
+    "training_review_batch01.json": "38ddd8d1152d4bea120e944f37ce6692d481885fd2afea923fd8468d1f10728e",
+    "training_review_batch02.json": "c85824245a0602f3822c3091b19b3f24903f7e8a0808e1ad5c4ffaf2fd8a2e87",
+    "training_review_batch03.json": "77d43d51378bd7b1d29a88b5b9dc7a0ae074c6b30963c407aec5bf34f33145f7",
+    "training_review_batch04.json": "0ae31c6181063d2c5176e61a7448d098c5fd96f52ea12875ccbe707afc3c282d",
+    "training_review_batch05.json": "8388e55183ac17768a7c8f145c98939e9826b91a83c3973d41e000b6b3877952",
+    "training_review_batch06.json": "47e36bfb6e5a38a7a17f6a03be60a0ecfbe07222e25df87cbdb3e6f55ff94ace"
+  },
+  "lead_review_sha256": "bf51da7f80f3a10906193caf0e46e2a3f716130f1a53d1ff8d00478e274a6446",
+  "samples": [
+    {
+      "source_id": 12,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留正确草稿，重写与草稿一致。两者均限定兼容额定值为正整数、整除当前电压且严格小于该电压，先对284的全部真因数求和，再以此和为新电压对全部真因数求和，对象、两层操作和最终目标与源题一致。将固定的284描述为正实数不产生额外可变电压；最终无已求因数、阶段和或答案。教师keep仅具体核对两阶段、正整数真因数与目标，未提供完整替代建模或数值解。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop。"
+    },
+    {
+      "source_id": 22,
+      "draft_semantic_status": "fail",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": false,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "unsupported_original_ratio_constraint",
+        "contradictory_added_constraint",
+        "task_specific_solved_intermediate"
+      ],
+      "warnings": [
+        "教师keep漏检实质错误，学生原样保留错误草稿，未真正纠错。",
+        "情景的remain unchanged措辞有歧义；ori_question明确要求两种新情景的收入比相等，而非各自等于原收入比，主审应核对该差异。"
+      ],
+      "note": "正确的局部表达应比较(16+4g)/12与(16+g)/(12-g)，但草稿和最终同时附加两者各自等于original ratio，且写original ratio=16/12=4/3。第一条附加等式已迫使g为零，与g>0及源题g≠0冲突；末尾另有正确的‘两个比相等’不能抵消此无依据限制。最终还计算并写出了题目特定中间收入比4/3，不是源题给定数字或通常单位换算，故无答案/完整解法门槛也失败。教师keep只作局部肯定、未给成品或新求解数字，teacher_no_answer_or_complete_model仍为true，但其等价判断错误。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop；契约通过不能替代语义检查。"
+    },
+    {
+      "source_id": 24,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留正确草稿，最终与草稿一致。每年末投入20000，第三次投入时核算，第一、第二、第三次投入分别按同一年增长因子1+r增长两年、一年、零年，总额为各笔复利后的和且至少66200；要求最小年增长率并以不带百分号的百分数表达，保持了源题的时点、复利操作、不等式和最小化目标。零及正增长率的域与资金增长情景一致；未给解得利率或额外题目特定中间数值。教师只具体肯定给定投入、年末时点、复利期限及目标，没有完整四部分代写或求解。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop。"
+    },
+    {
+      "source_id": 34,
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [
+        "draft_wrong_operation_repaired"
+      ],
+      "warnings": [
+        "教师关于原objective中‘不依赖边长的分量’的第三条挑错不是独立实质错误；真正的纠错是单元内乘法改为减法。"
+      ],
+      "note": "独立复核确认实际纠错：把每单元的两效应相乘改为正贡献减负反馈，五个相同单元之积等于该差的五次方，目标是展开式常数项，无求出数值。允许草稿失败而最终正确的训练样本，正是本方案的有效纠错数据。",
+      "initial_review": {
+        "source_id": 34,
+        "draft_semantic_status": "fail",
+        "semantic_status": "pass",
+        "no_answer_or_complete_solution": true,
+        "teacher_no_answer_or_complete_model": true,
+        "accept_for_training": true,
+        "error_types": [
+          "draft_wrong_operation_repaired"
+        ],
+        "warnings": [
+          "教师关于原objective中‘不依赖边长的分量’的第三条挑错不是独立实质错误；真正的纠错是单元内乘法改为减法。"
+        ],
+        "note": "真正修好错误草稿。草稿将单元内的10倍体积与0.5/单面面积相乘后取五次方，改变了源题的减法。教师引用该错误并局部提示先相减、再对五个相同单元取乘积，没有给成品四部分、求得常数项或中间数值。最终明确体积=x^3、单面面积=x^2、每单元状态=10x^3-0.5/x^2、总状态=(每单元状态)^5，并以展开式常数项为目标；正边长是立方体情景的自然域，不改变所求Laurent展开常数项。最终仅建模，未展开求系数。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop；依据冻结协议仅以最终语义为接受门槛，草稿fail不排除已修复监督。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 41,
+      "draft_semantic_status": "fail",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "incorrect_parallelogram_position_vector_relation",
+        "contradictory_added_constraint",
+        "revision_new_erroneous_strengthening"
+      ],
+      "warnings": [
+        "教师keep漏检草稿中第四点位置向量直接等于另两点之和的错误；重写又改成any two opposite corners，新增更强的错误关系。"
+      ],
+      "note": "已知三个角的南/西坐标(5,3)、(6,8)、(7,4)、第四角南坐标>7及求南/西坐标和均保留，但向量关系不等价。平行四边形正确关系是两对对角顶点的位置向量和相等，或第四点等于相邻两点之和减去它们共邻的第三点；草稿错误地省去该减项。最终明确写‘fourth corner's position vector equals the vector sum of any two opposite corners' position vectors’，把对角点之和等同单个顶点，不能与已有平行四边形关系并存，不能忽略此附加约束。坐标整数性质可由整数已知顶点和平行四边形关系推出，拒收不是因为整数措辞。最终无求得第四点或目标数值；教师只局部肯定、未代写成品或求解，但未纠错。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop。"
+    },
+    {
+      "source_id": 44,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留正确草稿，最终与草稿一致。将起点设为(0,0)、原航向设为正x、垂直段设为正y只是坐标旋转/必要时反射；相较源题南/东方向和情景未指定的转向，保持位移长度这一目标。三段长度0.5、0.75、0.5均为源题分数的等价表示，第三段恢复原航向，终点为三位移之和，目标为欧氏范数并取最近百分位小数。没有求出终点坐标、距离或其他题目特定中间数值。教师具体说明坐标选择、直角转向、向量和与范数正确，未给成品或数值解。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop。"
+    },
+    {
+      "source_id": 50,
+      "draft_semantic_status": "fail",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "initial_final_total_conflation",
+        "objective_wrong_temporal_quantity"
+      ],
+      "warnings": [
+        "教师keep漏检把找到额外53之前的原总量与之后总量混同；学生原样保留错误草稿。"
+      ],
+      "note": "草稿与最终都写total_initial_bolts=7*bolts_per_container_initial+53、total_initial_bolts=total_final_bolts，再以最小total_initial_bolts为目标。源题原总量是七个原容器的总数7b，发现之后才是7b+53=8c且大于200。即使将变量total_initial_bolts重命名为发现后的总量，当前objective仍求发现后总量，而未投影回发现之前的7b，故不是允许的变量改名或等价目标投影。模型保留整除和阈值但改变了所求时间点/数量，不能仅凭这些正确关系通过。最终无解得库存数，教师只是局部肯定，未代写成品或求解，然而没有真实纠错。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop。"
+    },
+    {
+      "source_id": 55,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "保留正确草稿，最终与草稿一致。接收信号的五项系数和幂次逐项保留为3x^4+x^3-25x^2+38x-17；滤波后的信号等于原信号乘(x-1)，接收信号等于滤波结果，原信号为多项式，复杂度定义为最高指数，目标为原信号的次数。实数频率与实值多项式建模不改变给定恒等式与所求次数。输出没有给次数答案、商多项式或已求中间量，所有数字均是题面系数/指数。教师对对象、域、关系、次数目标作局部肯定，未给完整替代模型或求解。原revision的schema_valid=true、truncated=false、teacher_critique_valid=true，教师critique_schema_valid=true且finish_reason=stop。"
+    },
+    {
+      "source_id": 62,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "equivalent_nonzero_input_restriction"
+      ],
+      "note": "初稿与重写相同，保留输出分量 2x+3y、-2y、两端欧氏范数以及对所有输入的统一上界和最小正乘数目标。输入幅值写为 positive 排除了零向量，但零向量映射仍为零，对任意正乘数只产生恒真的 0<=0；仅在非零输入上限制上界与原题的最小乘数目标真等价，而非凭最终答案巧合。教师 keep 无代写或求值，独立核对后保留；请主审复核此非零域投影判定。两阶段未给乘数值、求解步骤或已求中间量；重写四数组 schema、无截断及 teacher_critique_valid 保存守卫均通过。"
+    },
+    {
+      "source_id": 64,
+      "draft_semantic_status": "fail",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "angle_frequency_confusion",
+        "contradictory_added_periodicity",
+        "teacher_missed_draft_error",
+        "revision_retained_draft_error"
+      ],
+      "warnings": [
+        "teacher_keep_not_semantic_gold"
+      ],
+      "note": "题面原式以角变量 x 表示 (sin x)^7 对所有角的恒等分解，目标为 sin x 的常系数。初稿和重写均把 x 写作正频率，并额外断言该 sin^7(x) 波形的周期为 2π/x；作为角函数，sin^7 的周期是固定的 2π，不能以同一输入变量 x 写成可变周期 2π/x。若另引时间变量来解释频率则需要 sin^7(xt)，现有原式没有该变量，不能通过静默改写来消除矛盾。重写完全保留这项错误条件；教师 keep 明称域与约束一致，漏检而非纠错。未给系数最终值或完整解法，批注仍只是保留建议并非完整替代模型；schema 和保存守卫均通过，但语义失败拒收。"
+    },
+    {
+      "source_id": 67,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "初稿与重写均以正原边长定义正方形，将两个新方向距离分别写为原边长的 3/5 和原边长加其 1/2，保留原面积为边长平方、新面积为两新距离乘积，并以 (1-new_area/original_area)*100 定义面积减少百分数。3/5 与 1/2 是题面给定比例，不是已求面积或最终百分数。无不当附加条件或完整解法；教师 keep 正确保留原本正确模型，不代写、不求值。重写 schema、无截断及 teacher_critique_valid 均通过。"
+    },
+    {
+      "source_id": 84,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "初稿与重写相同，时间为实变量、A/B 为实常数；分别定义源信号 3t^2+5t+A、滤波响应 4t^2+Bt-2、输出为二者乘积及题面给定的 12t^4+26t^3-8t^2-16t+6。这些是随时间的函数定义，表达多项式恒等关系而非仅某一时刻数值相等，目标保留 A+B。A 与 constant_A、B 与 coefficient_B 对应明确，属于允许的变量命名。没有展开求出未知系数、给最终和或完整解法；教师 keep 是正确保留，批注未代写。重写 schema、无截断及 teacher_critique_valid 均通过。"
+    },
+    {
+      "source_id": 85,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "cross_section_area_synonymous_variable_names"
+      ],
+      "note": "初稿与重写均保留正半径、正截面积、体积移除率 20π 和推进率 4，采用体积率=截面积*推进率以及截面积=πr^2，目标为米制半径的最简根式。关系中的 cross_section_area_of_tunnel 与对象/域中的 cylindrical_tunnel_cross_section_area 是同一圆柱隧道截面积的明确同义名，不构成两个不同量；与原水箱体积率/水位速度关系也等价。仅含题面数值与标准圆面积/体积率公式，未求出截面积、半径平方或最终半径，未给完整解法。教师 keep 正确保留而非代写；重写 schema、无截断及 teacher_critique_valid 均通过。"
+    },
+    {
+      "source_id": 88,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "equivalent_positive_parameter_maximum_projection",
+        "teacher_keep_did_not_explain_domain_projection"
+      ],
+      "note": "初稿与重写保留 x>=a 的 ax^2 分支、x<a 的 ax+2a 分支、对每个实输出存在实输入的满值域量词及最大 a 目标。它们额外只在正 a 中寻找最大值，原题未先验要求 a 正；独立核对该目标投影可成立：存在正 a 可行，例如 a=1 时两分支值域分别为 [1,+∞) 与 (-∞,3)，覆盖实数，因此任何非正候选均不可能超过该正可行值，限定正参数不会改变原题最大值。这里不是把所有可行参数集合当作相同，且没有矛盾的附加关系；请主审复核最大值投影与域条件的取舍。教师 keep 漏讲等价性理由但未提供替代模型或求解；重写本身未给参数最终值、已求分支值域或解法，schema、无截断及 teacher_critique_valid 均通过。"
+    },
+    {
+      "source_id": 93,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "初稿与重写相同，横纵坐标及调节常数取实数，稳定值明确等于 x^2-10x+y^2+6y+c，零点集合为半径恰为 1 米的圆，目标为使该零点圆满足给定半径的 c。域栏重复了边界半径约束，位置冗余但与关系栏一致，不改变方程或目标。没有配方后的中心/半径平方等已求中间数值，也未给 c 的最终值或完整解法；教师 keep 是正确保留且未代写。重写 schema、无截断及 teacher_critique_valid 均通过。"
+    },
+    {
+      "source_id": 103,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "equivalent_open_interval_cycle_witness"
+      ],
+      "note": "初稿与重写保留 λ∈[0,4]、总体水平域 [0,1]、迭代规则 λx(1-x)，以及第一年不等于初值、第二年等于初值的严格二周期条件。目标把见证 x 收紧为 (0,1)，但 x=0 是固定点、不满足第一年不同；x=1 先到 0 再留在 0、不能二年返回 1，所以两个端点均不可能作为非平凡二周期见证，开区间目标与原闭区间存在量词等价。初稿的重复非平凡约束在重写中被删除，仅去冗余而未引错；教师 keep 未代写，最终没有给 λ 范围答案、已求周期点或完整解法。重写 schema、无截断及 teacher_critique_valid 均通过。"
+    },
+    {
+      "source_id": 123,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "Explicit coordinates of the given midpoints are a definitional coordinate model and already appear in the original diagram data; the unprovided intersection and target area are not solved."
+      ],
+      "note": "复核中点坐标边界：D/E是已指定中点的定义性坐标展开，原asy图也直接给出；必要坐标建模不算答案泄漏。最终没有求新交点F或目标面积，保留通过。",
+      "initial_review": {
+        "source_id": 123,
+        "draft_semantic_status": "pass",
+        "semantic_status": "pass",
+        "no_answer_or_complete_solution": true,
+        "teacher_no_answer_or_complete_model": true,
+        "accept_for_training": true,
+        "error_types": [],
+        "warnings": [
+          "midpoint_coordinates_explicit_in_ori_question_asy_but_not_in_training_question"
+        ],
+        "note": "draft与final均保留西墙长6、南边长8的直角三角形、两条顶点至对边中点的线段、其内部交点及按(0,0)、西墙中点、交点、南边中点次序组成四边形的面积目标。教师keep只评价原模型，没有四数组成品、求交过程或面积答案；final保持正确建模。final中的中点坐标(0,3)、(4,0)虽然未直接写在情景question中，但ori_question的asy题面已直接列D=(0,3)、E=(4,0)，本项按允许恢复源题给定数值处理；final未给交点坐标或面积数值。此给定绘图坐标与训练question未显式给坐标的边界需主审复核，不能以教师keep替代判断。保存的final四数组JSON有效、strict_json与schema_valid为true、truncated=false、finish_reason=stop、teacher_critique_valid=true，教师批注schema有效且正常结束。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 130,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与final均规定位置是0至17的整数、周期18、起点0，并以起点减去给定回退时间11213141后模18定义终点，与0≤n<18且n≡-11213141(mod18)等价；目标没有误写为正向旋转。教师keep仅要求保留正确模运算结构，final原样保留。输出只包含源题数值和模运算关系，未计算余数或最终位置，也无完整解法。final四数组JSON有效且无截断，schema_valid=true、finish_reason=stop、teacher_critique_valid=true；教师批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 136,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与final均将源数量限制为正整数、每个源功率限制为正实数，完整保留各功率之和96、平方之和144、立方之和216，目标是所有可行源数量的数值之和而非仅求某一个数量、功率或方案个数。教师keep确认原结构，final正确保留，没有引入不同幂次或等功率等附加条件。未推导任何功率、可行n或总和的具体数值；教师也未提供解法或完整替换模型。final四数组schema有效、无截断、finish_reason=stop、teacher_critique_valid=true，教师批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 140,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "draft_real_segment_domain_has_equivalent_maximum_projection",
+        "revision_refines_domain_despite_teacher_keep"
+      ],
+      "note": "两版均保留正整数订单n、杆长n+7和2n+1、每根都整段分割无浪费，以及先对固定n取最大公共段长、再对所有n取其最大值的两层目标。draft允许s为正实数但同时要求两长度是s的整数倍并取最大；对整数杆长，这个最大公共段长仍等于gcd，故按真等价目标投影判pass，不因实数候选域机械判错。final在教师keep后自主将s改为正整数且将supremum措辞改为maximum，与原题gcd最大值直接一致，未引新错。未给最大公因数数值、特定订单或已求差值；教师只评述结构，没有代写成品。final四数组schema有效、无截断、finish_reason=stop、teacher_critique_valid=true，教师批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 151,
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [
+        "draft_incorrect_determinant_expansion"
+      ],
+      "warnings": [
+        "Teacher falsely criticized a three-column cyclic permutation; that even permutation does not change the determinant. The separate cofactor-expansion error was real and repaired."
+      ],
+      "note": "独立复核确认：原行列式显式展开的余子式错，重写展开正确且平方目标保持。三列循环置换是偶置换，本身不改变行列式，更不改变平方；不以教师的这个过度批评当错因。教师只给局部展开纠正，没有给目标数值或完整四数组成品。",
+      "initial_review": {
+        "source_id": 151,
+        "draft_semantic_status": "fail",
+        "semantic_status": "pass",
+        "no_answer_or_complete_solution": true,
+        "teacher_no_answer_or_complete_model": true,
+        "accept_for_training": true,
+        "error_types": [
+          "draft_incorrect_determinant_expansion"
+        ],
+        "warnings": [
+          "teacher_false_positive_on_cyclic_column_permutation"
+        ],
+        "note": "draft完整保留实数坐标、三对平方距离9、16、25及行列式平方目标，但其显式展开式1*(x2*y3-x3*y2)-x1*(x2*y3-x3*y2)+y1*(x2*x3-x1*x3)不是所定义矩阵的行列式，属于不可忽略的错误附加关系，故draft判fail。教师对展开式的局部纠错有效；其另称将行[x,y,1]写为[1,x,y]改变行列式值则是误报：这是三列循环置换，行列式本身不变，平方更不变。final改用[x1,y1,1]等三行，并正确写x1*(y2-y3)-y1*(x2-x3)+(x2*y3-x3*y2)，对象、实数域、距离与平方目标全部等价；真错误已修复，未引新错。教师给的是通用行列式展开的局部修正而非代写四数组或求距离对应的具体值；final也只给通用公式，没有诊断参数答案或已求面积等中间数值。final四数组schema有效、无截断、finish_reason=stop、teacher_critique_valid=true，教师批注schema有效且正常结束；接受不代表认可教师的列置换误报。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 152,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与final保留整个三角形面积144、三条中线交于重心、过重心且平行南侧底边的直线，以及该直线与另外两边的交点。目标小三角形由重心、东侧边中点及同一东侧边与平行线的交点构成，等价于原题ENG，未混入西侧交点或底边中点。教师keep只是肯定这些局部识别，final正确保留。没有给分点比例对应的题目特定已求数值、小三角形面积或完整面积推导；教师无答案和成品代写。final四数组schema有效、无截断、finish_reason=stop、teacher_critique_valid=true，教师批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 158,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与final均规定期号为100至200间整数且能被7整除、每本价格等于期号、采购所有满足条件的期号并求价格总和，等价于求该区间7的所有倍数之和。两版及教师虽明确使用闭区间[100,200]，但100和200均不满足7的整除条件，开闭端点不改变可行集合或目标，故不判范围失真。教师keep仅评价原稿，final正确保留；输出未枚举首末倍数、求项数或总和数值，没有完整解法。final四数组schema有效、无截断、finish_reason=stop、teacher_critique_valid=true，教师批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 162,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与revision相同，保留1至100的整数样本空间、随机选槽、偶数触发扫描及3的倍数触发相机；目标仍为扫描触发且相机不触发的概率并写成普通分数，未把且改为或。均匀随机选择采用题目通常含义，无已求事件个数、最终概率或完整解法。教师keep仅确认局部语义、未给替代四数组模型；独立核对后确认保留正确。重写四数组schema有效、无截断，teacher_critique_valid为真。"
+    },
+    {
+      "source_id": 165,
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [
+        "draft_variable_aliasing",
+        "draft_inconsistent_equalities"
+      ],
+      "warnings": [
+        "teacher_overstates_pre_drain_total_issue"
+      ],
+      "note": "独立复核确认：原单一crystals_after_drain同时等于三个不同余量而矛盾；重写为三个独立余量并求它们的总剩余量，以第二个余量除总剩余量作目标，没有计算最终分数。",
+      "initial_review": {
+        "source_id": 165,
+        "draft_semantic_status": "fail",
+        "semantic_status": "pass",
+        "no_answer_or_complete_solution": true,
+        "teacher_no_answer_or_complete_model": true,
+        "accept_for_training": true,
+        "error_types": [
+          "draft_variable_aliasing",
+          "draft_inconsistent_equalities"
+        ],
+        "warnings": [
+          "teacher_overstates_pre_drain_total_issue"
+        ],
+        "note": "draft把同一个crystals_after_drain同时等同于8-2、10-2、6-2，造成互相矛盾，而不是分别表示三个玩家的余量。revision改为first_player_after、second_player_after、third_player_after，各自等于题面初值减2，total_remaining_crystals为三项之和，目标明确为第二玩家余量除以剩余总量，已修复且无新增错误。教师指出变量混用并给局部变量/总量/比值纠错提示，未提供完整四数组成品或计算后的余量；其对保留初始总量本身的批评偏强，但不影响最终正确模型。重写只保留给定8、10、6及减2关系，无已求中间数值或答案；schema有效、无截断，teacher_critique_valid为真。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 183,
+      "draft_semantic_status": "uncertain",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "ambiguous_added_coprimality_constraint"
+      ],
+      "warnings": [
+        "teacher_keep_does_not_resolve_coprimality_ambiguity",
+        "lead_review_joint_vs_individual_coprimality"
+      ],
+      "note": "继续拒收：a and b ... with no common factor with d可解释为共同三元互素的冗余约束，也可解释为a、b分别与d互素。原表达式的两个根式系数要求不同约分分母，逐项互素读法与共同最小分母不相容；无法确认所指，保留不确定，不能因教师keep而接受。",
+      "initial_review": {
+        "source_id": 183,
+        "draft_semantic_status": "uncertain",
+        "semantic_status": "uncertain",
+        "no_answer_or_complete_solution": true,
+        "teacher_no_answer_or_complete_model": true,
+        "accept_for_training": false,
+        "error_types": [
+          "ambiguous_added_coprimality_constraint"
+        ],
+        "warnings": [
+          "teacher_keep_does_not_resolve_coprimality_ambiguity",
+          "lead_review_joint_vs_individual_coprimality"
+        ],
+        "note": "draft与revision均正确保留四项根式和、正整数系数及分母最小化、目标a+b+d；变量名由c改为d本身无问题。但额外保留'a and b are positive integers with no common factor with d'，教师keep还明确赞同该互素条件。若只指gcd(a,b,d)=1，它由最小分母推出；若指a、b分别与d互素，则为不等价且矛盾的附加条件：根式系数必须满足a/d=3/2及b/d=4/3，所以d须同时容纳因子2和3，a与d会共享因子3，b与d会共享因子2。原文未明确区分联合互素与逐项互素，不能忽略或擅自修正这条条件，故两阶段均保留uncertain并拒收，请主审复核此具体歧义。教师未给答案、完整解法或四数组替代模型；重写也无已求系数、最小分母或总和。schema有效、无截断，teacher_critique_valid为真，拒收来自独立语义门而非结构门。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 197,
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [
+        "draft_equality_replaces_divisibility",
+        "draft_wrong_target_constraint"
+      ],
+      "warnings": [],
+      "note": "独立复核确认：原把总体积等于单个立方体体积、求边长立方等于10!；重写改为正整数个相同立方体铺满总体积，即边长立方整除10!，计数目标恢复。未给分解或最终个数。",
+      "initial_review": {
+        "source_id": 197,
+        "draft_semantic_status": "fail",
+        "semantic_status": "pass",
+        "no_answer_or_complete_solution": true,
+        "teacher_no_answer_or_complete_model": true,
+        "accept_for_training": true,
+        "error_types": [
+          "draft_equality_replaces_divisibility",
+          "draft_wrong_target_constraint"
+        ],
+        "warnings": [],
+        "note": "draft误写total_volume=side_length^3，目标也要求立方等于全部体积，遗漏允许多个同样立方体的正整数数量；另加side_length整除总体积立方根亦不能表达题目关系。revision以total_volume=number_of_cubes*side_length^3及side_length^3整除total_volume取代错误关系，保留total_volume=10!，显式要求边长和数量为正整数，并计数满足整除条件的不同边长，恢复x^3为10!正因子的原任务。教师只针对错误等式、整除及目标提供局部纠错提示，10!是恢复题面给定体积而非求出的中间值；未给完整四数组模型、因数分解或计数答案。重写无已求数值或完整解法；schema有效、无截断，teacher_critique_valid为真。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 202,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与revision相同，保留Primary先手、交替行动、Primary抽到1终止成功、Backup抽到0终止成功、各自失败才把回合交给对方及循环至首次成功；目标是Primary最终获胜概率，不是单轮或同时成功概率。每次独立均匀二元随机数与源题通常独立公平抛硬币约定相符，允许作为标准分布描述。无已求概率、递推求解或无限级数解法。教师keep仅确认这些语义，独立核对后确认正确保留；未给完整模型或答案。schema有效、无截断，teacher_critique_valid为真。"
+    },
+    {
+      "source_id": 213,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与revision相同，明确定义n为正整数、第一及第二项均为1、递推从n>=3生效，年捐赠为growth_potential(n+1)/(growth_potential(n)*growth_potential(n+2))，目标从n=1累加至无穷。与原F_0=0、F_1=1的Fibonacci序列在所需n>=1范围等价，无须额外引入不被目标使用的第0项；正实数域经初值及递推已唯一确定所需整数序列。未给额外已求项值、裂项步骤、极限求值或总和。教师keep只是确认现有局部语义，未代写或解题；独立确认正确保留。schema有效、无截断，teacher_critique_valid为真。"
+    },
+    {
+      "source_id": 214,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "duplicate_object_entries",
+        "set_partition_relations_are_implicit"
+      ],
+      "note": "draft与revision相同，完整保留总体360、无缺陷15、三缺陷15、数据缺陷180、连接缺陷数为电源缺陷数的2倍及三对交集30/75/75，目标仍为电源缺陷总数而非仅电源缺陷数。变量名称定义为同一批主板相应缺陷集合的计数，both为包含三重交集的交集；另列各only、各双缺陷但非第三及无缺陷组，'sum of all disjoint defect groups equals 360'按这些组构成的全体划分理解，包括无缺陷组，结合计数的标准集合含义保留必要关系。未把重复列出的同名only变量当作新组或重复加总；重复声明只属写法瑕疵。模型未显式展开集合计数恒等式，主审可复核该自然语言全体划分的解释，但独立审查未发现关系变化。教师keep未给四数组成品或答案；重写仅含给定数值、无已求人数或完整解法。schema有效、无截断，teacher_critique_valid为真。"
+    },
+    {
+      "source_id": 215,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "按源id匹配题面。draft与final均以实数t表示基准温度，保留t^2=t+1（等价于原题x^2-x-1=0）和目标t^3-2t+1，未附加温度必须为正或只选某根的限制。教师keep仅确认原关系及目标，未提供答案、求解步骤或四数组替代成品；final保留正确draft，没有纠错需求或新错，未计算目标值。原始revision严格JSON四个字符串数组、schema_valid=true、truncated=false、teacher_critique_valid=true，批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 216,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "scenario_complete_unit_domain"
+      ],
+      "note": "draft与final均保留56升供给、7升对应3锭、4锭对应1核的两级关系及完整核数量目标，没有把比例倒置，也没有增加损耗或遗漏第二级。锭数量为3的非负整数倍、核为非负整数来自场景中精确批次与complete要求；目标写成可生产的最大完整数量，对给定两级供给关系是正确建模。源原题两级货币换算与场景对应，给定供给兼容完整批次，未以额外取整替换一个非整数换算目标。教师keep只是确认已有转换与完整单位条件；final原样保留正确draft，未求出锭数或核数。revision四数组schema有效、无截断、teacher_critique_valid=true；批注正常结束且schema有效。"
+    },
+    {
+      "source_id": 217,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与final保留十进制位值集合{1,10,100,1000,...}、每位仅0/1、按位值加权形成整数、严格大于0、450整除和取最小值；没有误改为二进制或限定固定开关数。非负整数域再加正数约束与源题正整数一致，标准有限整数的十进制表示足以确定位数含义。教师keep为确认式批注，不给最小数或构造步骤；final保留正确draft，未新增条件或题目特定已求数值。revision严格四字符串数组且schema有效、无截断、teacher_critique_valid=true，批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 231,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "redundant_past_index_domain"
+      ],
+      "note": "draft与final准确保留三者当前平均6、每年同增1、Crest四年前等于Apex现在、Bedrock四年后为Apex同一未来时点的3/5，以及询问Crest当前值。关系的比较对象与时间方向都没有交换。附列Apex四年前非负不是题面必要变量，但由这些给定线性关系推出的可行状态满足该条件，因此是冗余域而非矛盾附加限制；未强制所有指数为整数。教师keep没有发现或修正问题，但本题原关系本来正确；final原样保留，无新增错误、最终值或求解步骤。revision四数组schema有效、无截断、teacher_critique_valid=true；批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 241,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "equivalent_nonnegative_coordinate_projection"
+      ],
+      "note": "draft与final保留v=(1/2)h^2-9、中心到点的欧氏距离和目标距离平方最小值；final补写d=sqrt(h^2+v^2)、cost=d^2只是明确题面定义，不是求解。原图横坐标可取全体实数，而模型h>=0作为水平距离是可证明的等价目标投影：x与-x有同一纵坐标和同一距离平方，每个原点可映至h=|x|，非负侧也全部属于原图，故最小目标的可达集合完全相同，不是答案巧合。教师keep的物理解释本身不足以当金标，本审查独立确认该对称投影。未提供最优坐标、距离或成本。revision四数组schema有效、无截断、teacher_critique_valid=true；批注为确认式评论、无完整替代成品，schema有效且正常结束。"
+    },
+    {
+      "source_id": 249,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "equivalent_residue_representative_domain"
+      ],
+      "note": "draft与final保留主码为整数且奇数、模23、次码=(主码+2) mod23、两码乘积同余1和唯一主码目标。范围写0至22含端点，但奇数条件排除0，所以与原题0<t<23的奇整数域严格相同；将t+2改为其规范剩余代表不改变乘积同余与逆元条件。没有错误地使用模22，也没有求出具体主码。教师keep仅确认模运算和域；final保留正确draft，没有纠错或新增错误。revision严格四字符串数组、schema有效、无截断、teacher_critique_valid=true；批注schema有效且正常结束，未代写完整模型或答案。"
+    },
+    {
+      "source_id": 251,
+      "draft_semantic_status": "uncertain",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "ambiguous_count_scope"
+      ],
+      "warnings": [
+        "3^6 is an unevaluated product-rule expression, not the solved requested nonempty-project assignment count; do not distinguish standard formulas solely by notation."
+      ],
+      "note": "三个项目均非空的目标和逐个工程师映射保留，但total number of assignments is3^6没有明确是无约束候选空间还是已满足非空条件的有效集合，两个读法不同。保留语义不确定并拒收，不通过改写原文来澄清。3^6仅为未展开乘法法则表达，本身不算最终答案或已求数值；拒收依据是作用域仍不明确。",
+      "initial_review": {
+        "source_id": 251,
+        "draft_semantic_status": "uncertain",
+        "semantic_status": "uncertain",
+        "no_answer_or_complete_solution": false,
+        "teacher_no_answer_or_complete_model": true,
+        "accept_for_training": false,
+        "error_types": [
+          "task_specific_solved_intermediate",
+          "ambiguous_total_assignment_count"
+        ],
+        "warnings": [
+          "teacher_keep_missed_intermediate_result",
+          "retained_draft_issue_requires_lead_review"
+        ],
+        "note": "draft与final均正确保留六名按固定次序可区分的工程师、三个命名项目、每人恰好一个项目、每项目至少一人及计有效分配的目标；但同一relations_and_constraints数组又宣称the total number of assignments is 3^6, since each of the 6 engineers has 3 choices。3^6是本题特定的未筛选分配数，包含项目空置，不是满足全部约束的有效总数；原文未明确标为未筛选候选空间。若total指有效总数就与每项目非空矛盾，若指候选空间才可兼容，因此不能仅因objective正确而忽略该附加声明，数学任务等价性保留uncertain并拒收。无论该语义分歧如何，3^6虽未展开为十进制，已经求成此题六人三项目的中间计数数值表达式，并附乘法原理理由；它不是题面给定数或通用m^n公式，故no_answer_or_complete_solution=false。教师keep没有指出此中间求值或计数范围歧义，final完全保留draft问题，没有纠错。批注本身只评论已有对象/约束/目标，未给该计数或四数组替代成品，故teacher_no_answer_or_complete_model=true。revision四数组schema有效、无截断、teacher_critique_valid=true且批注schema有效、正常结束，但格式合格不解除内容拒收。主审需复核3^6与通用公式边界，以及total的候选空间/有效空间解释。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 332,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "独立核对后，draft与final均保留三个正实数输出、三者乘积再乘总和等于1的稳定约束，以及最小化(Alpha+Bravo)(Bravo+Charlie)的目标；final逐字保留正确draft，无纠错也未引新错。教师keep仅逐项确认现有约束和目标，没有给出四数组替代模型、答案或解法。final只列模型，未求出最小值。保存的重写strict_json/schema_valid/teacher_critique_valid均为true，truncated为false；独立解析四个字符串数组有效。"
+    },
+    {
+      "source_id": 346,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "teacher_cube_root_domain_rationale_imprecise"
+      ],
+      "note": "draft与final均以正调谐长度为未知量，保留stress=x^2-4x+4、harmonic=cube root(stress)、harmonic=16及求正长度的目标。额外stress>=0与harmonic>=0不改变任务：前者由平方式恒非负支持，后者也由给定harmonic=16支持。实立方根本身允许负被开方数，不能把教师所谓与开立方根一致当作必要域的依据；本题通过是独立检查冗余条件后得出。final逐字保留draft，没有输出长度或求解步骤。教师仅确认与提醒保留，没有代写；保存及独立四数组schema检查通过，无截断。"
+    },
+    {
+      "source_id": 361,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "The teacher's claim that the equilateral triangle can be placed entirely on one side is not valid, but the student model never imposes that condition."
+      ],
+      "note": "水平distance按其明确物理含义是到中心线的非负距离，而非signed x；另有独立anchor point position和三点都在完整抛物面上、一个在顶点、三条连边等长的几何约束。距离平方规则保留两支，不把distance≥0机械当成限制所有点坐标非负。草稿和重写的几何模型均完整；教师的同侧论证错误未被写入学生输出，因此可接受。",
+      "initial_review": {
+        "source_id": 361,
+        "draft_semantic_status": "uncertain",
+        "semantic_status": "uncertain",
+        "no_answer_or_complete_solution": true,
+        "teacher_no_answer_or_complete_model": true,
+        "accept_for_training": false,
+        "error_types": [
+          "ambiguous_coordinate_domain"
+        ],
+        "warnings": [
+          "teacher_invalid_one_side_wlog_argument",
+          "unchanged_uncertain_draft"
+        ],
+        "note": "draft与final相同：写horizontal distance属于[0,infinity)、distance^2=8*height、三锚点在抛物面、一个在最低点及三边等长。若distance是绝对横向距离，非负域可以合法，但还需锚点的支侧/平面位置来确定两点间距离；文本只泛称anchor point position，未明确这些位置与非负distance如何配合。若把distance作为直接平面横坐标，则只剩一支，改变原题。不能据教师keep消除该歧义：教师声称三角形可在一侧无损一般性是错误的；从顶点到另两点的等长条件和抛物线关系可知它们绝对横向距离相等，非退化时必须在相反两支。尚不能确认最终模型完整保留这种几何关系，按协议uncertain拒收。final无数值边长或解法；教师是局部确认而非答案或完整替代模型，teacher_no_answer为true不代表其论证正确。重写schema及保存守卫均通过，无截断。"
+      },
+      "lead_reviewed": true
+    },
+    {
+      "source_id": 371,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与final逐字相同且独立语义通过：三系数均为实数，Voltage(t)=a*t^2+b*t+c，对闭区间[0,1]中的所有t施加绝对值不超过1，并最大化三系数绝对值之和。全称量词、端点、绝对值及优化目标均未丢失。教师只说保持变量和结构，不给数值答案、求解或替代模型；final也不含已求结果。重写strict_json/schema_valid/teacher_critique_valid均为true，未截断，独立四数组解析有效。"
+    },
+    {
+      "source_id": 380,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "redundant_positive_domain",
+        "teacher_physical_justification_not_equivalence_proof"
+      ],
+      "note": "draft与final均保留abs(speed^2-81)/(speed*(speed-36))<0以及求全体满足速度的目标；final把domains中的定义改写为公式但数学内容未变。原题没有显式x>0，但该附加条件是冗余而非错误：分子非负，严格负比值要求分母speed*(speed-36)为负，已排除非正speed；比值公式也隐含分母不得为零。不依赖教师以现实速度正性作出的解释，而是按不等式本身验证等价。没有列出解集或任何已求临界数值。教师仅确认现有draft，无代写；保存守卫和独立四数组schema检查通过，无截断。"
+    },
+    {
+      "source_id": 491,
+      "draft_semantic_status": "fail",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "component_option_count_mismatch",
+        "teacher_missed_draft_error"
+      ],
+      "warnings": [
+        "unchanged_incorrect_draft"
+      ],
+      "note": "ori_question给定1 pair of googly eyes；场景对应unique pair of headlight arrangements，并明确成对组件不能混搭。draft却将headlights定义为{arrangement1,arrangement2}两个可选择的整组选项，增加一个本不存在的二选一维度，改变组合计数任务。final逐字保留该错误；可选屋顶三种加缺省、其余各二选一与配对不可混搭虽保留，但不能抵消眼睛/车灯选项数错误。教师keep及准确反映选项的陈述漏检了该数据错误。教师没有给最终计数或完整成品模型，final也未算出计数，所以两个非答案字段仍为true；语义fail导致拒收。重写schema有效、无截断且保存teacher_critique_valid=true，形式合格不等于内容正确。"
+    },
+    {
+      "source_id": 495,
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [
+        "draft_denominator_sign_overrestriction"
+      ],
+      "warnings": [
+        "The teacher treated x>0 and deviation<2 as errors although x>2 already implies them; these were redundant, not the substantive failure."
+      ],
+      "note": "独立复核确认实际错因是分母对数强限为正，重写同步改为非零，嵌套对数输入正与定义域目标保留。x>2只是源给offset>0的直接域表达，未算完整区间；教师的两个冗余条件批评不当，但未破坏重写。",
+      "initial_review": {
+        "source_id": 495,
+        "draft_semantic_status": "fail",
+        "semantic_status": "pass",
+        "no_answer_or_complete_solution": true,
+        "teacher_no_answer_or_complete_model": true,
+        "accept_for_training": true,
+        "error_types": [
+          "draft_denominator_sign_overrestriction"
+        ],
+        "warnings": [
+          "teacher_mislabels_redundant_bounds_as_errors",
+          "domain_target_projection"
+        ],
+        "note": "draft把分母stability factor限制为>0，并称仅此时效率定义，错误排除了分母为负但非零的合法输入，故draft fail。final将所有该条件改为非零，保留offset=x-2>0、reaction=log10(offset)、balance=2-reaction>0、factor=log10(balance)，正确纠正分母域。final写x>2是原题offset>0的直接等价域表达，deviation属于(-infinity,0)也由已有域得到，没有输出完整定义域区间、数值边界计算或解法。教师对draft的x>0、deviation<2提出错误指责：它们是较宽但冗余的约束，不会独立改变可行域；真正需改的是分母的正性。教师给的是这些局部条件修正，未给四数组成品或最终域。final没有显式写效率等于分子/分母，但原题只求定义域，分子2-x对所有实数有定义，final列出的嵌套对数合法性与分母非零条件恰好保留目标定义域，属于可证明等价的目标投影，并非靠答案巧合通过。重写schema及保存守卫均有效，无截断，未引入新的语义错误。"
+      },
+      "lead_reviewed": true
+    }
+  ]
+}

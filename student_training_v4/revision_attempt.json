@@ -1,0 +1,7 @@
+{
+  "protocol_sha256": "c9a6056840becb15a52266bd7d74891824470787d6097ccc878c13ad53a9bc77",
+  "audit_sha256": "8b8d173bb50f2841069a6d03290610953df3b46bd378598d44740c5744489f61",
+  "contract_sha256": "82f1843da4a6db42cbcb9309e74c8e7a8c63a986fd00abec0217bf020b0ad045",
+  "original_draft_sha256": "f5b8289719abba725b39618765aec470bb0ebd8ab3ed88d9d39c4fcceb50ec47",
+  "teacher_full_model_given_to_student": false
+}

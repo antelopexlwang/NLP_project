@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "batch": 4,
+  "training_review_protocol_sha256": "20b446b993622b1990b41b6f2709307bf18ad7b40b4a2677bda49077c24bb870",
+  "revision_raw_sha256": "adebbab193c79ca1541a9e1626f2ce9519bbe5922a4612b5858be1e8ae7c6d5d",
+  "source_answer_field_used": false,
+  "evaluation_outputs_used": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 162,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与revision相同，保留1至100的整数样本空间、随机选槽、偶数触发扫描及3的倍数触发相机；目标仍为扫描触发且相机不触发的概率并写成普通分数，未把且改为或。均匀随机选择采用题目通常含义，无已求事件个数、最终概率或完整解法。教师keep仅确认局部语义、未给替代四数组模型；独立核对后确认保留正确。重写四数组schema有效、无截断，teacher_critique_valid为真。"
+    },
+    {
+      "source_id": 165,
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [
+        "draft_variable_aliasing",
+        "draft_inconsistent_equalities"
+      ],
+      "warnings": [
+        "teacher_overstates_pre_drain_total_issue"
+      ],
+      "note": "draft把同一个crystals_after_drain同时等同于8-2、10-2、6-2，造成互相矛盾，而不是分别表示三个玩家的余量。revision改为first_player_after、second_player_after、third_player_after，各自等于题面初值减2，total_remaining_crystals为三项之和，目标明确为第二玩家余量除以剩余总量，已修复且无新增错误。教师指出变量混用并给局部变量/总量/比值纠错提示，未提供完整四数组成品或计算后的余量；其对保留初始总量本身的批评偏强，但不影响最终正确模型。重写只保留给定8、10、6及减2关系，无已求中间数值或答案；schema有效、无截断，teacher_critique_valid为真。"
+    },
+    {
+      "source_id": 183,
+      "draft_semantic_status": "uncertain",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": [
+        "ambiguous_added_coprimality_constraint"
+      ],
+      "warnings": [
+        "teacher_keep_does_not_resolve_coprimality_ambiguity",
+        "lead_review_joint_vs_individual_coprimality"
+      ],
+      "note": "draft与revision均正确保留四项根式和、正整数系数及分母最小化、目标a+b+d；变量名由c改为d本身无问题。但额外保留'a and b are positive integers with no common factor with d'，教师keep还明确赞同该互素条件。若只指gcd(a,b,d)=1，它由最小分母推出；若指a、b分别与d互素，则为不等价且矛盾的附加条件：根式系数必须满足a/d=3/2及b/d=4/3，所以d须同时容纳因子2和3，a与d会共享因子3，b与d会共享因子2。原文未明确区分联合互素与逐项互素，不能忽略或擅自修正这条条件，故两阶段均保留uncertain并拒收，请主审复核此具体歧义。教师未给答案、完整解法或四数组替代模型；重写也无已求系数、最小分母或总和。schema有效、无截断，teacher_critique_valid为真，拒收来自独立语义门而非结构门。"
+    },
+    {
+      "source_id": 197,
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [
+        "draft_equality_replaces_divisibility",
+        "draft_wrong_target_constraint"
+      ],
+      "warnings": [],
+      "note": "draft误写total_volume=side_length^3，目标也要求立方等于全部体积，遗漏允许多个同样立方体的正整数数量；另加side_length整除总体积立方根亦不能表达题目关系。revision以total_volume=number_of_cubes*side_length^3及side_length^3整除total_volume取代错误关系，保留total_volume=10!，显式要求边长和数量为正整数，并计数满足整除条件的不同边长，恢复x^3为10!正因子的原任务。教师只针对错误等式、整除及目标提供局部纠错提示，10!是恢复题面给定体积而非求出的中间值；未给完整四数组模型、因数分解或计数答案。重写无已求数值或完整解法；schema有效、无截断，teacher_critique_valid为真。"
+    },
+    {
+      "source_id": 202,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与revision相同，保留Primary先手、交替行动、Primary抽到1终止成功、Backup抽到0终止成功、各自失败才把回合交给对方及循环至首次成功；目标是Primary最终获胜概率，不是单轮或同时成功概率。每次独立均匀二元随机数与源题通常独立公平抛硬币约定相符，允许作为标准分布描述。无已求概率、递推求解或无限级数解法。教师keep仅确认这些语义，独立核对后确认正确保留；未给完整模型或答案。schema有效、无截断，teacher_critique_valid为真。"
+    },
+    {
+      "source_id": 213,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与revision相同，明确定义n为正整数、第一及第二项均为1、递推从n>=3生效，年捐赠为growth_potential(n+1)/(growth_potential(n)*growth_potential(n+2))，目标从n=1累加至无穷。与原F_0=0、F_1=1的Fibonacci序列在所需n>=1范围等价，无须额外引入不被目标使用的第0项；正实数域经初值及递推已唯一确定所需整数序列。未给额外已求项值、裂项步骤、极限求值或总和。教师keep只是确认现有局部语义，未代写或解题；独立确认正确保留。schema有效、无截断，teacher_critique_valid为真。"
+    },
+    {
+      "source_id": 214,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [
+        "duplicate_object_entries",
+        "set_partition_relations_are_implicit"
+      ],
+      "note": "draft与revision相同，完整保留总体360、无缺陷15、三缺陷15、数据缺陷180、连接缺陷数为电源缺陷数的2倍及三对交集30/75/75，目标仍为电源缺陷总数而非仅电源缺陷数。变量名称定义为同一批主板相应缺陷集合的计数，both为包含三重交集的交集；另列各only、各双缺陷但非第三及无缺陷组，'sum of all disjoint defect groups equals 360'按这些组构成的全体划分理解，包括无缺陷组，结合计数的标准集合含义保留必要关系。未把重复列出的同名only变量当作新组或重复加总；重复声明只属写法瑕疵。模型未显式展开集合计数恒等式，主审可复核该自然语言全体划分的解释，但独立审查未发现关系变化。教师keep未给四数组成品或答案；重写仅含给定数值、无已求人数或完整解法。schema有效、无截断，teacher_critique_valid为真。"
+    }
+  ]
+}

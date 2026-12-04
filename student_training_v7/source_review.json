@@ -1,0 +1,23 @@
+{"schema_version":1,"protocol_sha256":"ac42ac2f8f1da51ecb12c4c246992679d6a97ab872deccc6e40ad755295e79cb","source_answers_used":false,"model_predictions_seen":false,"reviewer":"Separate assistant source-only reviewers for SG and native stories; not independent human gold.","samples":[
+{"stratum":"SG reserve","source_id":147,"status":"consistent","reason":"乘积固定为2，三项成本为a^4、4b^2、4c^4，目标最小化总成本。正用量合理；若仅用非零实数，正绝对值映射也保留目标。"},
+{"stratum":"SG reserve","source_id":163,"status":"ambiguous","reason":"between未明确闭端点；化为1/b^2-a^2后，若不包含有利端点则只有上确界，无最大值。"},
+{"stratum":"SG reserve","source_id":195,"status":"ambiguous","reason":"最多四次与恰为首一四次可为不同读法；最高实际项系数为1不强制四次项存在。两种读法可能给不同目标。"},
+{"stratum":"SG reserve","source_id":271,"status":"consistent","reason":"0至999的循环明确模1000；变量为规范剩余类代表元，满足997k同余1。"},
+{"stratum":"SG reserve","source_id":298,"status":"mismatch","reason":"三组已测交互和两线性组合不足以推出交互是叉积，也未给保证双线性反对称的关系；不能补母题运算。"},
+{"stratum":"SG reserve","source_id":311,"status":"consistent","reason":"八天的十进制前缀序列为每日铺设量，按累计而非最后一天对9取余；余数取规范代表元。"},
+{"stratum":"SG reserve","source_id":381,"status":"ambiguous","reason":"从库存长度选取可为连续均匀独立，也可为有限库或有偏抽样；三角条件明确但联合分布不明。"},
+{"stratum":"SG reserve","source_id":385,"status":"consistent","reason":"两个150美元各除以相应的美元每单位价格，算欧洲货币数量减英国货币数量，再按题意取整，不换回美元。"},
+{"stratum":"SG reserve","source_id":459,"status":"mismatch","reason":"依赖表面积/体积不说明正比；没有固定单位价格或明确函数，两个样例不能决定第三个。"},
+{"stratum":"SG reserve","source_id":478,"status":"ambiguous","reason":"状态One至Four可被用作1到4，也可以只是状态名称；associated numerical value未明确给出等于编号，不能仅由似乎相同的最终量补假设。"},
+{"stratum":"SG reserve","source_id":493,"status":"mismatch","reason":"三处理周期与相似性比喻没有规定相加后立方；整数系数表示形式本身不决定系数。"},
+{"stratum":"Native story","source_id":"counting_and_probability/test/364","status":"ambiguous","reason":"每人三个选项边际等可能，不限定四人的联合分布；共同选择一种与独立选择均符合边际，但事件概率不同。"},
+{"stratum":"Native story","source_id":"prealgebra/test/552","status":"consistent","reason":"有序骰点对，各为1至20整数；两人同时赢要求相互整除，等价于相等，计数无需概率假设。"},
+{"stratum":"Native story","source_id":"algebra/test/266","status":"consistent","reason":"按给定开口向上二次式对时间求最小高度再四舍五入；其顶点在常规非负时间内。"},
+{"stratum":"Native story","source_id":"counting_and_probability/test/51","status":"consistent","reason":"固定原来的同点对子，仅另外三枚公平标准骰独立重掷，允许两种点数的3+2或五枚都相同。"},
+{"stratum":"Native story","source_id":"number_theory/test/190","status":"consistent","reason":"求最小正整数年份n使697n是12的整数倍；起始年0不是下一次。"},
+{"stratum":"Native story","source_id":"prealgebra/test/825","status":"consistent","reason":"初始4；雨与雪事件分别乘2/3和3/5且分别发生5、4次；乘法交换允许压缩事件顺序。"},
+{"stratum":"Native story","source_id":"counting_and_probability/test/105","status":"consistent","reason":"3橙、3黑、1青，计圆排列对旋转与翻转取等价类；只有一个青珠允许固定其位置。"},
+{"stratum":"Native story","source_id":"algebra/test/892","status":"consistent","reason":"复数V=1+i、Z=2-i及V=IZ求I；Z非零。无需引入题意外的电路限制。"},
+{"stratum":"Native story","source_id":"algebra/test/705","status":"ambiguous","reason":"常见竞赛意图是逐秒等差位移到首次零项；但整秒位移递推没有明言瞬时或整秒停止与零位移段的约定。按严格文字保留歧义。"},
+{"stratum":"Native story","source_id":"algebra/test/1081","status":"consistent","reason":"两次分别用Annie坐标(3,5)与Barbara自报(-6,2)或实际(-10,4)取中点；求两个中点横坐标差的绝对值。"}
+]}

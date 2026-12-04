@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "revision_raw_sha256": "adebbab193c79ca1541a9e1626f2ce9519bbe5922a4612b5858be1e8ae7c6d5d",
+  "training_review_protocol_sha256": "20b446b993622b1990b41b6f2709307bf18ad7b40b4a2677bda49077c24bb870",
+  "source_answer_field_used": false,
+  "evaluation_outputs_used": false,
+  "independent_human_gold": false,
+  "raw_student_or_teacher_outputs_modified": false,
+  "method": "Lead source-and-three-stage-output review of all five requested corrections and all rejected/uncertain training candidates. The five correction cases also received a separate source/output-only mathematical audit. Initial batch judgments are preserved.",
+  "samples": [
+    {
+      "source_id": 361,
+      "previous_semantic_status": "uncertain",
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": ["The teacher's claim that the equilateral triangle can be placed entirely on one side is not valid, but the student model never imposes that condition."],
+      "note": "水平distance按其明确物理含义是到中心线的非负距离，而非signed x；另有独立anchor point position和三点都在完整抛物面上、一个在顶点、三条连边等长的几何约束。距离平方规则保留两支，不把distance≥0机械当成限制所有点坐标非负。草稿和重写的几何模型均完整；教师的同侧论证错误未被写入学生输出，因此可接受。"
+    },
+    {
+      "source_id": 251,
+      "previous_semantic_status": "uncertain",
+      "draft_semantic_status": "uncertain",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": ["ambiguous_count_scope"],
+      "warnings": ["3^6 is an unevaluated product-rule expression, not the solved requested nonempty-project assignment count; do not distinguish standard formulas solely by notation."],
+      "note": "三个项目均非空的目标和逐个工程师映射保留，但total number of assignments is3^6没有明确是无约束候选空间还是已满足非空条件的有效集合，两个读法不同。保留语义不确定并拒收，不通过改写原文来澄清。3^6仅为未展开乘法法则表达，本身不算最终答案或已求数值；拒收依据是作用域仍不明确。"
+    },
+    {
+      "source_id": 183,
+      "previous_semantic_status": "uncertain",
+      "semantic_status": "uncertain",
+      "accept_for_training": false,
+      "note": "继续拒收：a and b ... with no common factor with d可解释为共同三元互素的冗余约束，也可解释为a、b分别与d互素。原表达式的两个根式系数要求不同约分分母，逐项互素读法与共同最小分母不相容；无法确认所指，保留不确定，不能因教师keep而接受。"
+    },
+    {
+      "source_id": 34,
+      "previous_semantic_status": "pass",
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "accept_for_training": true,
+      "note": "独立复核确认实际纠错：把每单元的两效应相乘改为正贡献减负反馈，五个相同单元之积等于该差的五次方，目标是展开式常数项，无求出数值。允许草稿失败而最终正确的训练样本，正是本方案的有效纠错数据。"
+    },
+    {
+      "source_id": 151,
+      "previous_semantic_status": "pass",
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "accept_for_training": true,
+      "warnings": ["Teacher falsely criticized a three-column cyclic permutation; that even permutation does not change the determinant. The separate cofactor-expansion error was real and repaired."],
+      "note": "独立复核确认：原行列式显式展开的余子式错，重写展开正确且平方目标保持。三列循环置换是偶置换，本身不改变行列式，更不改变平方；不以教师的这个过度批评当错因。教师只给局部展开纠正，没有给目标数值或完整四数组成品。"
+    },
+    {
+      "source_id": 165,
+      "previous_semantic_status": "pass",
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "accept_for_training": true,
+      "note": "独立复核确认：原单一crystals_after_drain同时等于三个不同余量而矛盾；重写为三个独立余量并求它们的总剩余量，以第二个余量除总剩余量作目标，没有计算最终分数。"
+    },
+    {
+      "source_id": 197,
+      "previous_semantic_status": "pass",
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "accept_for_training": true,
+      "note": "独立复核确认：原把总体积等于单个立方体体积、求边长立方等于10!；重写改为正整数个相同立方体铺满总体积，即边长立方整除10!，计数目标恢复。未给分解或最终个数。"
+    },
+    {
+      "source_id": 495,
+      "previous_semantic_status": "pass",
+      "draft_semantic_status": "fail",
+      "semantic_status": "pass",
+      "accept_for_training": true,
+      "warnings": ["The teacher treated x>0 and deviation<2 as errors although x>2 already implies them; these were redundant, not the substantive failure."],
+      "note": "独立复核确认实际错因是分母对数强限为正，重写同步改为非零，嵌套对数输入正与定义域目标保留。x>2只是源给offset>0的直接域表达，未算完整区间；教师的两个冗余条件批评不当，但未破坏重写。"
+    },
+    {
+      "source_id": 123,
+      "previous_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "accept_for_training": true,
+      "warnings": ["Explicit coordinates of the given midpoints are a definitional coordinate model and already appear in the original diagram data; the unprovided intersection and target area are not solved."],
+      "note": "复核中点坐标边界：D/E是已指定中点的定义性坐标展开，原asy图也直接给出；必要坐标建模不算答案泄漏。最终没有求新交点F或目标面积，保留通过。"
+    }
+  ]
+}

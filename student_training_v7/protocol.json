@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "frozen_before_generation": true,
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "conditions": [
+    "direct",
+    "summary",
+    "grounded"
+  ],
+  "seed": 42,
+  "settings": {
+    "max_new_tokens": 1024,
+    "max_total_tokens": 4096
+  },
+  "notes_tokens": 384,
+  "maximum_calls": 105,
+  "primary_comparison": [
+    "summary",
+    "grounded"
+  ],
+  "exploratory_control": "direct baseline uses only one generation; summary has the same two stages and caps as grounded",
+  "native_sampling": "first 10 previously source-reviewed native stories in the fixed hash order after duplicate checks",
+  "sg_sampling": "all 11 source-reviewed reserve originals not included in the prior 80-question holdout",
+  "native_salt": "grounded-v7-native-20261202:",
+  "blind_salt": "grounded-v7-review:",
+  "notes_prompts": {
+    "summary": "Read this mathematical scenario and make concise notes for a later modeling step, not a solution. Collect the objects and their roles, units and given values, domains and constraints, quantifiers, operation order, and the exact quantity and answer form requested. Preserve ambiguity. Record only what is stated or mathematically required by the text. Do not calculate or give any answer. Return a compact free-form summary of the useful information.",
+    "grounded": "Read this mathematical scenario and make concise notes for a later modeling step, not a solution. Collect the objects and their roles, units and given values, domains and constraints, quantifiers, operation order, and the exact quantity and answer form requested. Preserve ambiguity. Record only what is stated or mathematically required by the text. Do not calculate or give any answer. Visit every numbered span in order. Write exactly one short line per span, starting with its identifier and a vertical bar, for example S01 | age of the first person, in years. Bind the facts to the relevant entities, states or time points and note which constraints apply to which variables. If the span has no mathematical content, write its identifier and 'none'. If a definition is missing, write what is unclear rather than completing it from intuition. Do not add a general summary or repeat a span."
+  },
+  "final_system_prompt": "You are a mathematical modeling assistant. Convert the scenario into an equivalent mathematical problem, not a solution. Return only one JSON object with exactly these four keys in this order: objects_and_variables, domains_and_ranges, relations_and_constraints, objective. Each value must be a nonempty array of short English strings. Define the objects and symbols; state their domains and ranges; state the relations and constraints; state precisely what must be found, counted, optimized, or characterized and its required answer form. Preserve numerical data, units, strict inequalities, quantifiers, time order, and uncertainty in the scenario. Do not add restrictions merely because a variable has a physical name. If you use a conventional interpretation, identify it explicitly. Do not calculate answers, simplify the task by solving it, derive optimality conditions, or give a proof. Use plain mathematical notation inside strings, without LaTeX backslash commands. Do not include Markdown fences, explanations outside the JSON object, or extra keys.",
+  "final_suffix": " The user message may include fallible preparatory notes. The original scenario is authoritative; retain every necessary stated condition and the exact target, correct unsupported notes, and use a standard mathematical convention only when justified. Do not include the notes, span identifiers, or solutions in the final four-field JSON.",
+  "provenance_sha256": {
+    "ContextMATH/data/MATH-500/SG.jsonl": "a50dee90fdb59d7ed2a6bb283cef6c358949818246c46ce8e127742c5bd27ab4",
+    "day1_selection.json": "fc70a6b1bcf26d6e7e87a2d51e60ce3411c12dd8a9c1b2d55fa687120011d4a1",
+    "modeling_challenge_selection.json": "d755ab53ee1b6b57353d1abc20f210464afd6381c4fd0b14887ca98c67736bb5",
+    "modeling_eval50_selection.json": "c0d0faf11510cdb5a3cdec4b5d76ce36491668af0f3524bd2636bf1c34210967",
+    "student_training_v2/holdout_quality_review.json": "e647507656b0cea5931e38518ad55f13cd1dbb2c90e1673bc7402b1d69d2c971",
+    "student_training_v2/protocol.json": "0f3ed8e110ebe0eb78244a2478255f135023fd3020c3a89b677044a9b58cc6f3",
+    "student_training_v2/heldout.json": "e49a3a423f98c5e669001a5f2e037f254707e5c4f1f46e0102159c7ec22bdc04",
+    "modeling_primary/heldout.json": "04f5e3311668dddad3db5e5f04d36eadca82a3a1ed07ffc7090a5f6963413a5a",
+    "modeling_primary/candidate_inputs.json": "0ef6c4e25ad6e61c4a2f4073f85de0be926b5d16f83fd147cd63307a162cbd68",
+    "student_grounded.py": "33b3852c9521dfdddf47d763d42e458337a9418a5fbee0aa64c616269c9ec0cd",
+    "modeling_pilot.py": "0938736307be70ea2cfcb39e36465a3a7bbd8de787daf32555a0086c73bbdc89",
+    "student_critique.py": "fba65fcc98c69fc55911efdf1dec8eca148093ee254c8fbf1ed6ccaf55870350",
+    "student_train.py": "3d88d6dd0b8f9e72785d9f79d7465181387c1fe29457591963d8306074250786",
+    "student_setup.py": "decab68625614ee859860752852fb3428865dee061e29ed1a7b5316599d2e33d",
+    "modeling_primary/quality_review_batch01.json": "cbd07c247881c69df3de45f8ee18fb8acfc190894c4f87703eb5f1715a467566",
+    "modeling_primary/quality_review_batch02.json": "5a4f112b60ca483732c078d84081149d905fbb22f6e77a8925a139be08fad171",
+    "modeling_primary/quality_review_batch03.json": "d836e6f0a28a53daa9d39a9322553749d3fac0418ce13d54fa013604fcea4a54",
+    "modeling_primary/quality_review_batch04.json": "34831a4d928b5a1ae1eb098a001ac8cc8c00f7cb989e39a33afcb335a1ff6f3b"
+  },
+  "previous_output_identity_records_checked": 1321,
+  "no_model_training": true,
+  "paid_api_calls": 0,
+  "source_answers_used": false,
+  "rubric": {
+    "scope": "Use only the question and frozen source audit, never a solved final answer or another model output as gold.",
+    "pass": "The four parts capture an equivalent mathematical task or a demonstrably equivalent target projection; alternative correct formulations count.",
+    "fail": "A changed constraint, omitted necessary condition, unsupported premise, inconsistent variable/state, or changed target makes the modeled task inequivalent.",
+    "uncertain": "Equivalence cannot be established, including any predeclared source ambiguity/mismatch; apply source uncertainty to all three outputs.",
+    "separate": "Record JSON validity, truncation, and unsolicited problem-specific computation separately from semantic status. No completion is retried or selected after inference."
+  },
+  "samples": [
+    {
+      "sample_key": "ContextMATH/MATH-500/SG#147",
+      "source_dataset": "ContextMATH/MATH-500/SG",
+      "source_id": 147,
+      "stratum": "SG reserve",
+      "question": "A company is manufacturing a new alloy. The alloy's strength is determined by multiplying the amounts of its three key ingredients: a metal, a polymer, and a liquid catalyst. All amounts are not zero. For the alloy to meet safety standards, this strength value must be exactly 2. The cost to produce the alloy is the sum of the costs of the three ingredients, which are calculated as follows: Metal Cost: The amount used, raised to the fourth power. Polymer Cost: Four times the square of the amount used. Catalyst Cost: Four times the fourth power of the amount used. What is the minimum cost to produce the alloy?"
+    },
+    {
+      "sample_key": "ContextMATH/MATH-500/SG#163",
+      "source_dataset": "ContextMATH/MATH-500/SG",
+      "source_id": 163,
+      "stratum": "SG reserve",
+      "question": "A technician is calibrating a signal amplifier. The amplifier's final output power is determined by two adjustable settings: a negative bias voltage and a positive circuit resistance. The bias voltage can be set to any value between -6 and -2 volts. The circuit resistance can be set to any value between 3 and 5 ohms. The output power is calculated by multiplying two factors: Factor 1: The bias voltage plus the circuit's conductance (the reciprocal of its resistance). Factor 2: The circuit's conductance minus the bias voltage. What is the greatest possible power output the amplifier can achieve? Express your answer as a common fraction."
+    },
+    {
+      "sample_key": "ContextMATH/MATH-500/SG#195",
+      "source_dataset": "ContextMATH/MATH-500/SG",
+      "source_id": 195,
+      "stratum": "SG reserve",
+      "question": "In a laboratory simulation, the output of a dynamic system is modeled by a standardized curve. This curve is governed by an equation structured to accommodate inputs up to the fourth power. The equation's scale is normalized so that the coefficient of its highest-order term is exactly one. Researchers have identified three specific input values where the system's output reaches zero: 1, 2, and 3. Engineers need to determine the total system output when the input is zero, added to the system output when the input is four. What is the sum of these two output values?"
+    },
+    {
+      "sample_key": "ContextMATH/MATH-500/SG#271",
+      "source_dataset": "ContextMATH/MATH-500/SG",
+      "source_id": 271,
+      "stratum": "SG reserve",
+      "question": "A simple data scrambling system operates on a 1000-number cycle, from 0 to 999. The scrambling process involves multiplying any given number by a fixed factor of 997, with the result always wrapping around the cycle if it exceeds 999. To reverse this process, a unique \"descrambling factor\" is needed. This is the specific number that, when multiplied by the scrambling factor, results in the number 1 within the system's cycle. What is the descrambling factor?"
+    },
+    {
+      "sample_key": "ContextMATH/MATH-500/SG#298",
+      "source_dataset": "ContextMATH/MATH-500/SG",
+      "source_id": 298,
+      "stratum": "SG reserve",
+      "question": "A physicist is studying the forces generated by three fundamental energy sources—Alpha, Beta, and Gamma—in a three-dimensional space. The interaction between any two sources creates a resultant force, which is described by its strength along the East-West, North-South, and Up-Down axes. The physicist has measured the following baseline interactions: The interaction between Alpha and Beta produces a force of (6 East, 7 South, 3 Up). The interaction between Alpha and Gamma produces a force of (4 East, 7 North, 2 Up). The interaction between Beta and Gamma produces a force of (1 East, 7 South, 18 Up). For a new experiment, two composite energy fields are created: Field One: Formed by doubling the strength of Beta and adding the opposite of Alpha. Field Two: Formed by tripling the strength of Gamma and adding the strength of Alpha. What is the resultant force, described by its three directional components, produced by the interaction of Field One with Field Two?"
+    },
+    {
+      "sample_key": "ContextMATH/MATH-500/SG#311",
+      "source_dataset": "ContextMATH/MATH-500/SG",
+      "source_id": 311,
+      "stratum": "SG reserve",
+      "question": "Imagine a flooring project where the tiling is done in a series of stages with an increasing number of tiles laid each day. On the first day, a worker sets 1 tile, on the second day they lay 12 tiles, the third day involves laying 123 tiles, continuing in this pattern until the eighth day, with 12345678 tiles laid. After each stage ends, the quality inspection team conducts a periodic check on the total number of tiles laid, with each inspection evaluating quality compliance in groups of 9 tiles per group. After completing the installation of all tiles over these 8 days, how many tiles cannot be evenly divided into complete inspection groups (i.e., the remainder after grouping)?"
+    },
+    {
+      "sample_key": "ContextMATH/MATH-500/SG#381",
+      "source_dataset": "ContextMATH/MATH-500/SG",
+      "source_id": 381,
+      "stratum": "SG reserve",
+      "question": "Imagine you are tasked with creating a triangular support structure using three pieces: a pre-cut plank of wood with a fixed length of 1 meter, a metal rod, and a wooden stick. The metal rod and wooden stick are randomly selected from stock lengths ranging between 0 and 3 meters. What is the probability that you can assemble these three pieces to form a stable triangular frame?"
+    },
+    {
+      "sample_key": "ContextMATH/MATH-500/SG#385",
+      "source_dataset": "ContextMATH/MATH-500/SG",
+      "source_id": 385,
+      "stratum": "SG reserve",
+      "question": "Kathy is planning a trip to Europe and needs funds for her travel expenses. She has saved 300 US dollars in her bank account. Kathy decides to manage her funds by converting half of this amount into British currency and the other half into European currency. The bank converts dollars into British currency at an exchange rate where each unit costs 1.64 of her saved dollars, while each unit of European currency costs 1.32 of her saved dollars. If Kathy proceeds with these conversions, how much more will she end up having in European currency compared to British currency? Please provide the answer rounded to the nearest whole unit of European currency."
+    },
+    {
+      "sample_key": "ContextMATH/MATH-500/SG#459",
+      "source_dataset": "ContextMATH/MATH-500/SG",
+      "source_id": 459,
+      "stratum": "SG reserve",
+      "question": "In a toy manufacturing process, a company produces building blocks that are essentially solid, uniform cubes. These blocks are coated with a special surface paint for visual appeal, and the cost of the paint depends on how much of the block's exterior is painted. Additionally, the core of each block is made from a synthetic material, and the cost of this material depends on how much is used to fill the interior of the block. \n\nThe manufacturing cost for a small block with each side measuring 1 inch amounts to \\$1.30, while the cost for a medium block with each side measuring 2 inches totals \\$6.80. Based on this, determine the manufacturing cost for a larger block with each side measuring 3 inches."
+    },
+    {
+      "sample_key": "ContextMATH/MATH-500/SG#478",
+      "source_dataset": "ContextMATH/MATH-500/SG",
+      "source_id": 478,
+      "stratum": "SG reserve",
+      "question": "A team of electrical engineers is developing a novel, high-precision resonant circuit for advanced wireless communication. The circuit's performance is critically defined by a key characteristic called 'the oscillation parameter', which can be a complex value accounting for both amplitude and phase variations inherent in the circuit's operation.\n\nThe circuit's behavior is precisely modeled by a balance equation that links contributions from four distinct internal 'operational states' (State One, State Two, State Three, and State Four) to a target signal output.\n\nFor each operational state, there is a specific 'impedance factor' that influences the circuit. The impedance factor for State One is calculated as one unit divided by the difference between the squared value of the oscillation parameter and the numerical value associated with State One.\nSimilarly, for State Two, its impedance factor is two units divided by the difference between the squared value of the oscillation parameter and the numerical value for State Two.\nFor State Three, it's three units divided by the difference between the squared value of the oscillation parameter and the numerical value for State Three.\nAnd for State Four, it's four units divided by the difference between the squared value of the oscillation parameter and the numerical value for State Four.\n\nThe circuit's design requires that the sum of these four impedance factors must exactly match a 'calibrated output signal'. This calibrated output signal is determined by two parts: a primary component, which is the oscillation parameter scaled by a factor of two thousand ten, and a fixed deduction of four units.\n\nThe engineers need to identify all possible values of the oscillation parameter (including complex values) that allow the circuit to operate stably and meet this design requirement. Ultimately, they need to determine the 'total aggregated oscillation potential', which is the sum of all these valid oscillation parameter values.\n\nFind the total aggregated oscillation potential for the circuit."
+    },
+    {
+      "sample_key": "ContextMATH/MATH-500/SG#493",
+      "source_dataset": "ContextMATH/MATH-500/SG",
+      "source_id": 493,
+      "stratum": "SG reserve",
+      "question": "Consider a composite material that has two uncertain properties affecting its thermal performance: one resembling the unpredictability related to factor 1 (comparable to $\\sqrt{2}$) and the other resembling factor 2 (comparable to $\\sqrt{3}$). When this composite material undergoes three cycles of thermal processing, it experiences interactions between these properties and produces a thermal response that can be described in terms of discrete units of response from each base property and their combined effects.\n\nThe final thermal response after three processing cycles can be decomposed into three distinct contributions: a direct contribution from the first property, a direct contribution from the second property, and a combined interaction (similar to $a\\sqrt{2} + b\\sqrt{3} + c\\sqrt{6}$ in mathematical terms). These contributions are quantified by three discrete units (integer values), representing how each property individually and in combination contributes to the overall thermal response.\n\nWhat is the sum of these discrete unit contributions reflecting the overall thermal response of the material?"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/364",
+      "source_dataset": "EleutherAI/hendrycks_math/test/native-text",
+      "source_id": "counting_and_probability/test/364",
+      "question": "Nick, Janet, Huiju, and Amanda go to the World's Largest Brat Fest. Each of them is equally likely to order a meat brat, a hot dog, or a veggie brat. What is the probability that 2 of them order a meat brat, and the other two order hot dogs?",
+      "stratum": "Native story"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/552",
+      "source_dataset": "EleutherAI/hendrycks_math/test/native-text",
+      "source_id": "prealgebra/test/552",
+      "question": "Mary and Jenna are playing a game in which each girl rolls a twenty-sided die with numbers from 1 to 20 on the faces.  If the number on the die that Mary rolls is a factor of the number on the die that Jenna rolls, Mary wins.  If the number on the die that Jenna rolls is a factor of the number on the die that Mary rolls, Jenna wins.  For how many possible rolls would both girls win?",
+      "stratum": "Native story"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/266",
+      "source_dataset": "EleutherAI/hendrycks_math/test/native-text",
+      "source_id": "algebra/test/266",
+      "question": "Ben is climbing a tree with a lot of branches. His height off the ground at time $t$ is $2t^2-5t+29$ feet. To the nearest foot, what will his minimum height be?",
+      "stratum": "Native story"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/51",
+      "source_dataset": "EleutherAI/hendrycks_math/test/native-text",
+      "source_id": "counting_and_probability/test/51",
+      "question": "Each of five, standard, six-sided dice is rolled once. Two of the dice come up the same, but the other three are all different from those two and different from each other. The pair is set aside, and the other three dice are re-rolled. The dice are said to show a \"full house\" if three of the dice show the same value and the other two show the same value (and potentially, but not necessarily, all five dice show the same value). What is the probability that after the second set of rolls, the dice show a full house?",
+      "stratum": "Native story"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:number_theory/test/190",
+      "source_dataset": "EleutherAI/hendrycks_math/test/native-text",
+      "source_id": "number_theory/test/190",
+      "question": "The length of the year on the planet Mars is exactly 697 days. If Mars has a calendar with a 12-day week, and year 0 begins on the first day of the week, what is the next year which will begin on the first day of the week?",
+      "stratum": "Native story"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:prealgebra/test/825",
+      "source_dataset": "EleutherAI/hendrycks_math/test/native-text",
+      "source_id": "prealgebra/test/825",
+      "question": "The number 4 is written on my whiteboard. Every time it rains, I multiply the number on the whiteboard by $\\frac{2}{3}$, erase the original number, and write the new number on the whiteboard. When it snows, I multiply the number on the whiteboard by $\\frac{3}{5}$, and I replace the original number with the new number. It has rained 5 times and snowed 4 times this month. At the end of the month, what number is on the whiteboard?",
+      "stratum": "Native story"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:counting_and_probability/test/105",
+      "source_dataset": "EleutherAI/hendrycks_math/test/native-text",
+      "source_id": "counting_and_probability/test/105",
+      "question": "How many different bracelets have 3 identical orange beads, 3 identical black beads, and 1 teal bead, if rotating or flipping a bracelet does not change it?",
+      "stratum": "Native story"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/892",
+      "source_dataset": "EleutherAI/hendrycks_math/test/native-text",
+      "source_id": "algebra/test/892",
+      "question": "Complex numbers are often used when dealing with alternating current (AC) circuits. In the equation $V = IZ$, $V$ is voltage, $I$ is current, and $Z$ is a value known as impedance. If $V = 1+i$ and $Z=2-i$, find $I$.",
+      "stratum": "Native story"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/705",
+      "source_dataset": "EleutherAI/hendrycks_math/test/native-text",
+      "source_id": "algebra/test/705",
+      "question": "When a car's brakes are applied, it travels 5 feet less in each  second than the previous second until it comes to a complete stop.  A car goes 45 feet in the first second after the brakes are applied.  How many feet does the car travel from the time the  brakes are applied to the time the car stops?",
+      "stratum": "Native story"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1081",
+      "source_dataset": "EleutherAI/hendrycks_math/test/native-text",
+      "source_id": "algebra/test/1081",
+      "question": "A map of the town that Annie and Barbara live in can be represented by the Cartesian plane. Annie is located at $(3,5)$ and Barbara says she is located at $(-6,2)$. They agree to meet the midpoint of their current locations. However, it turns out that Barbara read the map wrong, and she is actually at $(-10,4)$. What is the positive difference in the $x$-coordinates of where they agreed to meet and where they should actually meet?",
+      "stratum": "Native story"
+    }
+  ]
+}

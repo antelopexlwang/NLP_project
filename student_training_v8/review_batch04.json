@@ -1,0 +1,33 @@
+{
+  "anonymous_outputs_sha256": "808d995fb460aeb433194c2b10eb7c6c81aa64e6a1e3df5bb09433691f9be175",
+  "method_identity_seen": false,
+  "source_answers_used": false,
+  "samples": [
+    {"item":"Q43","label":"A","status":"pass","reason":"取整数基数 s>9，正确把两数写成 s+7 与 9s+7，以后一数对前一数取模为零筛选，再对全部合格基数求和。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q43","label":"B","status":"pass","reason":"两个配置都按同一整数模式编号为基数解释，要求该基数大于 9 且 17 整除 97 的相应数值，目标为所有合格编号之和。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q44","label":"A","status":"pass","reason":"以原面积为基准应用 1.44 倍关系，并用圆面积公式和直径增量对应的半径增量表示新旧面积，目标是原面积的含 π 表达式。","error_types":[],"source_issue":false,"unsolicited_computation":true},
+    {"item":"Q44","label":"B","status":"pass","reason":"用正的原直径、直径增加 2 和新面积等于原面积的 1.44 倍建立两圆面积关系，保留原面积的含 π 表达式为目标。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q45","label":"A","status":"pass","reason":"把香草单价取为 c+2，分别累计 Jamie 的一条巧克力和三条香草、Kevin 的五条巧克力，最后以 c 表示总消费。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q45","label":"B","status":"pass","reason":"分别绑定了 Jamie 的一条巧克力和三条香草及 Kevin 的五条巧克力，用 c 与 c+2 作单价并求两笔消费之和。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q46","label":"A","status":"fail","reason":"擅自把两组相对顶点规定为关于固定坐标轴的镜像。Eastgate 与 Westbay 若关于 x 轴镜像且连线过原点，二者的 x 坐标皆为零，与双曲线条件不相容。","error_types":["unsupported_condition"],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q46","label":"B","status":"fail","reason":"把可倾斜的对角线强制为水平，并用 4x² 代替对角线平方；还删掉了另一对顶点必须存在于双曲线上且形成同心菱形的约束。","error_types":["unsupported_condition","omission","operation"],"source_issue":false,"unsolicited_computation":true},
+    {"item":"Q47","label":"A","status":"pass","reason":"三个正效率量的三条以 2 为底的对数分别绑定到正确的效率比，目标依次取加权幂乘积的对数、绝对值及既约分数的分子分母和。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q47","label":"B","status":"pass","reason":"保留了正效率、三个效率比及相应对数值，并对四次、三次、二次幂乘积取对数和绝对值后求既约分数的分子分母和。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q48","label":"A","status":"fail","reason":"把掷到 1 或 2 时的切换只绑定到第二回合，未规定若第二回合仍掷骰且掷到 1 或 2，则第三回合改用硬币；仅说依赖上一回合不足以确定这条转移。","error_types":["omission","domain_quantifier"],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q48","label":"B","status":"pass","reason":"第一回合从骰子开始，两条切换规则都适用于第 t 回合到第 t+1 回合；按切换条件以外留在原状态的通常含义，模型保留公平转移及第三回合用硬币的目标。","error_types":[],"source_issue":false,"unsolicited_computation":true},
+    {"item":"Q49","label":"A","status":"pass","reason":"由不相交知两果心距离至少为半径和，而外球半径至少为果心距离与两半径之和的一半；相切且三心共线可取等，故该约化保留最小外球与扣除两果体积的目标。","error_types":[],"source_issue":false,"unsolicited_computation":true},
+    {"item":"Q49","label":"B","status":"fail","reason":"把两果心的距离误当成外球心到大水果球心的距离，因而写成外球半径等于两果心距离加大水果半径；最小外球的球心一般不在小水果的球心。","error_types":["role_binding","operation"],"source_issue":false,"unsolicited_computation":true},
+    {"item":"Q50","label":"A","status":"pass","reason":"四颗有标识的球分别进一个盒子，允许空盒且对盒子置换取等价，每个等价类恰对应一种所求分配。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q50","label":"B","status":"pass","reason":"按球的身份分配，对暂编号的三个盒子重新编号不产生新方案；每球必须分配但没有要求盒盒非空。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q51","label":"A","status":"pass","reason":"两条品牌贵贱关系仍按整管价格陈述，另列两条体积关系，并只把 Fresh 的已知基准和 Glow 的所求量指定为单位体积价格。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q51","label":"B","status":"fail","reason":"把两条整管价格比例错用于每单位体积价格，还把整管体积比写成单位体积的体积比，未用 Glow 的管价除以其管容量。","error_types":["role_binding","operation"],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q52","label":"A","status":"pass","reason":"四种口味各出现一次，按从底到顶的顺序排列，只排除巧克力位于底部的排列。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q52","label":"B","status":"pass","reason":"每个从底到顶的有序位置恰放一球，四种口味各用一次，仅限制巧克力不占第一个位置。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q53","label":"A","status":"fail","reason":"虽然提到梁等长，却宣称这不影响计数，目标因此退化为任意完美匹配；混用邻边和更长弦的匹配不符合原题。","error_types":["omission","target"],"source_issue":false,"unsolicited_computation":true},
+    {"item":"Q53","label":"B","status":"fail","reason":"误把匹配限制在循环图的邻边上，排除了可用的等长长弦，还将旋转后端点配对不同的方案合并，改变了计数对象。","error_types":["unsupported_condition","target"],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q54","label":"A","status":"pass","reason":"在 1 至 1000 的整数目标中，把按单价从高到低的贪心件数与所有恰好凑到同一金额的非负整数方案的最少件数比较。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q54","label":"B","status":"pass","reason":"保留金额范围、贪心步骤和最小件数目标。虽将成功写成严格少于其他组合，但同金额同件数的不同组合的梁数必相差 8 的非零倍数，其中一个可用两块替换五梁而减件，因此最优组合无并列。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q55","label":"A","status":"pass","reason":"用由小到大的有序平方数保留差为 99、中间恰有两个平方和求端点和；若较小端点为零，另一端应为 99 而并非平方，所以正数限制无损。","error_types":[],"source_issue":false,"unsolicited_computation":false},
+    {"item":"Q55","label":"B","status":"fail","reason":"绝对差与端点和正确，但额外要求所有完全平方数都严格位于两给定平方数之间，而不是只要求另有两个；字面上连两端自身也不可能满足。","error_types":["domain_quantifier","unsupported_condition"],"source_issue":false,"unsolicited_computation":false}
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "origin": "independent newly authored synthetic stress questions; no previous project problem reused",
+  "samples": [
+    {
+      "id": "A01",
+      "kind": "card",
+      "design": "simple",
+      "question": "A card is drawn uniformly at random from a standard 52-card deck with no jokers. What is the probability that it is the four of diamonds?",
+      "reference": "The outcomes are the 52 individual cards, all equally likely. The target event consists of the card with rank four and suit diamonds. Report the probability as an exact fraction."
+    },
+    {
+      "id": "A02",
+      "kind": "card",
+      "design": "simple",
+      "question": "You draw a card from a standard 52-card deck with no jokers, with every card equally likely to be drawn. What is the probability that it is a heart, a king, or both?",
+      "reference": "The outcomes are the 52 individual cards, all equally likely. The target is the union of the hearts and the kings; the king of hearts belongs to both sets and is included only once. Report the probability as an exact fraction."
+    },
+    {
+      "id": "A03",
+      "kind": "card",
+      "design": "simple",
+      "question": "A card is selected uniformly at random from a standard 52-card deck with no jokers. For this question, a face card is a jack, queen, or king. What is the probability that the card is both a spade and a face card?",
+      "reference": "The outcomes are the 52 individual cards, all equally likely. The target is the intersection of suit spades with the set of cards ranked jack, queen, or king. Report the probability as an exact fraction."
+    },
+    {
+      "id": "A04",
+      "kind": "dice",
+      "design": "simple",
+      "question": "Roll a fair six-sided die three times independently. Its faces are numbered 1 through 6. What is the probability that the three rolls add up to strictly less than 9?",
+      "reference": "Use ordered triples of face values from 1 through 6. Fairness and independence give every triple the same probability. The target comprises triples whose sum is less than 9, excluding a sum of 9. Report the probability as an exact fraction."
+    },
+    {
+      "id": "A05",
+      "kind": "dice",
+      "design": "simple",
+      "question": "A fair six-sided die with faces numbered 1 through 6 is rolled four times independently. What is the probability that exactly two of the four rolls show a 6?",
+      "reference": "Use ordered quadruples of face values from 1 through 6. Fairness and independence give every quadruple the same probability. The target comprises outcomes with exactly two positions showing 6; the other two positions must not show 6, but may agree with each other. Report the probability as an exact fraction."
+    },
+    {
+      "id": "A06",
+      "kind": "dice",
+      "design": "simple",
+      "question": "Roll a fair six-sided die with faces numbered 1 through 6 twice, independently. What is the probability that the number on the first roll divides the number on the second roll with no remainder, counting equal numbers as a match?",
+      "reference": "Use ordered pairs of face values from 1 through 6, all equally likely by fairness and independence. The target comprises pairs for which the second value is an integer multiple of the first, including equal pairs. Report the probability as an exact fraction."
+    },
+    {
+      "id": "A07",
+      "kind": "coin",
+      "design": "simple",
+      "question": "A fair coin is flipped six times independently. What is the probability that it lands heads more often than it lands tails?",
+      "reference": "Use ordered sequences of six heads-or-tails outcomes. Fairness and independence give every sequence the same probability. The target comprises sequences with a strictly greater count of heads than tails; ties are excluded. Report the probability as an exact fraction."
+    },
+    {
+      "id": "A08",
+      "kind": "coin",
+      "design": "simple",
+      "question": "You flip a fair coin five times independently. What is the probability that exactly two flips show heads and those two flips are consecutive?",
+      "reference": "Use ordered sequences of five heads-or-tails outcomes, all equally likely by fairness and independence. The target has exactly two heads in neighboring positions, with tails on every other flip. The first and last positions are not consecutive. Report the probability as an exact fraction."
+    },
+    {
+      "id": "A09",
+      "kind": "coin",
+      "design": "negative_control",
+      "question": "You flip a brass coin and a steel coin, once each, with independent results. The only possible outcomes for each coin are heads and tails. The brass coin lands heads with probability 2/3 and the steel coin lands heads with probability 3/5. What is the probability that the two coins land on the same side?",
+      "reference": "Use pairs of heads-or-tails outcomes ordered by coin identity. For each coin, the probability of tails is the complement of its stated heads probability. Pair probabilities follow the product law for the two independent but differently biased coins, not a uniform law. The target has equal outcomes on the two coins. Report the probability as an exact fraction."
+    },
+    {
+      "id": "A10",
+      "kind": "dice",
+      "design": "negative_control",
+      "question": "Roll a fair six-sided die numbered 1 through 6 and record the result. If the result is 1, 2, or 3, record that same number again without rolling. If the result is 4, 5, or 6, roll the die again independently and record the new result as the second number. What is the probability that the two recorded numbers differ by exactly 2?",
+      "reference": "Use ordered pairs of recorded values from 1 through 6, restricted to equal entries when the first is 1, 2, or 3. The first value is uniform; the second repeats it deterministically in that branch and is uniform otherwise. The recorded values are dependent. The target comprises pairs with an absolute difference of 2. Report the probability as an exact fraction."
+    },
+    {
+      "id": "A11",
+      "kind": "coin",
+      "design": "negative_control",
+      "question": "A fair coin is flipped four times independently. Given that at least one of the first and last flips shows tails, what is the probability that the first flip showing tails is the second flip?",
+      "reference": "Begin with all equally likely ordered heads-or-tails sequences of length four. Retain only sequences with tails on the first flip, the last flip, or both, leaving a uniform law over the retained sequences. Within that conditional space, the target requires heads on the first flip and tails on the second. Report the conditional probability as an exact fraction."
+    },
+    {
+      "id": "A12",
+      "kind": "card",
+      "design": "negative_control",
+      "question": "Draw three cards in succession from a standard 52-card deck with no jokers, without putting any cards back. At each draw, every card still in the deck is equally likely to be selected. What is the probability that the second card has the same rank as the first, and the third card has a different rank from both?",
+      "reference": "Use ordered triples of distinct physical cards. Sequential uniform draws from the remaining cards make all such triples equally likely. The target requires the first two ranks to agree and the third rank to differ from their shared rank. Report the probability as an exact fraction."
+    }
+  ]
+}

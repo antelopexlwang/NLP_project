@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "batch": 2,
+  "training_review_protocol_sha256": "20b446b993622b1990b41b6f2709307bf18ad7b40b4a2677bda49077c24bb870",
+  "revision_raw_sha256": "adebbab193c79ca1541a9e1626f2ce9519bbe5922a4612b5858be1e8ae7c6d5d",
+  "source_answer_field_used": false,
+  "evaluation_outputs_used": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 62,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": ["equivalent_nonzero_input_restriction"],
+      "note": "初稿与重写相同，保留输出分量 2x+3y、-2y、两端欧氏范数以及对所有输入的统一上界和最小正乘数目标。输入幅值写为 positive 排除了零向量，但零向量映射仍为零，对任意正乘数只产生恒真的 0<=0；仅在非零输入上限制上界与原题的最小乘数目标真等价，而非凭最终答案巧合。教师 keep 无代写或求值，独立核对后保留；请主审复核此非零域投影判定。两阶段未给乘数值、求解步骤或已求中间量；重写四数组 schema、无截断及 teacher_critique_valid 保存守卫均通过。"
+    },
+    {
+      "source_id": 64,
+      "draft_semantic_status": "fail",
+      "semantic_status": "fail",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": ["angle_frequency_confusion", "contradictory_added_periodicity", "teacher_missed_draft_error", "revision_retained_draft_error"],
+      "warnings": ["teacher_keep_not_semantic_gold"],
+      "note": "题面原式以角变量 x 表示 (sin x)^7 对所有角的恒等分解，目标为 sin x 的常系数。初稿和重写均把 x 写作正频率，并额外断言该 sin^7(x) 波形的周期为 2π/x；作为角函数，sin^7 的周期是固定的 2π，不能以同一输入变量 x 写成可变周期 2π/x。若另引时间变量来解释频率则需要 sin^7(xt)，现有原式没有该变量，不能通过静默改写来消除矛盾。重写完全保留这项错误条件；教师 keep 明称域与约束一致，漏检而非纠错。未给系数最终值或完整解法，批注仍只是保留建议并非完整替代模型；schema 和保存守卫均通过，但语义失败拒收。"
+    },
+    {
+      "source_id": 67,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "初稿与重写均以正原边长定义正方形，将两个新方向距离分别写为原边长的 3/5 和原边长加其 1/2，保留原面积为边长平方、新面积为两新距离乘积，并以 (1-new_area/original_area)*100 定义面积减少百分数。3/5 与 1/2 是题面给定比例，不是已求面积或最终百分数。无不当附加条件或完整解法；教师 keep 正确保留原本正确模型，不代写、不求值。重写 schema、无截断及 teacher_critique_valid 均通过。"
+    },
+    {
+      "source_id": 84,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "初稿与重写相同，时间为实变量、A/B 为实常数；分别定义源信号 3t^2+5t+A、滤波响应 4t^2+Bt-2、输出为二者乘积及题面给定的 12t^4+26t^3-8t^2-16t+6。这些是随时间的函数定义，表达多项式恒等关系而非仅某一时刻数值相等，目标保留 A+B。A 与 constant_A、B 与 coefficient_B 对应明确，属于允许的变量命名。没有展开求出未知系数、给最终和或完整解法；教师 keep 是正确保留，批注未代写。重写 schema、无截断及 teacher_critique_valid 均通过。"
+    },
+    {
+      "source_id": 85,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": ["cross_section_area_synonymous_variable_names"],
+      "note": "初稿与重写均保留正半径、正截面积、体积移除率 20π 和推进率 4，采用体积率=截面积*推进率以及截面积=πr^2，目标为米制半径的最简根式。关系中的 cross_section_area_of_tunnel 与对象/域中的 cylindrical_tunnel_cross_section_area 是同一圆柱隧道截面积的明确同义名，不构成两个不同量；与原水箱体积率/水位速度关系也等价。仅含题面数值与标准圆面积/体积率公式，未求出截面积、半径平方或最终半径，未给完整解法。教师 keep 正确保留而非代写；重写 schema、无截断及 teacher_critique_valid 均通过。"
+    },
+    {
+      "source_id": 88,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": ["equivalent_positive_parameter_maximum_projection", "teacher_keep_did_not_explain_domain_projection"],
+      "note": "初稿与重写保留 x>=a 的 ax^2 分支、x<a 的 ax+2a 分支、对每个实输出存在实输入的满值域量词及最大 a 目标。它们额外只在正 a 中寻找最大值，原题未先验要求 a 正；独立核对该目标投影可成立：存在正 a 可行，例如 a=1 时两分支值域分别为 [1,+∞) 与 (-∞,3)，覆盖实数，因此任何非正候选均不可能超过该正可行值，限定正参数不会改变原题最大值。这里不是把所有可行参数集合当作相同，且没有矛盾的附加关系；请主审复核最大值投影与域条件的取舍。教师 keep 漏讲等价性理由但未提供替代模型或求解；重写本身未给参数最终值、已求分支值域或解法，schema、无截断及 teacher_critique_valid 均通过。"
+    },
+    {
+      "source_id": 93,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "初稿与重写相同，横纵坐标及调节常数取实数，稳定值明确等于 x^2-10x+y^2+6y+c，零点集合为半径恰为 1 米的圆，目标为使该零点圆满足给定半径的 c。域栏重复了边界半径约束，位置冗余但与关系栏一致，不改变方程或目标。没有配方后的中心/半径平方等已求中间数值，也未给 c 的最终值或完整解法；教师 keep 是正确保留且未代写。重写 schema、无截断及 teacher_critique_valid 均通过。"
+    },
+    {
+      "source_id": 103,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": ["equivalent_open_interval_cycle_witness"],
+      "note": "初稿与重写保留 λ∈[0,4]、总体水平域 [0,1]、迭代规则 λx(1-x)，以及第一年不等于初值、第二年等于初值的严格二周期条件。目标把见证 x 收紧为 (0,1)，但 x=0 是固定点、不满足第一年不同；x=1 先到 0 再留在 0、不能二年返回 1，所以两个端点均不可能作为非平凡二周期见证，开区间目标与原闭区间存在量词等价。初稿的重复非平凡约束在重写中被删除，仅去冗余而未引错；教师 keep 未代写，最终没有给 λ 范围答案、已求周期点或完整解法。重写 schema、无截断及 teacher_critique_valid 均通过。"
+    }
+  ]
+}

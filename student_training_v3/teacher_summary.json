@@ -1,0 +1,9 @@
+{
+  "samples": 44,
+  "calls": 44,
+  "raw_sha256": "9fe388e202c942bd4667c7143afb3cbe1e177d83929df81afe3733fc9202b64d",
+  "reserved_cost_bound_cny": "3.083229",
+  "budget_cny": "20.0",
+  "estimated_usage_cost_cny": "0.485055",
+  "actual_bill_verified": false
+}

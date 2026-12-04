@@ -1,0 +1,1204 @@
+{
+  "mapping": [
+    {
+      "source_id": 498,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 498,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 498,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 159,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 159,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 159,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 26,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 26,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 26,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 293,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 293,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 293,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 461,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 461,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 461,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 302,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 302,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 302,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 479,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 479,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 479,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 252,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 252,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 252,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 323,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 323,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 323,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 276,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 276,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 276,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 154,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 154,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 154,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 466,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 466,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 466,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 405,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 405,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 405,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 349,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 349,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 349,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 250,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 250,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 250,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 277,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 277,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 277,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 300,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 300,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 300,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 224,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 224,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 224,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 23,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 23,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 23,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 383,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 383,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 383,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 238,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 238,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 238,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 313,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 313,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 313,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 188,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 188,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 188,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 448,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 448,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 448,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 414,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 414,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 414,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 47,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 47,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 47,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 443,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 443,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 443,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 301,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 301,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 301,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 273,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 273,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 273,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 398,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 398,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 398,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 235,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 235,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 235,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 78,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 78,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 78,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 364,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 364,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 364,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 460,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 460,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 460,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 305,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 305,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 305,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 190,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 190,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 190,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 388,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 388,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 388,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 32,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 32,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 32,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 112,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 112,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 112,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 473,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 473,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 473,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 242,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 242,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 242,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 31,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 31,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 31,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 465,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 465,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 465,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 142,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 142,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 142,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 294,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 294,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 294,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 335,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 335,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 335,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 403,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 403,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 403,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 137,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 137,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 137,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 257,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 257,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 257,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 331,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 331,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 331,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 52,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 52,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 52,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 240,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 240,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 240,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 328,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 328,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 328,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 379,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 379,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 379,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 488,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 488,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 488,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 69,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 69,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 69,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 408,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 408,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 408,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 306,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 306,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 306,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 155,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 155,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 155,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 286,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 286,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 286,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 279,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 279,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 279,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 229,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 229,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 229,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 317,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 317,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 317,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 60,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 60,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 60,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 244,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 244,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 244,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 441,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 441,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 441,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 341,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 341,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 341,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 220,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 220,
+      "model_label": "B",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 220,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 407,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 407,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 407,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 436,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 436,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 436,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 49,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 49,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 49,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 424,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 424,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 424,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 366,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 366,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 366,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 330,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 330,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 330,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 329,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 329,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 329,
+      "model_label": "C",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 166,
+      "model_label": "A",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 166,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 166,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 138,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 138,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 138,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 281,
+      "model_label": "A",
+      "condition": "base"
+    },
+    {
+      "source_id": 281,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 281,
+      "model_label": "C",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 101,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 101,
+      "model_label": "B",
+      "condition": "base_kl"
+    },
+    {
+      "source_id": 101,
+      "model_label": "C",
+      "condition": "base"
+    },
+    {
+      "source_id": 418,
+      "model_label": "A",
+      "condition": "saved_sft"
+    },
+    {
+      "source_id": 418,
+      "model_label": "B",
+      "condition": "base"
+    },
+    {
+      "source_id": 418,
+      "model_label": "C",
+      "condition": "base_kl"
+    }
+  ]
+}

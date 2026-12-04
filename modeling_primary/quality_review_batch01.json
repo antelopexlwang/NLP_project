@@ -1,0 +1,641 @@
+{
+  "schema_version": 1,
+  "batch": 1,
+  "protocol_sha256": "592fb0fee22fb18079282239f8d7cb385257b9e515211fedfc6dd08bb0554007",
+  "candidate_inputs_sha256": "0ef6c4e25ad6e61c4a2f4073f85de0be926b5d16f83fd147cd63307a162cbd68",
+  "model_outputs_used": false,
+  "source_solution_used": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1011",
+      "candidate_index": 0,
+      "source_id": "algebra/test/1011",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "给定经过的坐标点及纵截距闭区间，直线斜率的可行范围和最小化目标明确，无需外图。",
+      "required": ["直线写作y=mx+b，经过(4,365)。", "1≤b≤9，端点允许取到。"],
+      "target": "最小可能斜率m，给出精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1018",
+      "candidate_index": 1,
+      "source_id": "algebra/test/1018",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "一次安装支出、每年维护支出及每年节省金额均给出，回本所需整年数可由原文独立确定。",
+      "required": ["n为非负整数年数。", "累计节省1200n至少覆盖10000+650n；取首次达到覆盖的整年。"],
+      "target": "收回安装与维护成本所需的最少完整年数，整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1049",
+      "candidate_index": 2,
+      "source_id": "algebra/test/1049",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "两个函数、起始输入、交替次序及各自应用八次均完整给出，需抽取嵌套迭代关系而非抄写单式。",
+      "required": ["f(u)=(1+u)/(1-u)，g(u)=-2/(u+1)，每次分母须非零。", "从12开始先f后g，重复八组g∘f。"],
+      "target": "指定十六次交替复合后的精确函数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/107",
+      "candidate_index": 3,
+      "source_id": "algebra/test/107",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "首次落下高度、每次反弹比例及第六次触地的停止事件明确，可区分首落和随后往返路程。",
+      "required": ["首落为16英尺，后续反弹高度每次为上一落高的一半。", "第六次触地前计五次反弹的上行和下行，不计之后的上行。"],
+      "target": "截至第六次触地的累计行程，单位英尺，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1081",
+      "candidate_index": 4,
+      "source_id": "algebra/test/1081",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "两人原先使用的坐标和更正后的坐标均给出，约定中点与实际应取中点的区别明确，无需地图。",
+      "required": ["约定点为(3,5)与(-6,2)的中点。", "实际应取点为(3,5)与(-10,4)的中点；只比较横坐标并取绝对差。"],
+      "target": "两个会合点横坐标之差的正值，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1098",
+      "candidate_index": 5,
+      "source_id": "algebra/test/1098",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "连续三项的等差关系、极值差和逐项加同一数量后的总和完整，所求原最小项明确。",
+      "required": ["以最小项u和正公差d表示三项u,u+d,u+2d，最大减最小为14。", "每项增加u/2，所得三项之和为120。"],
+      "target": "原等差数列三项中的最小项u，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1102",
+      "candidate_index": 6,
+      "source_id": "algebra/test/1102",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "二次式与配方形式的恒等关系和b为正的限制给出，需由系数关系识别参数，信息完整。",
+      "required": ["x²+bx+1与(x+m)²-63为关于x的恒等式。", "b>0，比较一次项与常数项的系数关系。"],
+      "target": "正参数b的精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1115",
+      "candidate_index": 7,
+      "source_id": "algebra/test/1115",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "两位正整数、各位数字乘积与原数一半的关系及取最小值的目标完整明确。",
+      "required": ["十位a为1至9的整数，个位b为0至9的整数，原数为10a+b。", "ab=(10a+b)/2，按原数大小取最小可行值。"],
+      "target": "满足条件的最小两位正整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1153",
+      "candidate_index": 8,
+      "source_id": "algebra/test/1153",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "明确为正整数边长直角三角形且162是直角边，按非全等计数；无需图形或额外几何数据。",
+      "required": ["另一直角边u和斜边v均为正整数，162²+u²=v²，v大于两直角边。", "相同三边长度的三角形只计一次，不将162视为斜边。"],
+      "target": "满足条件的非全等直角三角形个数，非负整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1154",
+      "candidate_index": 9,
+      "source_id": "algebra/test/1154",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "格点定义、原点距离平方的标号规则及指定标号25均在题中，完整定义了计数对象。",
+      "required": ["(x,y)∈Z²，每个有序坐标点独立计数。", "标号等于x²+y²，要求标号为25，包含轴上及不同符号的点。"],
+      "target": "被标为25的格点数量，整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1177",
+      "candidate_index": 10,
+      "source_id": "algebra/test/1177",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "当前高度、每日百分比增长和两周的时间间隔给出，倒推起始高度及小数精度明确。",
+      "required": ["两周按14天计，每日高度乘以1.05。", "起始高度H满足H·1.05^14=452，单位厘米。"],
+      "target": "两周前的植株高度，厘米，以四舍五入至十分位的小数表示。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/1186",
+      "candidate_index": 11,
+      "source_id": "algebra/test/1186",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "顶点横坐标和、三条边中点的定义及S的所指明确；不需知道各顶点完整坐标即可描述关系。",
+      "required": ["三顶点横坐标u+v+w=√13。", "三边中点横坐标分别为(u+v)/2、(v+w)/2、(w+u)/2，S为它们之和。"],
+      "target": "中点横坐标总和S的平方S²，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/174",
+      "candidate_index": 12,
+      "source_id": "algebra/test/174",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "不仅要求解方程，还明确对两个不同解分别取最近整数再相乘，处理对象和操作次序完整。",
+      "required": ["取18+5x²=20x的两个不同实解。", "先分别四舍五入到最近整数，再求所得两整数之积，不先乘实根。"],
+      "target": "两个解分别取最近整数后的乘积，整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/193",
+      "candidate_index": 13,
+      "source_id": "algebra/test/193",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "矩形的面积与周长完整给出，所求为对角线长度平方而非对角线本身，无需图。",
+      "required": ["长宽u,v>0，uv=180，2(u+v)=54。", "对角线长度平方按u²+v²确定，长度单位为英尺。"],
+      "target": "矩形对角线长度的平方，精确数值（平方英尺）。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/21",
+      "candidate_index": 14,
+      "source_id": "algebra/test/21",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "三年前价格、当前翻倍报价和每三年翻倍规则给出，未来十二年的时间基准明确。",
+      "required": ["三年前购入价为1.25美元，当前报价为该金额的两倍。", "从现在再过12年，对当前报价应用四次三年翻倍。"],
+      "target": "十二年后获得的报价，美元金额，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/241",
+      "candidate_index": 15,
+      "source_id": "algebra/test/241",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "四人年龄的两个总和比例和Bob与年龄差的关系均给出；年龄非负的通常含义可用于解释年龄差，不缺外部数据。",
+      "required": ["年龄A,B,C,D非负，A+B+D=14C，A+B=6C。", "B=|D-A|-2，年龄差取非负差值；不自行增加整数年龄要求。"],
+      "target": "Camille的年龄C，单位年，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/249",
+      "candidate_index": 16,
+      "source_id": "algebra/test/249",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "二次方程、两根2比1的关系及b最大值目标完整，不能只选取正根而忽略允许的符号。",
+      "required": ["两实根可记为2u和u，u≠0。", "根积为18、根和为-b；在所有可行b中取最大。"],
+      "target": "参数b的最大可能值，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/255",
+      "candidate_index": 17,
+      "source_id": "algebra/test/255",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "完整定义抛物线，说明以横纵轴截点连成多边形；截点可由文字及函数确定，所提图像不是外部必需图。",
+      "required": ["f(x)=((x-2)²-9)/3，横截点满足f(x)=0，纵截点为(0,f(0))。", "用所有轴截点作为多边形顶点，在平面直角坐标中求面积。"],
+      "target": "由轴截点连成的多边形面积，平方单位，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/257",
+      "candidate_index": 18,
+      "source_id": "algebra/test/257",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "正方形的一边所在直线及两端点所在抛物线均给出，边长所依赖的两交点完整可定义，无需示意图。",
+      "required": ["边的两端点为y=7与y=2x²+8x+4的两个交点。", "两点纵坐标相同，正方形边长为横坐标差的绝对值，面积为边长平方。"],
+      "target": "该正方形的面积，平方单位，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/266",
+      "candidate_index": 19,
+      "source_id": "algebra/test/266",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "离地高度的时间函数完整给出，目标是最小高度及按英尺取整；无需自行补充树高、速度等物理限制。",
+      "required": ["高度h(t)=2t²-5t+29，单位英尺，时间取t≥0。", "在给定时间域内取高度最小值，再四舍五入至最近整英尺。"],
+      "target": "最小离地高度，四舍五入至最近整英尺的整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/27",
+      "candidate_index": 20,
+      "source_id": "algebra/test/27",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "参数c的正整数域、全部根为实有理数的条件和降序列表形式明确，不是仅求某方程的解。",
+      "required": ["c∈Z且c>0，考虑x²-7x+c=0的全部根。", "判别式49-4c须非负且满足有理根条件；不排除原文未排除的重根。"],
+      "target": "所有可行正整数c，按降序排列并以逗号分隔。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/29",
+      "candidate_index": 21,
+      "source_id": "algebra/test/29",
+      "decision": "uncertain",
+      "task_style": "mathematical_relational",
+      "reason": "题面数学条件自足，但与本批16均为给定常数项和两根比例后求b最大值的同模板换常数题；仅允许题面读取无法确认源独立性要求，保留待主助手复核，不据难度拒收。",
+      "required": ["两实根记为3u和u，u≠0，允许共同为负。", "根积为48、根和为-b，在所有可行参数中取最大。"],
+      "target": "b的最大可能值，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/295",
+      "candidate_index": 22,
+      "source_id": "algebra/test/295",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "年复利率、五年期限及至少达到的金额给出，所需初始本金和最近美元输出格式明确。",
+      "required": ["本金P≥0，按每年6%复利连续五年，终值P·1.06^5。", "终值至少100000美元；取达到门槛所需本金，再按原文取最近美元。"],
+      "target": "现在需要投入的最低本金，美元金额，四舍五入至最近整数美元。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/305",
+      "candidate_index": 23,
+      "source_id": "algebra/test/305",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "两个完全平方数之差及中间恰有两个完全平方数的条件均给出，黑板只是情景而不承担缺失信息。",
+      "required": ["较小平方为n²，n为非负整数；中间恰有两个平方意味着较大平方为(n+3)²。", "(n+3)²-n²=99，所求是两端平方之和。"],
+      "target": "黑板上两个完全平方数的和，整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/313",
+      "candidate_index": 24,
+      "source_id": "algebra/test/313",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "两条直线的方程、交点Z的定义及坐标和目标完整，是无需图形的坐标关系描述。",
+      "required": ["Z=(x,y)同时满足5y=2x与3x-4y=7。", "所求为交点的x+y，而非某个单独坐标。"],
+      "target": "点Z的横纵坐标之和，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/314",
+      "candidate_index": 25,
+      "source_id": "algebra/test/314",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "除有理化式子外还要求整数参数、正分母、平方自由被开方数及公因数规范化后取参数和，具有完整的多条件表示关系。",
+      "required": ["等值表示为(A+B√C)/D，A,B,C,D为整数，D>0。", "C不含素数平方因子且gcd(A,B,D)=1，按此规范提取参数。"],
+      "target": "规范表示中的A+B+C+D，整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/353",
+      "candidate_index": 26,
+      "source_id": "algebra/test/353",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "完整高度函数、时间单位和触地事件给出，选择非负时间并按百分位取舍即可定义目标，不需外部物理参数。",
+      "required": ["y(t)=-16t²-60t+54，t≥0，y为离地英尺数。", "首次触地对应y(t)=0；输出秒数，四舍五入至百分位。"],
+      "target": "球触地所需时间，秒，以保留两位小数的数值表示。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/369",
+      "candidate_index": 27,
+      "source_id": "algebra/test/369",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "直长方体、正整数棱长及三种面面积完整给出，体积目标和厘米单位明确，无需图形。",
+      "required": ["棱长a,b,c∈Z且均为正，三种面面积为ab、bc、ca。", "这三种面积为30、180、24平方厘米，配对次序不影响所求体积abc。"],
+      "target": "长方体体积abc，立方厘米，精确整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/378",
+      "candidate_index": 28,
+      "source_id": "algebra/test/378",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "明确要求实值函数的定义域及普通分数端点，需提取实数输入与根式非负限制，而非直接化简或抄写表达式。",
+      "required": ["输入x取实数，-6x²+11x-4≥0才能使函数实值。", "零被开方数允许，定义域端点须写成普通分数。"],
+      "target": "该实值函数的完整实数定义域，区间或等价集合形式，端点用普通分数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/379",
+      "candidate_index": 29,
+      "source_id": "algebra/test/379",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "长方体整数边长、固定高度和总表面积给出，需结合正整数域确定体积，题面无外部依赖。",
+      "required": ["底边u,v为正整数，高为3。", "总表面积2(uv+3u+3v)=52，体积为3uv。"],
+      "target": "长方体体积，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/390",
+      "candidate_index": 30,
+      "source_id": "algebra/test/390",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "总红黑牌数、两堆非空及各堆颜色数量关系完整，标准牌以外的花色信息不影响计数目标。",
+      "required": ["rA,bA,rB,bB为非负整数，rA+rB=26，bA+bB=26，两堆各至少一张。", "bA=6rA，rB为bB的整数倍，按整数整除关系核对。"],
+      "target": "B堆中的红牌张数rB，整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/397",
+      "candidate_index": 31,
+      "source_id": "algebra/test/397",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "两抛物线方程、交点命名与横坐标排序给出，横坐标差及普通分数形式明确，无需外图。",
+      "required": ["交点横坐标满足-x²-x+1=2x²-1。", "两交点分别为(a,b),(c,d)，c≥a，取c-a。"],
+      "target": "两交点横坐标的非负差c-a，以普通分数表示。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/406",
+      "candidate_index": 32,
+      "source_id": "algebra/test/406",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "同一本金和五年期限下的单利、年复利规则分别给出，比较还款总额的正差和取整要求完整。",
+      "required": ["单利还款10000(1+0.07·5)，年复利还款10000·1.06^5。", "比较两种五年末还款总额，取较贵减较便宜，再取最近美元。"],
+      "target": "两种还款总额的正差，四舍五入至最近整数美元。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/416",
+      "candidate_index": 33,
+      "source_id": "algebra/test/416",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "整数参数与全部根均为整数的约束、求所有参数之和的目标明确；表达式的根按通常零点定义即可。",
+      "required": ["s∈Z，(1/2)x²+sx-1/2的根指其等于零的解。", "全部根须为整数，根和为-2s、根积为-1；汇总不同可行s。"],
+      "target": "所有可行整数s之和，整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/417",
+      "candidate_index": 34,
+      "source_id": "algebra/test/417",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "实数解域、两个线性方程及系统无解这一参数条件明示，不是单纯抄写求解方程组。",
+      "required": ["考察6x+4y=7与Kx+8y=7，x,y为实数。", "无解须区分系数对应比例与常数项比例不相容，不能将重合直线误作无解。"],
+      "target": "使方程组不存在实数解对的常数K，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/427",
+      "candidate_index": 35,
+      "source_id": "algebra/test/427",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "圆心、圆的一般方程形状和半径记号完整，圆的普通定义足以约束系数及半径，无需示意图。",
+      "required": ["Ax²+2y²+Bx+Cy=40表示圆，二次项系数应相同。", "配方后的圆心必须为(-5,2)，半径r>0。"],
+      "target": "A+B+C+r，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/458",
+      "candidate_index": 36,
+      "source_id": "algebra/test/458",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "两个整数区间、只取奇整数及前者总和与后者总和的比值次序均给出，分数输出明确。",
+      "required": ["分别对0<x<100和100<x<200的奇整数求和，边界均为偶数。", "比值为第一组总和除以第二组总和。"],
+      "target": "两个奇整数总和的比值，以普通分数表示。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/467",
+      "candidate_index": 37,
+      "source_id": "algebra/test/467",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "直径的两端点坐标完整给出，直径与半径关系及圆面积由普通几何定义确定，提到作图不造成缺图。",
+      "required": ["A=(-1,-2)，B=(3,2)，AB为直径，不是半径。", "半径为AB/2，圆面积为πr²。"],
+      "target": "圆面积，平方单位，用含π的精确形式表示。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/481",
+      "candidate_index": 38,
+      "source_id": "algebra/test/481",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "半径之和及两圆面积差的上界明确，difference按非负大小差的通常含义即可定义最大半径差，不依赖图。",
+      "required": ["r,R>0，r+R=10。", "π|R²-r²|≤5π，优化|R-r|，不把面积差解释为任意有符号差。"],
+      "target": "两圆半径长度差的最大值，精确非负数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/494",
+      "candidate_index": 39,
+      "source_id": "algebra/test/494",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "正整数域、大小顺序、乘积及倒数加权和均完整给出，明确求较小数x。",
+      "required": ["x,y∈Z且0<x<y，xy=56。", "7/x+14/y=4，较小整数对应系数7。"],
+      "target": "较小正整数x。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/526",
+      "candidate_index": 40,
+      "source_id": "algebra/test/526",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "初始边长、每分钟边长增加量及十分钟的观察时刻完整，所求面积差和不带单位的格式明确。",
+      "required": ["初始正方形边长1厘米，每分钟边长增加2厘米。", "比较十分钟后边长的平方与初始边长的平方，先增长边长而非面积。"],
+      "target": "十分钟后面积减初始面积的差，平方厘米数值，不附单位。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/530",
+      "candidate_index": 41,
+      "source_id": "algebra/test/530",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "正实数域、四项递增等差及抽取a,b,d为等比这两个不同次序关系完整，所求比值明确。",
+      "required": ["a>0且公差h>0，四项为a,a+h,a+2h,a+3h。", "a,b,d按此顺序构成等比数列，b²=ad；求a/d。"],
+      "target": "比值a/d，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/54",
+      "candidate_index": 42,
+      "source_id": "algebra/test/54",
+      "decision": "uncertain",
+      "task_style": "native_story",
+      "reason": "数量与票价规则只确定售票收入，但目标使用profit且没有给成本或明示利润等于收入；无法确认是否可直接把收入当利润，需源文复核。",
+      "required": ["t为正整数，t≤60时单价70，t>60时每张单价70-(t-60)。", "收入为t乘单价；利润若为收入减成本，成本数据或利润定义缺失。", "原文要求profit严格大于4200，不是大于等于。"],
+      "target": "带来利润严格超过4200美元的最大购票数t，整数；现有题面需先确认利润含义。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/549",
+      "candidate_index": 43,
+      "source_id": "algebra/test/549",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "初始函数值、整数输入的像必须继续进入定义域的闭包规则及奇偶递推均给出；无需外部函数定义。",
+      "required": ["f(14)=7；若整数a在定义域且f(a)=b，则b也在定义域。", "上述b为奇数时f(b)=3b+1，为偶数时f(b)=b/2；重复值仍是同一个定义域元素。"],
+      "target": "满足给定规则的函数定义域中整数个数的最小可能值，整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/562",
+      "candidate_index": 44,
+      "source_id": "algebra/test/562",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "四人的硬币数量比例与四数量乘积明确给出，硬币张数的正整数含义及总数目标自足。",
+      "required": ["硬币数A,B,C,D为正整数，B=3A，B=C/3，D=2C/3。", "ABCD=162，所求为四人硬币数之和。"],
+      "target": "四人共有的硬币数A+B+C+D，整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/630",
+      "candidate_index": 45,
+      "source_id": "algebra/test/630",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "除根式方程外还要求最大可行根、给定根式表示及约分和平方自由条件后求参数和，需提取多重关系而非直接解单式。",
+      "required": ["实数x满足√(x+1)=x，须保留原式的非负与定义域限制，取最大可行x。", "按(a+√b)/c表示，核对原文的无共同因子及b不含大于1的整数平方因子条件。"],
+      "target": "最大可行根的指定规范表示中a+b+c，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/644",
+      "candidate_index": 46,
+      "source_id": "algebra/test/644",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "两个不同素数、各自小于50及平方之差1488明确，素数的通常定义足够，答案列表格式给出。",
+      "required": ["p,q为不同素数且p,q<50，素数均为大于1的整数。", "|p²-q²|=1488，输出两个素数而非其和。"],
+      "target": "两个素数，以逗号分隔，任意顺序。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/652",
+      "candidate_index": 47,
+      "source_id": "algebra/test/652",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "原抛物线、顶点与关于水平线y=k的反射操作完整，目标是用k表示六系数和，无需给定数值图像。",
+      "required": ["原抛物线a≠0，顶点为(h,k)，关于y=k反射保持横坐标。", "反射对应纵坐标y变为2k-y，所得式为dx²+ex+f。"],
+      "target": "a+b+c+d+e+f，以仅含k的精确表达式表示。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/658",
+      "candidate_index": 48,
+      "source_id": "algebra/test/658",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "三个数的非负实数域及平方和、两两乘积和分别给出，所求普通和由关系定义明确。",
+      "required": ["a,b,c≥0，a²+b²+c²=13，ab+bc+ca=6。", "所求为a+b+c，使用非负性核对总和符号。"],
+      "target": "a+b+c，精确非负实数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/680",
+      "candidate_index": 49,
+      "source_id": "algebra/test/680",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "两个正整数的乘积减和、互素及各小于20的限制完整，求和目标明确，非纯表达式操作。",
+      "required": ["u,v∈Z且0<u,v<20，gcd(u,v)=1。", "uv-(u+v)=39，次序交换不改变所求和。"],
+      "target": "两个正整数之和u+v，整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/697",
+      "candidate_index": 50,
+      "source_id": "algebra/test/697",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "首项为正、每项乘以m/7及整个等比数列严格递减的条件完整，m的整数计数域明示。",
+      "required": ["首项u1>0，m∈Z，u(n+1)=u(n)·m/7。", "严格递减要求所有相邻项均u(n+1)<u(n)，不能只检验首对或把最终相等算递减。"],
+      "target": "可行整数m的个数，非负整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/7",
+      "candidate_index": 51,
+      "source_id": "algebra/test/7",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "本金、三年后金额、每年复利和固定利率均给出，求年百分比及最近整数精度明确。",
+      "required": ["固定年利率r满足1000(1+r)^3=1225。", "以100r表示年利率百分数，再四舍五入至最近整数。"],
+      "target": "年利率的百分数，四舍五入至最近整数百分比。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/704",
+      "candidate_index": 52,
+      "source_id": "algebra/test/704",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "无限等差数列A的首项与公差、B逐项取2为底的指数关系给出，求B全部项之和的目标完整。",
+      "required": ["k为正整数，A_k=5-2(k-1)，B_k=2^(A_k)。", "求从k=1起的无限级数ΣB_k，按给定相邻指数差核对收敛性。"],
+      "target": "无限数列B全部项之和，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/705",
+      "candidate_index": 53,
+      "source_id": "algebra/test/705",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "首秒路程与逐秒减少的路程量均给出，并以停车作为停止条件；按离散逐秒路程读取即可，无需增加连续减速度模型。",
+      "required": ["首秒走45英尺，其后每秒路程较前一秒少5英尺。", "从刹车开始累加至路程降为零而停车，不延伸到负路程。"],
+      "target": "刹车开始至停止的总行驶距离，英尺，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/710",
+      "candidate_index": 54,
+      "source_id": "algebra/test/710",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "分段收入计费的每段宽度、各段比例和总付款均完整定义，主要是自足的分段金额反推问题，无需外部资料。",
+      "required": ["收入I≥0，各段宽度依次为20000、25000、35000、50000美元，超出部分无上限。", "各段分别按0%、5%、10%、15%、20%计费，只对落在该段的金额应用该段比例；累计付款10000美元。"],
+      "target": "对应总付款10000美元的收入I，美元金额，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/719",
+      "candidate_index": 55,
+      "source_id": "algebra/test/719",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "二次式因式分解为两个整系数一次式的条件与所有可行常数的乘积目标完整，不仅是一次因式分解。",
+      "required": ["a,b∈Z，x²+kx+15=(x+a)(x+b)为恒等式。", "ab=15，a+b=k；覆盖正负整数因子，每个不同k只计一次。"],
+      "target": "所有可行常数k的乘积，精确整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/727",
+      "candidate_index": 56,
+      "source_id": "algebra/test/727",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "两组各取前2003个偶、奇计数整数的序列对象及总和差明确，counting numbers按正整数通常含义读取即可。",
+      "required": ["计数整数从1开始：偶数序列为2n，奇数序列为2n-1，1≤n≤2003。", "比较偶数组总和与奇数组总和，求前者减后者。"],
+      "target": "前2003个偶计数整数之和减前2003个奇计数整数之和，整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/736",
+      "candidate_index": 57,
+      "source_id": "algebra/test/736",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "五人不重叠地完成100英里、两组长度比例及最后一人跑10英里均给出，目标B的距离独立明确。",
+      "required": ["各段长度非负，总和A+B+C+D+E=100，E=10。", "B=1.5A，C+D=2(A+B)，不要求单独确定C与D。"],
+      "target": "Runner B跑过的距离B，英里，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/753",
+      "candidate_index": 58,
+      "source_id": "algebra/test/753",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "等比数列的第三与第九项及第七项目标均给出，通常实数数列定义足够；无需强行加公比为正的限制。",
+      "required": ["实数等比数列以首项u和非零公比q表示，u·q²=1053，u·q^8=13/9。", "所求第七项为u·q^6；公比符号未由原文限制，不自行限定q>0。"],
+      "target": "该等比数列的第七项，精确数值。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/771",
+      "candidate_index": 59,
+      "source_id": "algebra/test/771",
+      "decision": "accept",
+      "task_style": "native_story",
+      "reason": "三个路段的长度和各自速度完整，总距离、平均速度所求及假分数形式明确，不需要额外时间数据。",
+      "required": ["三段用时分别为400/5、800/4、400/8秒，合计用时。", "平均速度为总距离1600米除以总时间，不是三速度的算术平均。"],
+      "target": "全程平均速度，米每秒，以假分数表示。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/808",
+      "candidate_index": 60,
+      "source_id": "algebra/test/808",
+      "decision": "accept",
+      "task_style": "mathematical_relational",
+      "reason": "连续五个等差项及总和条件给出，五个候选项和字母输出要求完整，需识别不依赖未定公差的量。",
+      "required": ["a,b,c,d,e为连续等差项，a+b+c+d+e=30；公差未给定。", "选出由条件能唯一确定的项，选项A至E依次对应a至e。"],
+      "target": "能被条件确定的项对应的选项字母，答案为A、B、C、D或E之一。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/867",
+      "candidate_index": 61,
+      "source_id": "algebra/test/867",
+      "decision": "accept",
+      "task_style": "geometric_description",
+      "reason": "两个固定圆的圆心半径及待求圆经过的点完整给出，相切按通常内外切定义读取即可，无需图；不因几何计数难而拒收。",
+      "required": ["待求圆圆心(u,v)、半径ρ>0，经过(0,5)，故u²+(v-5)²=ρ²。", "与圆心(4,0)、(-4,0)且半径1的圆均相切：圆心距分别满足ρ+1或|ρ-1|，须为真正相切而非重合。", "按不同的圆计数，覆盖允许的内切、外切组合，不重复计同一圆。"],
+      "target": "同时满足两次相切及过给定点的不同圆个数，非负整数。"
+    },
+    {
+      "sample_key": "EleutherAI/hendrycks_math@21a5633873b6a120296cce3e2df9d5550074f4a3:algebra/test/883",
+      "candidate_index": 62,
+      "source_id": "algebra/test/883",
+      "decision": "reject",
+      "task_style": "formula_only",
+      "reason": "主体仅要求化简一个根式乘积，附注只是输入括号格式；没有独立文字关系或情景需要抽取，属于本协议排除的纯单表达式simplify。",
+      "required": ["若按实根式读取，x须使60x、12x、63x均非负。", "操作只是三个已给根式相乘后化为最简根式，附注不增加数学条件。"],
+      "target": "根式乘积关于x的最简根式表达式；多字符根号内容用括号或花括号。"
+    }
+  ]
+}

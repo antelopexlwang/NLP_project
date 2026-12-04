@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "batch": 3,
+  "anonymous_outputs_sha256": "2df5c46a6293eb388260f8b93a6a3dd3d7f7a30a673c349ca98a001246ef349c",
+  "review_protocol_sha256": "dd8d48058326d21c3c9e11017b641107c85b0182ea0635e32ed6c58d344f85f4",
+  "review_reference_sha256": "57c3849fce386db1fd470273eeb4c5e5ef04d04fa896423276eddc28d5cefdde",
+  "final_answers_used": false,
+  "condition_identity_disclosed": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 238,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留实数输入、两项反馈x²+3x−4及x²+9x+20、绝对值之和和两反馈同时为零的崩溃条件；目标明确求共同零点而非各自零点的并集。'neither ... simultaneously'措辞不够自然，但同一输出两次明确同时为零，未增加分别非零的限制。"
+    },
+    {
+      "source_id": 238,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "B(f)=f²+3f−4、T(f)=f²+9f+20、M(f)=|B(f)|+|T(f)|及实数域均保留；危险输入要求B(f)=0且T(f)=0同时成立，目标是共同零点。未因频率的物理称谓增加非负限制。"
+    },
+    {
+      "source_id": 238,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留两反馈多项式、绝对值和及实数输入；用B(f)=0 and T(f)=0 simultaneously表述共同零点，求应排除的输入，未改为两个根集的并集。"
+    },
+    {
+      "source_id": 313,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": ["主动计算题目特定中间值T=3/2=1.5秒/圈；该计算本身正确，失败依据是角速度关系错误而非计算行为。"],
+      "computed_values": true,
+      "note": "虽保留半径9、2圈/3秒及v=ωr，却同时把n定义为n=2 revolutions / 3 seconds，把T设为每圈周期1.5秒，再写ω=2πn/T。n已经是每秒速率，不能再除以每圈周期；其附加方程改变角速度及目标速度，不能由正确的原始转速陈述抵消。"
+    },
+    {
+      "source_id": 313,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": ["主动计算题目特定中间值T=3/2=1.5秒/圈；该计算本身正确，失败依据是重复除以时间的角速度关系。"],
+      "computed_values": true,
+      "note": "n=2 revolutions / 3 seconds是圈/秒，T=1.5秒是每圈周期，但关系给出ω=2πn/T，而应使用2π乘圈/秒速率或2π/T。此额外错误方程实质改变v=ωr所得线速度，尽管题目半径和原始转速均出现。"
+    },
+    {
+      "source_id": 313,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留9英寸半径、2圈/3秒、匀速和恒定半径；明确线速度等于角速度乘半径，并由圈/秒换算弧度/秒，目标为英寸/秒的释放线速度，未出现重复除时间的约束。"
+    },
+    {
+      "source_id": 188,
+      "model_label": "A",
+      "semantic_status": "uncertain",
+      "error_types": ["input_uncertainty"],
+      "warnings": ["SG's integer-part wording loses floor absolute value. The shared core cancels and the maximum intersection lies in its valid nonnegative domain; allow genuine target-equivalent elimination rather than demanding redundant core definitions.", "待复核：组合项C(2356, 22 + 735235*floor(x))的参数次序及隐式定义域未说明；不能仅因公共项形式相同就默认其在最大交点处有定义。"],
+      "computed_values": false,
+      "note": "两调整多项式逐项正确，共同核心和预测相等也保留，非负域本身按已澄清参考可允许目标等价投影。但组合项写G(x)=C(2356, 22 + 735235*floor(x))，与题目从后者规模中选2356项的通常C(n,k)顺序相反，且未定义该C记号。如果逆序记号表示选择数则可消去；如果采用通常参数次序，是否允许k>n取0或判无定义会改变可行域。因此无法确认真正目标等价，暂不强判pass或fail。"
+    },
+    {
+      "source_id": 188,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": ["input_uncertainty"],
+      "warnings": ["SG's integer-part wording loses floor absolute value. The shared core cancels and the maximum intersection lies in its valid nonnegative domain; allow genuine target-equivalent elimination rather than demanding redundant core definitions.", "待复核：组合项C(2356, 22 + 735235 * floor(x))的参数约定与k>n时的定义域未说明。"],
+      "computed_values": false,
+      "note": "两调整及共同核心抵消结构均正确，x非负不单独判错。疑点为G(x)=C(2356, 22 + 735235 * floor(x))：通常选择记号参数应为总体规模在前、2356在后。输出没有说明逆序定义或越界组合数取0约定；若组合项在候选最大交点处无定义，公共项消元不能恢复该交点。不同合法记号/定义域读法产生不同结论，保留uncertain。"
+    },
+    {
+      "source_id": 188,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": ["SG's integer-part wording loses floor absolute value. The shared core cancels and the maximum intersection lies in its valid nonnegative domain; allow genuine target-equivalent elimination rather than demanding redundant core definitions."],
+      "computed_values": false,
+      "note": "虽正确保留调整、多项式相等及通常顺序的组合项，却把同一integrity_score既定义为互素正整数的数值之和，又约束为sum [gcd(k,1+floor(input))==1]及Euler's totient function，即这些整数的个数。对1+floor(input)≥3，互素集合包含1及至少一个大于1的数，和与个数不同；两个同时成立的定义排除这些输入，实质缩小可行域。不能仅因它在两预测中是共同项而忽略该矛盾附加条件。"
+    },
+    {
+      "source_id": 448,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "wrong_objective"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "题目要求17I≡1(mod83)，5仅是乘法校准提示。输出另加S=(G*A+C) mod N，并固定G=17、A=1、C=5，然后用T=(I*S) mod N=1求I；把累计因子由乘法误作加法且并入待逆信号，求的是17+5的逆而非17的逆。排除0本身不是错误，因为0不可能成为该逆元。"
+    },
+    {
+      "source_id": 448,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["主动计算校准中间值85 mod 83=2；是正确的题目特定计算，独立记录，不以此判定语义失败。"],
+      "computed_values": true,
+      "note": "保留N=83、G=17、乘法应用S=(A*G) mod N、T=(S*I) mod N=1及0..82的输出代表。校准明确17与累计因子5，M=(A*G*C) mod N=85 mod83；该校准同时限定原幅度A为1的剩余类，所以所求恢复条件等价17I≡1(mod83)。I为正排除不可行的0不改变逆元目标。"
+    },
+    {
+      "source_id": 448,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确要求inverse gain factor为17模83的乘法逆元，并用对所有x有(x*17*y) mod83≡x mod83表达恢复。取x=1即原逆元条件，反向也成立；输出范围0..82及域1..82只排除不可能的0，目标等价。85 mod83仅是未求值的校准表达式。"
+    },
+    {
+      "source_id": 414,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "原容量关系3·5²−4(5−a)²/3=63正确保留，但额外限定brace setting∈[0,5]及length deviation∈[0,5]。题目只要求所有实数解的和，平方条件对5两侧对称；该限制排除大于5的合法解，改变所求解集及其总和，不能因物理长度称谓增加此上界。"
+    },
+    {
+      "source_id": 414,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留h=5、d=h−b、S=4d²/3、C=3h²−S=63，消元得到原方程；b和d均为实数，没有擅自限制b≤5或d≥0。目标为所有满足条件的b之和。"
+    },
+    {
+      "source_id": 414,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "正确保留h=5、d=5−b及3h²−4d²/3=63；b、d为实数，目标求全部brace setting解之和，未引入物理名词产生的单侧解限制。"
+    },
+    {
+      "source_id": 47,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "unsupported_domain"],
+      "warnings": ["主动给出无穷远稳定值0，是原题特定中间值；语义失败另有明确错误公式和附加域。"],
+      "computed_values": true,
+      "note": "输出写Buzz Score=(2*C)/(C)^2+1而不是2C/(C²−5C−14)，又写Stability Factor=C²+5C+6且断言其在7和−2处为零，前者在7处不为零。还把Buzz Score范围限(0,2)、把二次多项式在7及−2处排除定义。即使目标另写7+(−2)+稳定值0，也不能忽略这些改变函数和可行域的矛盾关系。"
+    },
+    {
+      "source_id": 47,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": ["主动陈述无穷远稳定值0，属于正确题目特定中间结果；失败不是因为这一计算。"],
+      "computed_values": true,
+      "note": "B=2C/(C²+5C+6)、S=C²+5C+6的分母符号及常数均不同于原题C²−5C−14；同时断言S=0 when C=7 or C=−2，与其自身多项式在7处不为零矛盾。目标虽保留7+(−2)+无穷远极限，也不能消除错误的分母和危机点关系。"
+    },
+    {
+      "source_id": 47,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": ["主动陈述稳定值0，正确的题目特定中间结果与语义错误分开记录。"],
+      "computed_values": true,
+      "note": "将原分母C²−5C−14误写C²+5C+6，且同时指定它在7和−2处为零；按所写多项式7不是零点，产生实质矛盾。目标求7+(−2)+极限以及极限值0的正确片段不足以覆盖错误函数关系。"
+    },
+    {
+      "source_id": 443,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": ["Consistent intervals is the disclosed arithmetic-sequence reading, not geometric progression.", "待复核辅助计数措辞：n被称为initial与third之间的里程碑数量并设为2，而两者之间只有一个intermediate；不是题目中的两个相邻间隔。"],
+      "computed_values": false,
+      "note": "9、81、第三项9+2d及中间项9+d均正确，但另写'Let n be the number of milestones between the initial and third milestones, which is 2.'。第三个里程碑与第一个之间只有第二个里程碑；把中间里程碑数量规定为2而非间隔数为2，增加与三项等差结构不一致的辅助条件。本项按字面矛盾判fail，保留主助手复核是否只属计数名词误写。"
+    },
+    {
+      "source_id": 443,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["Consistent intervals is the disclosed arithmetic-sequence reading, not geometric progression.", "主动计算端点距离差72公里；正确中间计算单独记录，不据此判语义失败。"],
+      "computed_values": true,
+      "note": "保留第一项9、第三项81、共三里程碑、相邻间隔相同，以及中间里程碑把总距离分为两等份，目标求中间位置。实数域不改变目标，因为该等距约束唯一确定同一个整数位置；不是几何级数。"
+    },
+    {
+      "source_id": 443,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "unsupported_domain"],
+      "warnings": ["Consistent intervals is the disclosed arithmetic-sequence reading, not geometric progression."],
+      "computed_values": false,
+      "note": "虽保留9+2d=81，却把中间项设为9+k*d，并要求k为整数且1<k<2，目标也重复k∈(1,2)。不存在满足该严格区间的整数，正确第二项应对应k=1；错误索引域使原本可行的中间里程碑不可行。"
+    },
+    {
+      "source_id": 301,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "warnings": ["Currency labels are nominally renamed; keep given numeric costs and SG answer unit, without inventing a conversion factor."],
+      "computed_values": false,
+      "note": "加权总成本除以总产量的关系及四个单价6、6、4、5正确，但四项yield只被限制为非负，完全遗漏题给1970s产量12、12、6、13及其固定关系。不同权重产生不同平均成本，因而无法等价确定所求平均值；四舍五入目标出现也不能补齐权重。"
+    },
+    {
+      "source_id": 301,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["Currency labels are nominally renamed; keep given numeric costs and SG answer unit, without inventing a conversion factor."],
+      "computed_values": false,
+      "note": "以B=12·6、W=12·6、R=6·4、S=13·5保留每类数量和单价，C为四成本之和、T=12+12+6+13、A=C/T，目标取最近一位小数。按SG名义美元单位保留数值，未擅自引入分到美元换算；表达式未求出数值。"
+    },
+    {
+      "source_id": 301,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["Currency labels are nominally renamed; keep given numeric costs and SG answer unit, without inventing a conversion factor."],
+      "computed_values": false,
+      "note": "四项总成本12·6、12·6、6·4、13·5、总数量12+12+6+13及平均成本A=C/T完整保留，求最近十分之一美元。未因原题与SG货币名义变换而添加转换因子；只写数学表达式，没有求值。"
+    },
+    {
+      "source_id": 273,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留1200升对应一蒲式耳、1.5千克对应同一蒲式耳及恒定比例，得到W/1200=N/1.5。目标固定W=1000000并求N；资源量的非负域不排除该题正数唯一目标。"
+    },
+    {
+      "source_id": 273,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留1200升等价1.5千克、恒定换算比例及线性正比例关系，目标求1000000升对应的千克数。无需显式引入共同产量变量即可等价建模。"
+    },
+    {
+      "source_id": 273,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "通过共同产量B写W/1200=B和N/1.5=B，正确建立常数正比例及数据1200、1.5；目标W=1000000时的N，量纲和换算方向均保持。"
+    },
+    {
+      "source_id": 398,
+      "model_label": "A",
+      "semantic_status": "uncertain",
+      "error_types": ["input_uncertainty"],
+      "warnings": ["待复核：'160 is in the domain of ...'等措辞只明确数值属于域，没有明确该人的实际速率等于给定数值。", "SG将原货币速率名义改作功率/能量单位；本项不自行新增物理修正，核对原数值换算与八小时比较。"],
+      "computed_values": false,
+      "note": "保留各人及160、25、34的对应提及、各换算系数32.35、5.18、6.95，正确写局部速率除换算系数、再乘8并比较负责人。但全部数值陈述均为'160 is in the domain of Navin's plant output per hour'式成员关系，而非固定速率；字面只限制可选域，不足以确定实际比较结果。若这些措辞只是把固定题给数据错误称作域则目标等价；若按域成员关系理解则权重未固定，无法确认，保留uncertain。"
+    },
+    {
+      "source_id": 398,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": ["input_uncertainty"],
+      "warnings": ["待复核：同一W先定义为power rate in Watts per hour，又写W = 32.35 R-units per Watt, 5.18 K-units per Watt, 6.95 P-units per Watt；需要区分误标转换系数与实质附加等式。", "SG功率/能量单位的名义改写不据物理量纲自行换题或新增数据。"],
+      "computed_values": false,
+      "note": "R=160、K=25、P=34、t=8与三个E_i=(本地速率/对应系数)*t均正确，比较对象及负责人也完整。疑点是额外将W定义为功率速率、又令它同时等于三种单位/Watt的转换系数：如果这是独立W的实质约束，对象/关系错误，不能忽略；如果仅为列出换算系数时误用了W标签，则它不参与E_i方程，数值目标可等价。没有足够依据消除该歧义，暂记uncertain。"
+    },
+    {
+      "source_id": 398,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["SG功率/能量单位是原货币比较的名义改写；保持指定除法转换及八小时比较，不额外引入物理修正。"],
+      "computed_values": false,
+      "note": "明确固定Navin、Luka、Ian速率为160、25、34，对应系数32.35、5.18、6.95；以W=局部速率/转换系数、E=W*t及三个分别展开的E_i建立统一八小时输出。目标比较E_R、E_K、E_P以确定输出最多的对应工厂，保留人物到工厂映射。"
+    }
+  ]
+}

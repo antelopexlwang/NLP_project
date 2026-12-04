@@ -30,3 +30,7 @@ student_training_v2/ssh_known_hosts
 
 # Temporary test workspaces.
 .base-kl-test-*/
+.critique-test-*/
+.audit-test-*/
+.light-audit-test-*/
+.matched-primary-test-*/

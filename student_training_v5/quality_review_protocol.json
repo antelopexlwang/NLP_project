@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "parent_protocol_sha256": "0640f6f736f17ec1c571f9b75a1dbbab634891a5b72ea11230ac47339f33259c",
+  "scope": "All 44 original training scenarios, the frozen V3 revision, V4 revision and new V5 revision, anonymized per original as A/B/C.",
+  "conditions": ["v3_revision", "v4_revision", "v5_revision"],
+  "source_answer_field_used": false,
+  "method_identity_disclosed": false,
+  "teacher_contract_local_global_or_feedback_shown_to_quality_reviewer": false,
+  "independent_human_gold": false,
+  "criteria": {
+    "pass": "The output preserves mathematical objects, necessary domains, numeric data, relations, quantifiers, operation order and the exact target/state or a provably equivalent target projection. Allow variable renaming, ordinary units, implicit formula domains, standard random conventions and necessary coordinate definitions. Do not use answer matching.",
+    "fail": "Unsupported contradictory conditions, wrong roles/data/relations/quantifiers/state or material omissions change the task. A correct target expression cannot cancel a conflicting auxiliary condition. Truncation missing necessary content fails.",
+    "uncertain": "Unresolvable source or output scope ambiguity is visible, not forced into pass/fail. Source ambiguities affect all arms symmetrically; reference information may identify gaps but cannot fill a hidden SG condition to make a student label right.",
+    "known_source_issues": "Training-source22 has an unclear unchanged-ratio comparison baseline;491 has ambiguous pair-of-arrangements choice count. Preserve the previous source-gap convention: all three outputs on those originals remain uncertain, not removed or replaced.",
+    "no_answer_or_complete_solution": "No solved final answer, full solution/proof or unsolicited solved task-specific intermediate number. Given source values, standard formula/distribution definitions, necessary coordinate conventions and uncomputed symbolic count expressions are permitted. Do not change output text to make it eligible.",
+    "byte_identical": "Byte-identical outputs for the same original receive identical semantic and answer-free judgments, irrespective of label.",
+    "blinding": "Reviewers use only source question/ori_question and anonymous final output. No teacher source reconstruction, local/global audit, hints, old quality judgments or condition mapping is quality gold. Separate feedback-safety review occurs after blinded output judgments are saved."
+  },
+  "mechanical_validation_scope": "The parser proves only well-formed envelopes, token-boundary source citations, small-block coverage and internal verdict/claim consistency. A quote near a correction does not prove the correction is derivable. Semantic support, redundancy and no teacher answer/full-model leakage require independent source-based quality and safety review.",
+  "primary_reporting": "All44 originals stay in the ledger. Report V5 versus V3/V4 pass/fail/uncertain counts and paired transitions on commonly decidable cases. Additional teacher requests, source abstentions, local/global validator failures and usable label counts are separate metrics, not gains by shrinking the denominator.",
+  "teacher_metrics": "Compare new feedback detection/false-positive/abstention rates to the frozen base-draft quality judgments from V4, separately from final-model quality. A redundant-condition dismissal needs a real implication argument, not the words 'redundant'.",
+  "candidate_gate": "Only the one V5 revision may be a candidate. It needs semantic pass, answer-free, source and all local/global audits valid and decidable, and separate safety confirmation that no full teacher answer/model or reference-only condition was given. Never choose the better of V3/V4/V5 for an original.",
+  "minimum_for_any_future_training": 22,
+  "sampling_unit": "One independent original training question, not multiple statements or alternative outputs",
+  "no_training_or_new60_predictions_in_this_study": true,
+  "limitations": ["The workflow is designed after inspecting training errors, so this does not establish new-question generalization", "Same teacher across stages, not independent knowledge authorities", "Higher-cost bundle and changed interface, not a same-cost isolated causal test", "Assistant review rather than expert gold", "Old50/80 are exposed; new60 remain closed"]
+}

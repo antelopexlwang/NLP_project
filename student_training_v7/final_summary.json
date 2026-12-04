@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "experiment": "V7 inference-only scenario grounding pilot",
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "primary_comparison": "grounded_minus_summary",
+  "scope": {"originals": 21, "final_outputs": 63, "model_calls": 105, "optimizer_steps": 0, "paid_api_calls": 0, "source_answers_used": false, "independent_human_gold": false},
+  "source_status_counts": {"consistent": 12, "ambiguous": 6, "mismatch": 3},
+  "source_strata": {
+    "SG reserve": {"originals": 11, "decidable": 4, "source_uncertain": 7},
+    "Native story": {"originals": 10, "decidable": 8, "source_uncertain": 2}
+  },
+  "provenance": {
+    "protocol_sha256": "ac42ac2f8f1da51ecb12c4c246992679d6a97ab872deccc6e40ad755295e79cb",
+    "source_review_sha256": "e07f1e780f3e19e6b6e44e187c7ffda5450a30b1f425f16602f0fa0f028189ac",
+    "raw_sha256": "c8544ecd62d21a64dc375ae447ecc220729d9ee8505e1c4c385bee7cdcbd8eb9",
+    "anonymous_outputs_sha256": "d3bbdba3848b60df76540ca58d3de3b63e2db9cd158a2109b3a796a9b53ac85e",
+    "initial_summary_file": "summary.json",
+    "initial_summary_sha256": "c19c7a3c5b07b3cb8ab9116be785c3245fb2a4978a921b52793199a0c3f4f343",
+    "lead_adjudication_sha256": "5c3a0df801ef6ca0cdd937faf2ff4b20ed54d50ffe39d4eef0941302204f8c8d",
+    "initial_reviews_preserved": true,
+    "adjudication_applied": ["Q17 B: fail to pass", "Q17 C: fail to pass"]
+  },
+  "conditions": {
+    "direct": {"pass": 9, "fail": 3, "uncertain": 9, "calls": 21, "prompt_tokens": 6895, "completion_tokens": 5690, "total_tokens": 12585, "inference_seconds": 202.156, "valid_final_json": 21, "final_truncations": 0, "note_truncations": 0, "unsolicited_computation": 1},
+    "summary": {"pass": 11, "fail": 1, "uncertain": 9, "calls": 42, "prompt_tokens": 18877, "completion_tokens": 10278, "total_tokens": 29155, "inference_seconds": 364.097, "valid_final_json": 21, "final_truncations": 0, "note_truncations": 2, "unsolicited_computation": 2},
+    "grounded": {"pass": 11, "fail": 1, "uncertain": 9, "calls": 42, "prompt_tokens": 17747, "completion_tokens": 8128, "total_tokens": 25875, "inference_seconds": 288.015, "valid_final_json": 21, "final_truncations": 0, "note_truncations": 0, "unsolicited_computation": 1}
+  },
+  "stratified_pass_counts": {
+    "SG reserve": {"direct": 3, "summary": 4, "grounded": 4},
+    "Native story": {"direct": 6, "summary": 7, "grounded": 7}
+  },
+  "failed_items": {"direct": ["Q08", "Q15", "Q18"], "summary": ["Q15"], "grounded": ["Q15"]},
+  "grounded_note_span_coverage_not_semantic": {"complete_once": 20, "covered": 105, "total": 105},
+  "paired_comparisons": {
+    "grounded_minus_summary": {"matched_decidable": 12, "uncertain_pairs": 9, "both_pass": 11, "both_fail": 1, "repaired": [], "regressed": [], "net_pass_change": 0, "exact_mcnemar_p": 1.0},
+    "grounded_minus_direct": {"matched_decidable": 12, "uncertain_pairs": 9, "both_pass": 9, "both_fail": 1, "repaired": ["Q08", "Q18"], "regressed": [], "net_pass_change": 2, "exact_mcnemar_p": 0.5},
+    "summary_minus_direct": {"matched_decidable": 12, "uncertain_pairs": 9, "both_pass": 9, "both_fail": 1, "repaired": ["Q08", "Q18"], "regressed": [], "net_pass_change": 2, "exact_mcnemar_p": 0.5}
+  },
+  "scoring_sensitivity": {
+    "dice_joint_distribution_allowed_as_implicit_Q15_B": {"direct_pass": 10, "summary_pass": 11, "grounded_pass": 11, "grounded_vs_direct_regressions": ["Q15"], "grounded_vs_summary_net": 0, "grounded_vs_summary_exact_mcnemar_p": 1.0},
+    "rounded_angle_read_as_exact_constraint_Q18_B": {"direct_pass": 9, "summary_pass": 10, "grounded_pass": 11, "grounded_vs_direct_regressions": [], "grounded_vs_summary_net": 1, "grounded_vs_summary_exact_mcnemar_p": 1.0},
+    "both_alternate_readings": {"direct_pass": 10, "summary_pass": 10, "grounded_pass": 11, "grounded_vs_direct_regressions": ["Q15"], "grounded_vs_summary_net": 1, "grounded_vs_summary_exact_mcnemar_p": 1.0}
+  },
+  "mechanism_cases": {
+    "Q08": "Both two-stage methods repair direct modeling's multiplication by a price in USD per foreign unit. The correct direction is dividing the allocated USD by that price.",
+    "Q15": "Grounded notes cover all five spans and explicitly allow all five dice to match. Its final formulation then requires distinct values and wrongly rules out a valid re-roll case. Source coverage did not ensure preservation through final formulation.",
+    "Q17": "All three formulations preserve the same target projection; fixed rain and snow multiplications commute, so the unnecessary no-overlap wording does not change the set of final values.",
+    "Q18": "Both two-stage methods replace the direct output's 0-to-6 degree wording with the seven bead rotations and reflections. The summary output's rounded angle is treated as descriptive under its explicit dihedral action; the strict reading is reported separately."
+  },
+  "interpretation": "The two-stage methods produced two actual repairs versus direct generation under the main rubric on this small pilot. The matched two-stage comparison is tied, so no extra semantic benefit is established for per-span binding over free-form notes. Equal call and token caps do not imply identical realized token costs. Format and span coverage are separate from semantic accuracy.",
+  "limitations": ["Only 12 source-consistent originals from a purpose-specific, mixed-source 21-original sample", "Exploratory paired comparisons against direct use unequal numbers of inference calls", "One frozen base model and greedy generation", "Assistant source review and masked semantic review are not independent human gold", "Public original pretraining exposure is unknown", "These 21 originals are now exposed and are not a fresh test for a follow-up method"]
+}

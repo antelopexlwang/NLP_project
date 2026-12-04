@@ -1,0 +1,664 @@
+{
+  "mapping": [
+    {
+      "source_id": 12,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 12,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 12,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 22,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 22,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 22,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 24,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 24,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 24,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 34,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 34,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 34,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 41,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 41,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 41,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 44,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 44,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 44,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 50,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 50,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 50,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 55,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 55,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 55,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 62,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 62,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 62,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 64,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 64,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 64,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 67,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 67,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 67,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 84,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 84,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 84,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 85,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 85,
+      "model_label": "B",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 85,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 88,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 88,
+      "model_label": "B",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 88,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 93,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 93,
+      "model_label": "B",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 93,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 103,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 103,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 103,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 123,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 123,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 123,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 130,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 130,
+      "model_label": "B",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 130,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 136,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 136,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 136,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 140,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 140,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 140,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 151,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 151,
+      "model_label": "B",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 151,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 152,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 152,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 152,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 158,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 158,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 158,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 162,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 162,
+      "model_label": "B",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 162,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 165,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 165,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 165,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 183,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 183,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 183,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 197,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 197,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 197,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 202,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 202,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 202,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 213,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 213,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 213,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 214,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 214,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 214,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 215,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 215,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 215,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 216,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 216,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 216,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 217,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 217,
+      "model_label": "B",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 217,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 231,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 231,
+      "model_label": "B",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 231,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 241,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 241,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 241,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 249,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 249,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 249,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 251,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 251,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 251,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 332,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 332,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 332,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 346,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 346,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 346,
+      "model_label": "C",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 361,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 361,
+      "model_label": "B",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 361,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 371,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 371,
+      "model_label": "B",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 371,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 380,
+      "model_label": "A",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 380,
+      "model_label": "B",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 380,
+      "model_label": "C",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 491,
+      "model_label": "A",
+      "condition": "v3_revision"
+    },
+    {
+      "source_id": 491,
+      "model_label": "B",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 491,
+      "model_label": "C",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 495,
+      "model_label": "A",
+      "condition": "base_draft"
+    },
+    {
+      "source_id": 495,
+      "model_label": "B",
+      "condition": "v4_revision"
+    },
+    {
+      "source_id": 495,
+      "model_label": "C",
+      "condition": "v3_revision"
+    }
+  ]
+}

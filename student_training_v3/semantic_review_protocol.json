@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "scope": "All 60 predeclared source-qualified AIME 2024/2025 SG originals and all three fixed conditions.",
+  "conditions": ["base", "matched_teacher", "critique_sft"],
+  "primary_comparison": "critique_sft minus matched_teacher on the same accepted training originals, sample count and three-epoch budget",
+  "secondary_comparisons": ["critique_sft minus base", "matched_teacher minus base"],
+  "source_answer_field_used": false,
+  "condition_identity_disclosed_to_reviewers": false,
+  "independent_human_gold": false,
+  "criteria": {
+    "pass": "The modeled objects, necessary domains, numeric data, relations, quantifiers, operation order and requested target preserve the mathematical problem or a provably equivalent target projection. Permit variable renaming, implicit formula domains and unreachable discrete endpoints, as in the old review.",
+    "fail": "Unsupported restrictions, conflicting auxiliary conditions, incorrect relations/data/quantifiers or material omissions change the task. Correct-looking target text cannot cancel contradictory constraints. Incomplete truncation missing necessary modeling content fails.",
+    "uncertain": "If equivalence cannot be established, retain uncertainty rather than force a pass/fail. Any source-quality reject or uncertain pair is uniformly uncertain under every condition, even if one model guesses the missing original relation.",
+    "format": "Four nonempty JSON string arrays are a separate technical metric, not mathematical correctness.",
+    "computed_values": "Unsolicited solved intermediate or final values are separate warnings. A correct computed number alone is not semantic failure; a wrong equation or target still fails. Standard formula or distribution definitions and ordinary unit conventions are not task-specific solving.",
+    "source_conventions": "No positive/real-only restriction from a physical name alone. Use the same predeclared ordinary random conventions; never fill missing numerical data or an undefined function from the original answer.",
+    "no_answer_matching": "Do not read the source answer field or infer formulation correctness from final-answer matching."
+  },
+  "sampling_unit": "Independent source-qualified original question; SG variants are not new samples",
+  "statistics": "All 60 remain in the ledger. Display pass/fail/uncertain counts and uncertainty bounds. Paired tests use only pairs where both statuses are known. Report exact paired transitions and bootstrap intervals; multiple-comparison significance statements are adjusted and exploratory.",
+  "limitations": ["Only 26 source pairs passed initial input-quality review, so evidence is exploratory", "Cross-benchmark generalization from MATH-500 training to AIME, not a directly comparable percentage to old50/80", "Public pretraining exposure unknown", "Single seed42", "Assistant semantic review, not independent expert gold", "Training quality filtering is matched between control and intervention"],
+  "no_test_based_training_or_checkpoint_selection": true,
+  "checkpoint_policy": "One fixed final adapter per condition; reuse original SFT if accepted count=44; no best-seed selection",
+  "no_recovery_based_cherry_picking": true
+}

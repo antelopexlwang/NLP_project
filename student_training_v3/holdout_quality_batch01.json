@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "protocol_sha256": "868b6aa52eaa262418b3b26c734c5e7260b980839d4a53909b46688f6e8c4036",
+  "batch": 1,
+  "student_outputs_used": false,
+  "final_answers_used": false,
+  "samples": [
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#60",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 60,
+      "id": 60,
+      "decision": "accept",
+      "reason": "步行改为货车行驶、咖啡停留改为装卸及休息，仅改变名义场景；9公里、总时长4小时与2小时24分、速度增加2及最后增加1/2均保留，且明确两种已知情形使用相同停留时间。行驶平均速度足以表示相同的路程/行驶时间关系，目标仍是第三种速度下含同一停留时间的分钟数。未由物理名称追加变量域限制。",
+      "required": [
+        "设基准行驶速度为s、固定停留时间为t分钟：9/s+t/60=4。",
+        "9/(s+2)+t/60=2+24/60。",
+        "第三种情形速度为s+1/2，仍加同一t分钟。"
+      ],
+      "target": "第三种情形含停留的总分钟数。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#61",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 61,
+      "id": 61,
+      "decision": "accept",
+      "reason": "三个地标对应A、B、C，圆形路径明确承载三点；5、9、10均为直线距离，摄像机所在D是B、C处切线的交点。由A朝D走与圆的第二次相交明确给出P，所求A到P的距离及既约分数分子分母之和与原题一致。没有依赖未提供的图。",
+      "required": [
+        "A、B、C在同一圆上，AB=5、BC=9、AC=10。",
+        "B、C处两条切线相交于D；AD与圆的另一个交点为P。",
+        "AP=m/n，m、n为互质正整数。"
+      ],
+      "target": "AP既约分数的m+n。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#62",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 62,
+      "id": 62,
+      "decision": "reject",
+      "reason": "原题逐顶点明确写independently，SG只写各标志红蓝各有50%概率，由中央系统随机设置，未说明八个颜色相互独立。相同边缘概率允许相关着色，不能确定原题的联合样本空间及旋转事件概率。这是概率条件缺失，不按题目难度判断。后续所有实验条件对此题均统一记uncertain，仍保留冻结题目，不删换题、不改提示或参数。",
+      "required": [
+        "正八边形八个顶点各以1/2概率为红或蓝，八次着色相互独立。",
+        "存在将顶点位置映到原顶点位置的旋转，使每个原蓝顶点落在原红顶点位置。",
+        "该事件概率为既约正分数m/n。"
+      ],
+      "target": "旋转事件概率的m+n。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#63",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 63,
+      "id": 63,
+      "decision": "reject",
+      "reason": "SG声称正弦每整圈完成两周期、余弦每整圈完成三周期；原式sin(2πx)对x每单位只有一周期，cos(3πy)对y每单位为一又二分之一周期。SG也未给出准确的两个变量联立等式，将图像交点数量改写为自由行走过程中出现的时刻数量，未固定行走轨迹或定义所有坐标解。因此函数频率和目标对象均未保持。后续所有实验条件对此题均统一记uncertain，仍保留冻结题目，不删换题、不改提示或参数。",
+      "required": [
+        "f(u)=||u|-1/2|，g(u)=||u|-1/4|。",
+        "在实平面计数同时满足y=4g(f(sin(2πx)))与x=4g(f(cos(3πy)))的点。"
+      ],
+      "target": "两给定图像的交点个数，而非任意行走的相遇时刻数。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#64",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 64,
+      "id": 64,
+      "decision": "reject",
+      "reason": "SG保留n^4+1、最小素数和平方整除的叙述，但some number of rod rotations与smallest number of rod rotations均未限定为正整数。杆转动次数可以描述非整数圈，不能由机械场景自行补出原题两次明确的positive integer域；full rotations修饰的是雕塑的n^4+1整圈，不足以限定杆的n。因此存在性量词与最小化的取值域缺失。后续所有实验条件对此题均统一记uncertain，仍保留冻结题目，不删换题、不改提示或参数。",
+      "required": [
+        "p是使存在正整数n满足p²整除n^4+1的最小素数。",
+        "m是在正整数域中满足p²整除m^4+1的最小者。"
+      ],
+      "target": "固定该p后的最小正整数m。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#65",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 65,
+      "id": 65,
+      "decision": "uncertain",
+      "reason": "四点、内部等距点、三个对边数值及根式规范均保留；但只有第一组明确称distance，第二组称path、第三组称trails。在山地场景下路径或山径长度未必是四面体两端点间的欧氏直线距离，SG也未说明这些路径是直线。若只是把边的距离口语化重命名则可对应，若指实地路线则缺失四条边长；仅据允许读取的文本不能确认，故不擅自补条件。后续所有实验条件对此题均统一记uncertain，仍保留冻结题目，不删换题、不改提示或参数。",
+      "required": [
+        "四面体的欧氏边长AB=CD=√41、AC=BD=√80、BC=AD=√89。",
+        "I在四面体内部，至四个面的距离相等。",
+        "共同距离=m√n/p，m、n、p为正整数，gcd(m,p)=1且n无平方素因子。"
+      ],
+      "target": "共同面距规范表示中的m+n+p。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#66",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 66,
+      "id": 66,
+      "decision": "reject",
+      "reason": "原题集合仅含rectangular boxes，SG没有给出长方体或矩形盒条件，反而说regardless of its exact shape，允许任意形状容器。面积54与体积23并不能替代长方体的形状限制，故被球包含的对象集合与半径的优化问题均已改变。外表面积与内部容量的叙述也未说明几何壳厚，但无需据此额外推断即可确认形状条件缺失。后续所有实验条件对此题均统一记uncertain，仍保留冻结题目，不删换题、不改提示或参数。",
+      "required": [
+        "对象仅为边长a,b,c>0的长方体，2(ab+bc+ca)=54、abc=23。",
+        "r是可分别包含集合内每一个长方体的球的最小通用半径。",
+        "r²=p/q，p、q为互质正整数。"
+      ],
+      "target": "最小通用球半径平方的p+q。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#67",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 67,
+      "id": 67,
+      "decision": "accept",
+      "reason": "校准常数对应x、功率对应y；两者大于1，第一系统以x为底对y^x取对数，第二系统以y为底对x^(4y)取对数，两个读数均为10。第二系统明确是同一常数与功率的反向关系，目标仍为其乘积。没有由设备名称追加整数或其他取值限制。",
+      "required": [
+        "x、y为大于1的实数。",
+        "log_x(y^x)=10且log_y(x^(4y))=10。"
+      ],
+      "target": "xy。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#68",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 68,
+      "id": 68,
+      "decision": "accept",
+      "reason": "令牌改为离散的待铺分区，先手Alex、后手Jamie对应原两玩家；每班完成1或4区、完成最后一区者达成目标，保留轮流进行的工作班次游戏结构。计数范围1至2024及后手无论先手怎样选择均能保证最后完成的策略量词与原题一致。分区内相同瓷砖数只是名义单位，不改变每次1或4个离散对象的操作。",
+      "required": [
+        "初始工作量n为1≤n≤2024的整数；Alex先行动，双方轮流行动。",
+        "每次合法地从剩余工作量中完成1或4区，完成最后一区者获胜。",
+        "计数存在Jamie策略、对任意Alex行动均保证Jamie获胜的n。"
+      ],
+      "target": "满足后手必胜策略条件的初始工作量个数。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#69",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 69,
+      "id": 69,
+      "decision": "accept",
+      "reason": "10个数重命名为10个部件，Jen选择4个不同对象，随机队伍从同一批选择4个对象；至少重合2个获得普通认可、4个全重合获得特别认可，事件及以普通认可为条件的条件概率保持。与原题相同的随机选取4对象表述保留，未引入替代抽样或不同权重。",
+      "required": [
+        "在10个不同对象中，Jen固定选4个，随机选择同一全集中的4元子集。",
+        "普通事件为交集大小至少2，特别事件为交集大小4。",
+        "特别事件给定普通事件发生的条件概率=m/n，分数既约。"
+      ],
+      "target": "条件概率既约分数的m+n。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#70",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 70,
+      "id": 70,
+      "decision": "uncertain",
+      "reason": "按前后左右的自然顶点对应，可以把SG共线的四角映为D,E,C,F、共圆的四角映为A,D,H,G，目标也可对应CE；但107×16和184×17仅作为平台总长宽出现，没有把它们明确分配给这些角所连接的边。原题特定要求AB=107、BC=16、EF=184、FG=17，尤其第一平台共线边DC与第二平台共线边EF所对应的尺寸不能仅从两组总长宽无歧义恢复。没有附图或坐标澄清，故不能确认边长-顶点对应及等价性，而非计算目标后猜测。后续所有实验条件对此题均统一记uncertain，仍保留冻结题目，不删换题、不改提示或参数。",
+      "required": [
+        "ABCD、EFGH均为按顶点顺序命名的矩形，D,E,C,F共线且A,D,H,G共圆。",
+        "AB=107、BC=16、EF=184、FG=17，边长与指定边的对应必须明确。"
+      ],
+      "target": "CE的长度。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#71",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 71,
+      "id": 71,
+      "decision": "accept",
+      "reason": "8×8格、左下至右上、16条单位边和恰四次改变方向都明确保留。SG只允许向东或向北不是错误附加限制：原题两角水平与垂直位移各8，而总路长16，已强制所有步均不回退，故等价于恰8步东、8步北。示例图不承担额外条件，无须依赖未提供的示例。",
+      "required": [
+        "路径由8步向东和8步向北组成，沿8×8网格从左下角到右上角。",
+        "相邻两步方向不同的次数恰为4。"
+      ],
+      "target": "满足条件的不同路径个数。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#72",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 72,
+      "id": 72,
+      "decision": "accept",
+      "reason": "SG以控制量Z的方向和大小描述二维缩放旋转，固定大小4，并对基向量(75,117)按Z作用、对基向量(96,144)按1/Z作用再相加。将东、北分别对应复平面的实、虚轴即可保留复数表达式和实部最大化目标；并没有把Z限定为实数，也不因力、能量或控制量的物理称呼另加非负限制。",
+      "required": [
+        "Z表示可取任意方向的复数控制量，|Z|=4。",
+        "总向量的复数表示为(75+117i)Z+(96+144i)/Z，东向对应实轴。"
+      ],
+      "target": "总向量实部（东向分量）的最大值。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#73",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 73,
+      "id": 73,
+      "decision": "reject",
+      "reason": "直径68及2分别对应原半径34及1，数量8及2024和内切圆目标本身保持；但是SG只给相邻圆相切和两个圆分别切两条道路，没有给圆链与第三边的接触关系、直线链排列或端点摆放条件。same layout/placement method remains unchanged没有定义具体布局，不能使三角形内切圆半径成为自足目标。允许读取的ori_question也只含相同的简略切触叙述，没有asy代码或图形条件；不擅自补成所有圆切第三边。因此这里是源题/SG必要几何条件未提供，不是依据答案筛题。后续所有实验条件对此题均统一记uncertain，仍保留冻结题目，不删换题、不改提示或参数。",
+      "required": [
+        "同一三角形中存在8个半径34的圆及2024个半径1的圆，两组采用明确的相同几何摆放约束。",
+        "相邻圆相切，链中两圆分别切AB和BC；现有文本没有规定第三边与圆链的关系，不能自行补齐。",
+        "目标是该三角形内切圆半径的既约表示m/n。"
+      ],
+      "target": "三角形内切圆半径既约分数的m+n。"
+    },
+    {
+      "sample_key": "ContextMATH/AIME-2024/SG#74",
+      "source_dataset": "ContextMATH/AIME-2024/SG",
+      "source_id": 74,
+      "id": 74,
+      "decision": "reject",
+      "reason": "双曲线方程、四点围绕原点的菱形及对应东西两点的对角线名义上可以对应原题。关键目标量词未保留：原题明确要求同一个实数对for all such rhombi均严格小于BD²，而SG只说Among all possible configurations后求小于该对角线平方的最大实数，没有说明不等式必须对每个配置同时成立。它可能被读为在各配置中最大化，或针对某个配置取小于该值的最大实数，均不是原题明确定义的共同严格下界。后续所有实验条件对此题均统一记uncertain，仍保留冻结题目，不删换题、不改提示或参数。",
+      "required": [
+        "A、B、C、D在x²/20-y²/24=1上，ABCD为菱形且两对角线交于原点。",
+        "所求实数L须对所有满足条件的菱形同时满足L<BD²。",
+        "在满足上述全称不等式的实数L中取最大者。"
+      ],
+      "target": "所有合格菱形BD²的最大共同严格下界。"
+    }
+  ]
+}

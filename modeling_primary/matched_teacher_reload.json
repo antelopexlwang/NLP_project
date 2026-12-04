@@ -1,0 +1,8 @@
+{
+  "condition": "matched_teacher",
+  "passed": true,
+  "adapter_tensors_verified": 504,
+  "training_result_sha256": "9683d7b59ada7af3e39b35ffa4e182e091026c2e3d85f019ce35e816b4d51037",
+  "model_outputs_generated": false,
+  "optimizer_steps": 0
+}

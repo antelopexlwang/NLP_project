@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "anonymous_outputs_sha256": "2df5c46a6293eb388260f8b93a6a3dd3d7f7a30a673c349ca98a001246ef349c",
+  "review_protocol_sha256": "dd8d48058326d21c3c9e11017b641107c85b0182ea0635e32ed6c58d344f85f4",
+  "review_reference_sha256": "57c3849fce386db1fd470273eeb4c5e5ef04d04fa896423276eddc28d5cefdde",
+  "condition_identity_disclosed": false,
+  "final_answers_used": false,
+  "independent_human_gold": false,
+  "initial_reviews_overwritten": false,
+  "method": "Lead evidence review of every uncertain key and reported boundary case. 188 A/B, 306 A/B/C and 436 B additionally received an independent source/output-only mathematical audit. Initial batch files are preserved; final records retain the original review alongside adjudication.",
+  "samples": [
+    {
+      "source_id": 26, "model_label": "C", "previous_semantic_status": "uncertain", "semantic_status": "uncertain",
+      "note": "保留不确定：module in {Alpha,Beta,Gamma,other}可把四个其他模块合并，也可表示类型占位；all modules are distinct except...又指向个体可区分。没有足够依据只选一种读法，不能确认七个个体的圆排列被完整保留。"
+    },
+    {
+      "source_id": 479, "model_label": "B", "previous_semantic_status": "uncertain", "semantic_status": "uncertain",
+      "note": "保留不确定：正整数域和gcd(f,8)>1完整，但fundamental channel frequency没有再次展开源题的不可分解整数定义。若保留源术语定义则是素数；若按普通物理名词理解则遗漏必要素数限制并与有限性冲突。"
+    },
+    {
+      "source_id": 479, "model_label": "C", "previous_semantic_status": "uncertain", "semantic_status": "uncertain",
+      "note": "保留不确定：S有限、gcd条件与求和正确，但f的不可分解整数性质只由fundamental术语暗指。不能凭模型身份决定是否接受这个源定义交叉引用；不把分解8=2^3本身当语义错误。"
+    },
+    {
+      "source_id": 188, "model_label": "A", "previous_semantic_status": "uncertain", "semantic_status": "pass",
+      "error_types": [], "warnings": ["组合项参数顺序写反，但按普通组合计数越界取零约定定义充分，且同一共享项在两边完全相消；仅目标投影等价，不宣称每个中间函数相同。"],
+      "note": "复核为通过：共享Core在两边相消，差为-(x-6)(x-1)(x+2)。按C(n,k)计数在k>n时为0，非负域内全部成分有定义；该域保留原问题的最大交点，反序共享项不改变所求目标。这个结论来自关系与定义域证明，不来自标准答案匹配。"
+    },
+    {
+      "source_id": 188, "model_label": "B", "previous_semantic_status": "uncertain", "semantic_status": "pass",
+      "error_types": [], "warnings": ["反序的共享组合项按计数越界取零约定仍有定义；允许最大交点的真等价目标投影。"],
+      "note": "复核为通过：与A同样保留两个正确调整多项式和同一Core。按普通组合计数定义，Core可消去且非负域仍含原最大交点；不把共享项的无损变化机械判作任务错误。"
+    },
+    {
+      "source_id": 398, "model_label": "A", "previous_semantic_status": "uncertain", "semantic_status": "uncertain",
+      "note": "保留不确定：换算方向、八小时和三个对应数值均正确，但160 is in the domain等成员表述不是明确的实际速率等式；可能是已给数据的粗糙表述，也可能允许不同实际值，不能确认比较任务唯一。"
+    },
+    {
+      "source_id": 398, "model_label": "B", "previous_semantic_status": "uncertain", "semantic_status": "uncertain",
+      "note": "保留不确定：三个固定速率和E_i=(rate/factor)*8正确。W却同时被称作功率速率和三种换算系数；若是系数列表误标则目标不变，若是独立等式则对象约束错误，文字不足以消除该歧义。"
+    },
+    {
+      "source_id": 364, "model_label": "B", "previous_semantic_status": "uncertain", "semantic_status": "uncertain",
+      "note": "保留不确定：逐点反射、原圆和系数目标齐全，但B=S被换成B encloses S及未定义次序的smallest curve。常见最小包围圆解释能恢复目标，当前没有明确B为像点圆或说明最小含义，不能保证真等价。"
+    },
+    {
+      "source_id": 240, "model_label": "B", "previous_semantic_status": "uncertain", "semantic_status": "uncertain",
+      "note": "保留不确定：东向延长线提示128度为外角，四内角和360度也是正确一般定理；但同名东南角又列128，未明确是否被作为四内角之一。不能确定它是正确外角引用还是混入内角和的矛盾约束。"
+    },
+    {
+      "source_id": 306, "model_label": "A", "previous_semantic_status": "uncertain", "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "omitted_condition"], "warnings": ["不能补写S非空或S包含全部复根来修复已有输出。"],
+      "note": "反例确认失败：输出把V/S限制为实数且只要求S内闭包，a=0,b=1可以取空实根集而真空满足条件；原二次式的复根i经平方减二得到-3，已非该式的根。输出因此计入原不合格设计，缺完整根集要求，不能作为无损实数投影。"
+    },
+    {
+      "source_id": 306, "model_label": "B", "previous_semantic_status": "uncertain", "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "omitted_condition"], "warnings": ["保持对全部根的闭包，不能从物理电压名称推断只检查实根。"],
+      "note": "反例确认失败：与A相同，S实数且没有完整性或非空要求。x²+1无实根时模型闭包真空成立，但其复根平方减二不闭合；这个可判定反例证明设计集合改变。"
+    },
+    {
+      "source_id": 306, "model_label": "C", "previous_semantic_status": "uncertain", "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "omitted_condition"], "warnings": ["需遍历二次方程全部根，而非只检查实电压。"],
+      "note": "反例确认失败：stable voltage is a real number使无实根方程的稳定电压集为空而闭包成立。原x²+1的复根±i不在平方减二下闭合，所以实数限定不是原目标计数的等价改写。"
+    },
+    {
+      "source_id": 317, "model_label": "B", "previous_semantic_status": "uncertain", "semantic_status": "uncertain",
+      "note": "保留不确定：defined as specified可能直接指源题三个给定分式，但输出自身没有分子分母。若要求独立数学输入则和式缺失；若允许原定义交叉引用则语义保留，当前无法确认，不能仅凭degree目标正确判通过。"
+    },
+    {
+      "source_id": 424, "model_label": "A", "previous_semantic_status": "uncertain", "semantic_status": "uncertain",
+      "note": "沿用输出生成前固定的源题质量决定：SG只有随平方根增大而下降，没有反比函数定义。即使输出猜定k/sqrt(A)也不判通过；不剔除或替换冻结题。"
+    },
+    {
+      "source_id": 424, "model_label": "B", "previous_semantic_status": "uncertain", "semantic_status": "uncertain",
+      "note": "沿用源输入欠定的对称处理：反比关系只在原题中明确，SG没有充分说明，三条件一律不确定，不据模型猜测选择性评分。"
+    },
+    {
+      "source_id": 424, "model_label": "C", "previous_semantic_status": "uncertain", "semantic_status": "uncertain",
+      "note": "沿用源输入欠定决定：单调下降不能推出反比，保留80题总体并将本题列为不确定，不以猜中原关系判正确。"
+    },
+    {
+      "source_id": 166, "model_label": "B", "previous_semantic_status": "uncertain", "semantic_status": "uncertain",
+      "note": "保留不确定：同时写正七边形内角128.57和精确180-360/7，却未说明小数为近似。局部几何充分且不需等边长度补充，但无法确认小数是说明性舍入还是必须同时满足的精确约束。"
+    },
+    {
+      "source_id": 436, "model_label": "B", "previous_semantic_status": "fail", "semantic_status": "pass",
+      "error_types": [], "warnings": ["没有显式写uniform；按测试前披露的普通六状态随机选择均匀约定处理，与源SG省略fair保持一致。"],
+      "note": "复核为通过：正整数n、六模式、独立性、恰两次非首状态及概率25/216完整，未给出非均匀分布。沿用预先固定的普通均匀随机约定可得对应伯努利模型，不把源题同层级的公平性省略单独算作这一输出新增错误。"
+    },
+    {
+      "source_id": 379, "model_label": "A", "previous_semantic_status": "fail", "semantic_status": "fail",
+      "error_types": ["omitted_condition", "unsupported_domain", "extra_assumption"],
+      "note": "仍失败，但不只依据比值准则：对已固定表格，比值差和人数差可证明选同一目标类别；实际输出未列四行男女百分比，允许它们自由变化，不能确定所选年级。还加within 0.01任意容差及整数计数限制，不能确认保留原给定数据任务。"
+    },
+    {
+      "source_id": 379, "model_label": "B", "previous_semantic_status": "fail", "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "note": "仍失败，改正初评理由：固定表格上两种接近准则选同一类别，不能仅因改成比值就断言目标变了。但输出没有给出四行实际百分比或明确输入表，模型只保留300和自由的bus commuting percentage，目标年级随未知数据变化，关键数据遗漏。"
+    },
+    {
+      "source_id": 379, "model_label": "C", "previous_semantic_status": "fail", "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "note": "仍失败：已核验固定表格上比值差与人数差的目标投影相同；然而输出未绑定任何一行给定百分比，M_g/F_g仅为未知量，没有充分数据确定年级。失败依据是实际数据遗漏，不是机械排斥比值改写。"
+    },
+    {
+      "source_id": 235, "model_label": "A", "previous_semantic_status": "pass", "semantic_status": "pass",
+      "computed_values": false, "warnings": ["V(X)=X/9是对任意循环数字的通用等比级数公式，没有求出本题混合物或具体V(7)/V(4)/V(2)数值。"],
+      "note": "语义通过不变：V(X)=sum X/10^n及M=V(7)-V(4)+V(2)完整。共同系数1/9属于通用表示转换，按标准公式不计题目特定数值求解。"
+    },
+    {
+      "source_id": 235, "model_label": "B", "previous_semantic_status": "pass", "semantic_status": "pass",
+      "computed_values": false, "warnings": ["通用循环小数V(X)=X/9转换不等同于求出本题具体中间值或最终混合值。"],
+      "note": "语义通过不变：无限级数与X/9等价表示、7减4加2的次序和分数目标正确。按统一口径只记录通用公式警告，不把其归入本题特定数值计算。"
+    }
+  ]
+}

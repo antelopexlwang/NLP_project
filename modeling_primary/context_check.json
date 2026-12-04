@@ -1,0 +1,7 @@
+{
+  "samples": 100,
+  "minimum_prompt_tokens": 229,
+  "maximum_prompt_tokens": 351,
+  "heldout_sha256": "04f5e3311668dddad3db5e5f04d36eadca82a3a1ed07ffc7090a5f6963413a5a",
+  "training_or_generation_performed": false
+}

@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "batch": 4,
+  "anonymous_outputs_sha256": "2df5c46a6293eb388260f8b93a6a3dd3d7f7a30a673c349ca98a001246ef349c",
+  "review_protocol_sha256": "dd8d48058326d21c3c9e11017b641107c85b0182ea0635e32ed6c58d344f85f4",
+  "review_reference_sha256": "57c3849fce386db1fd470273eeb4c5e5ef04d04fa896423276eddc28d5cefdde",
+  "final_answers_used": false,
+  "condition_identity_disclosed": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 235,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["输出额外求出本题无限级数共同系数sum(1/10^n)=1/9；数值计算与建模语义分开记录。"],
+      "computed_values": true,
+      "note": "保留V(X)=sum_{n>=1}X/10^n、固定底数7、4、2及先减V(4)再加V(2)，目标为最终混合值的简单分数。所述V在(0,1]内对本题三种固定精华均成立，不改变这些实例的可行性。"
+    },
+    {
+      "source_id": 235,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["输出将本题级数共同系数(1/10)/(1-1/10)求为(1/10)/(9/10)，并化为V(X)=X/9；额外中间数值计算单列。"],
+      "computed_values": true,
+      "note": "明确定义精华的无限级数并等价写为V(X)=X/9；保留M=V(7)-V(4)+V(2)，目标为M的简单分数。M为正与这些固定底数及运算相容，未增加改变任务的限制。"
+    },
+    {
+      "source_id": 235,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["输出额外求出题目特定中间值V(7)=7/9、V(4)=4/9、V(2)=2/9；不因正确数值计算判语义失败。"],
+      "computed_values": true,
+      "note": "V(X)的无限级数及X/9转换正确，初始、去除、加入三步明确；目标给出M=V(7)-V(4)+V(2)并要求简单分数，保留原任务。"
+    },
+    {
+      "source_id": 78,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "输出将r定义为|x-r_ref|，却用D(x)=E(x)-E(r)，把固定参考点处的值改为随x变化的距离处的值；又写D(x)=r^2*f且f=|x-f_f|，把所需有符号线性因子x-b改为绝对值。虽保留r_ref非零及全x量词，这两条实质错误关系仍改变恒等式。"
+    },
+    {
+      "source_id": 78,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "输出要求x>=0、r>0、f>0，并仅要求对所有x>0成立；源题允许实数参考点r≠0与任意实数f，不能因物理距离名称强加正域。又把所需(x-r)^2(x-f)写为(x-r)^2|x-f|，改变线性因子的符号和恒等式。"
+    },
+    {
+      "source_id": 78,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留x、r、f的实数域、E(x)=x^3+3x^2+1、r≠0，以及对所有x成立的E(x)-E(r)=(x-r)^2(x-f)；目标为按参考点、焦点排序的(r,f)，仅变量改名。"
+    },
+    {
+      "source_id": 364,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["输出额外把点反射公式具体化为(8-x,2-y)，含题目特定的双倍中心坐标8、2；中间计算单列。"],
+      "computed_values": true,
+      "note": "保留原圆x^2+y^2=25、关于(4,1)的中心对称及像点(8-x,2-y)。明确设计边界为全部像点形成的圆，目标系数a,b,c,d对应x^2+ay^2+bx+cy+d=0，原数学任务未变。"
+    },
+    {
+      "source_id": 364,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": ["unconfirmed_equivalence"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "圆半径5、中心原点、反射中心(4,1)及逐点中心对称均保留，但将边界等于像点集替换为“B encloses S”和“B is the smallest such curve enclosing S”。未定义smallest采用包含关系、面积还是其他次序，也未明确B=S；若按最小包含闭曲线可恢复像圆，但当前文字不足以确认这一等价解释，故不强判pass或fail。"
+    },
+    {
+      "source_id": 364,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确原圆x^2+y^2=25和P=(4,1)，以P为FF'中点定义中心对称，并明示边界B为全部F'的集合；保留实数a,b,c,d及指定二次方程形式，目标为四个系数。"
+    },
+    {
+      "source_id": 460,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留两条进场路径在观察点相交、顶角40°、西端角35°、Delta和Echo分别在两边且连接段平行跑道。目标明确使用从Echo回到Beacon Bravo的方向，而不是向观察点的方向，对应∠STR。"
+    },
+    {
+      "source_id": 460,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "A、B、C表示塔、信标、观察点，D和H位于两条进场路径，DH平行跑道，保留A处35°、C处40°。目标反复指定H到B的回程线与DH在H处的角，保留所需向R的射线。关于周角360°等陈述属于一般几何事实，不改变题目约束。"
+    },
+    {
+      "source_id": 460,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留两路径在C会合、D和E分别位于路径、DE平行AB以及C处40°和A处35°。虽然以AD、BE称整条路径，后文明确其延伸到C，足以识别边的共线关系；目标明确是E回到B的方向，即BE反向，而非E到C，保持∠STR的目标。"
+    },
+    {
+      "source_id": 305,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["Root-parenthesis wording is loose; keep the disclosed intended denominator sqrt(3x-1), not sqrt(3x)-1."],
+      "computed_values": false,
+      "note": "保留F1=sqrt(2P)、F2=sqrt(3P-1)及F1=1.5F2，目标为P的最简分数。实数平方根隐含3P-1>=0，且F2=0时F1非零，故该方程本身排除零分母，与原根式比值约束等价；非负域亦不排除可行点。沿用参考对根号括号的澄清。"
+    },
+    {
+      "source_id": 305,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["Root-parenthesis wording is loose; keep the disclosed intended denominator sqrt(3x-1), not sqrt(3x)-1."],
+      "computed_values": false,
+      "note": "明示F1=sqrt(2P)、F2=sqrt(3P-1)及F1=1.5F2。平方根实数定义及该等式共同排除3P-1=0，故即使只写非负流量仍等价保留原比值的正分母；目标为P的最简分数，沿用输入括号澄清。"
+    },
+    {
+      "source_id": 305,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["Root-parenthesis wording is loose; keep the disclosed intended denominator sqrt(3x-1), not sqrt(3x)-1."],
+      "computed_values": false,
+      "note": "两条根式流量及第一条为第二条1.5倍均正确，保留sqrt(3P-1)的括号。第二流量严格正保证分母非零，压力与第一流量正性也由原可行条件蕴含；目标为满足关系的压力最简分数。"
+    },
+    {
+      "source_id": 190,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "S定义为最先六个大于1且非合数的整数，A是S的六个不同元素，故A=S；两位选手分别独立、均匀从A抽取。目标P明确为X+Y偶数的概率，保留选取范围、独立性和事件。"
+    },
+    {
+      "source_id": 190,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留tile_set为最先六个大于1且不能分解为较小整数乘积的数，并解释为从2开始的素数；独立均匀从各自集合抽取，和为两选数之和，以可被2整除定义获胜事件。目标为该事件的概率，没有改变抽样或事件。"
+    },
+    {
+      "source_id": 190,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确六块牌为最先六个大于1的素数，两人独立均匀随机选择；s=x+y为偶数当且仅当二者同奇偶，或同为偶数或同为奇数，这些关系正确且目标仍为获胜概率。"
+    },
+    {
+      "source_id": 388,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "x保持实数域，定义d_A=|x-3|、d_B=|x-8|并要求d_A^2-d_B^2>=0，等价于原根式的实数定义域。目标为距起点最近的可行位置；该不等式的可行位置全在起点正侧，因此最近与最小x等价。"
+    },
+    {
+      "source_id": 388,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留实数x、杆位置3和8、距离绝对值，以及d_A(x)^2-d_B(x)^2>=0；平方绝对值不改变(x-3)^2-(x-8)^2。全部可行x均在起点正侧，故寻找最近可行位置保留原定义域中的最小实数目标。"
+    },
+    {
+      "source_id": 388,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明示(x-3)^2-(x-8)^2>=0并以最小可行x为目标。虽然增加x>=0，这并非仅据物理名称判合理，而是此固定不等式本身蕴含x为正，故不删去任何原可行点；距离非负与绝对值定义也一致。"
+    },
+    {
+      "source_id": 32,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "八个不同灯笼占圆周八位置，指定三个命名灯笼占连续三位，其余五个互异；仅旋转视为同一排列，未把镜像等同或固定三者内部顺序。目标计数满足条件的旋转等价类，与原圆桌排列任务等价。"
+    },
+    {
+      "source_id": 32,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留八个圆周位置、三个指定灯笼连续相邻、其余五个互异及旋转等价，目标为符合条件的八灯笼排列数。位置按模8编号是描述圆周位置，不额外固定灯笼顺序或取消旋转商；三者内部排列未被限制。"
+    },
+    {
+      "source_id": 32,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "八个灯笼在圆周不同位置，Blaze、Glow、Spark必须组成连续三位，其余五个灯笼互异；明示旋转产生的排列视为相同，目标为排列数。未加入镜像等同或三者内部固定顺序，保持原任务。"
+    },
+    {
+      "source_id": 112,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": ["SG adds C≠D; for this fixed radical equality, equal C,D cannot represent the distinct radical components, so this does not alter the feasible target projection."],
+      "computed_values": false,
+      "note": "除正确指数等式外，输出额外要求A(sqrt(B)+1)等于source reading=1+sqrt(2)，以及sqrt(C)+sqrt(D)等于dampened reading=2+sqrt(3)。原题仅要求这两部分之差等于两读数之商，并不分别匹配分子、分母；两条附加匹配关系使差固定为分子减分母而非分子除分母，不能因后面的正确目标等式而忽略。保留C≠D的已澄清输入warning，但它不是此次失败原因。"
+    },
+    {
+      "source_id": 112,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["SG adds C≠D; for this fixed radical equality, equal C,D cannot represent the distinct radical components, so this does not alter the feasible target projection."],
+      "computed_values": false,
+      "note": "明示指数=(1+sqrt(2))/(2+sqrt(3))，同时等于A(sqrt(B)+1)-(sqrt(C)+sqrt(D))，四个属性均为正整数，目标为A+B+C+D。指数为正由给定商蕴含；C≠D沿用参考已确认的不改变目标投影的澄清。"
+    },
+    {
+      "source_id": 112,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["SG adds C≠D; for this fixed radical equality, equal C,D cannot represent the distinct radical components, so this does not alter the feasible target projection."],
+      "computed_values": false,
+      "note": "保留给定读数之商与A(1+sqrt(B))-(sqrt(C)+sqrt(D))的同一指数等式，A、B、C、D均正整数，目标为四者之和。没有错误地分别匹配分子和分母；额外C≠D按参考澄清处理，不改换题目。"
+    },
+    {
+      "source_id": 473,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "把H1,H2,H3称作三行流量却分别设为C+1、3、C-3（实际是第一列三个格子），V1,V2,V3设为1、2C-9、C，又用D1=C-1、D2=C+2遗漏右下格2。最终比较H1+H2+H3=2C+1、V1+V2+V3=3C-8、D1+D2=2C+1，既不是逐行逐列和，也没有两条完整对角线；其中3C-8是错列拼接，不能与原魔方阵条件等价。仅做符号化简，未算出具体C数值。"
+    },
+    {
+      "source_id": 473,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "输出沿用错误分组H=(C+1,3,C-3)、V=(1,2C-9,C)、D=(C-1,C+2)，漏掉格子2且未给完整的各行、各列、两对角线。目标把全部路径等和解释成H组总和=V组总和=D组总和，即2C+1=3C-8=2C+1，关系错误且缺失原条件；正确的自然语言总述不能抵消随后错误的数学表达。没有计算出具体数值。"
+    },
+    {
+      "source_id": 473,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三行和及左列、主对角线部分正确，但“right vertical”使用1+(2C-9)+2=2C-6，既非右列(C-1)+C+2，也非中列1+(2C-9)+(C+2)；另一对角线写成1+C+(C-3)=2C-2，非(C-1)+(2C-9)+(C-3)。要求这些错误和与2C+1全部相等会产生不可能的2C+1=2C-6，改变可行性。遗漏正确中、右列条件；仅符号化简，无具体数值求解。"
+    }
+  ]
+}

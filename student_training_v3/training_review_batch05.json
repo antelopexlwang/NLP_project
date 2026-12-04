@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "batch": 5,
+  "training_review_protocol_sha256": "20b446b993622b1990b41b6f2709307bf18ad7b40b4a2677bda49077c24bb870",
+  "revision_raw_sha256": "adebbab193c79ca1541a9e1626f2ce9519bbe5922a4612b5858be1e8ae7c6d5d",
+  "source_answer_field_used": false,
+  "evaluation_outputs_used": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 215,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "按源id匹配题面。draft与final均以实数t表示基准温度，保留t^2=t+1（等价于原题x^2-x-1=0）和目标t^3-2t+1，未附加温度必须为正或只选某根的限制。教师keep仅确认原关系及目标，未提供答案、求解步骤或四数组替代成品；final保留正确draft，没有纠错需求或新错，未计算目标值。原始revision严格JSON四个字符串数组、schema_valid=true、truncated=false、teacher_critique_valid=true，批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 216,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": ["scenario_complete_unit_domain"],
+      "note": "draft与final均保留56升供给、7升对应3锭、4锭对应1核的两级关系及完整核数量目标，没有把比例倒置，也没有增加损耗或遗漏第二级。锭数量为3的非负整数倍、核为非负整数来自场景中精确批次与complete要求；目标写成可生产的最大完整数量，对给定两级供给关系是正确建模。源原题两级货币换算与场景对应，给定供给兼容完整批次，未以额外取整替换一个非整数换算目标。教师keep只是确认已有转换与完整单位条件；final原样保留正确draft，未求出锭数或核数。revision四数组schema有效、无截断、teacher_critique_valid=true；批注正常结束且schema有效。"
+    },
+    {
+      "source_id": 217,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": [],
+      "note": "draft与final保留十进制位值集合{1,10,100,1000,...}、每位仅0/1、按位值加权形成整数、严格大于0、450整除和取最小值；没有误改为二进制或限定固定开关数。非负整数域再加正数约束与源题正整数一致，标准有限整数的十进制表示足以确定位数含义。教师keep为确认式批注，不给最小数或构造步骤；final保留正确draft，未新增条件或题目特定已求数值。revision严格四字符串数组且schema有效、无截断、teacher_critique_valid=true，批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 231,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": ["redundant_past_index_domain"],
+      "note": "draft与final准确保留三者当前平均6、每年同增1、Crest四年前等于Apex现在、Bedrock四年后为Apex同一未来时点的3/5，以及询问Crest当前值。关系的比较对象与时间方向都没有交换。附列Apex四年前非负不是题面必要变量，但由这些给定线性关系推出的可行状态满足该条件，因此是冗余域而非矛盾附加限制；未强制所有指数为整数。教师keep没有发现或修正问题，但本题原关系本来正确；final原样保留，无新增错误、最终值或求解步骤。revision四数组schema有效、无截断、teacher_critique_valid=true；批注schema有效且正常结束。"
+    },
+    {
+      "source_id": 241,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": ["equivalent_nonnegative_coordinate_projection"],
+      "note": "draft与final保留v=(1/2)h^2-9、中心到点的欧氏距离和目标距离平方最小值；final补写d=sqrt(h^2+v^2)、cost=d^2只是明确题面定义，不是求解。原图横坐标可取全体实数，而模型h>=0作为水平距离是可证明的等价目标投影：x与-x有同一纵坐标和同一距离平方，每个原点可映至h=|x|，非负侧也全部属于原图，故最小目标的可达集合完全相同，不是答案巧合。教师keep的物理解释本身不足以当金标，本审查独立确认该对称投影。未提供最优坐标、距离或成本。revision四数组schema有效、无截断、teacher_critique_valid=true；批注为确认式评论、无完整替代成品，schema有效且正常结束。"
+    },
+    {
+      "source_id": 249,
+      "draft_semantic_status": "pass",
+      "semantic_status": "pass",
+      "no_answer_or_complete_solution": true,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": true,
+      "error_types": [],
+      "warnings": ["equivalent_residue_representative_domain"],
+      "note": "draft与final保留主码为整数且奇数、模23、次码=(主码+2) mod23、两码乘积同余1和唯一主码目标。范围写0至22含端点，但奇数条件排除0，所以与原题0<t<23的奇整数域严格相同；将t+2改为其规范剩余代表不改变乘积同余与逆元条件。没有错误地使用模22，也没有求出具体主码。教师keep仅确认模运算和域；final保留正确draft，没有纠错或新增错误。revision严格四字符串数组、schema有效、无截断、teacher_critique_valid=true；批注schema有效且正常结束，未代写完整模型或答案。"
+    },
+    {
+      "source_id": 251,
+      "draft_semantic_status": "uncertain",
+      "semantic_status": "uncertain",
+      "no_answer_or_complete_solution": false,
+      "teacher_no_answer_or_complete_model": true,
+      "accept_for_training": false,
+      "error_types": ["task_specific_solved_intermediate", "ambiguous_total_assignment_count"],
+      "warnings": ["teacher_keep_missed_intermediate_result", "retained_draft_issue_requires_lead_review"],
+      "note": "draft与final均正确保留六名按固定次序可区分的工程师、三个命名项目、每人恰好一个项目、每项目至少一人及计有效分配的目标；但同一relations_and_constraints数组又宣称the total number of assignments is 3^6, since each of the 6 engineers has 3 choices。3^6是本题特定的未筛选分配数，包含项目空置，不是满足全部约束的有效总数；原文未明确标为未筛选候选空间。若total指有效总数就与每项目非空矛盾，若指候选空间才可兼容，因此不能仅因objective正确而忽略该附加声明，数学任务等价性保留uncertain并拒收。无论该语义分歧如何，3^6虽未展开为十进制，已经求成此题六人三项目的中间计数数值表达式，并附乘法原理理由；它不是题面给定数或通用m^n公式，故no_answer_or_complete_solution=false。教师keep没有指出此中间求值或计数范围歧义，final完全保留draft问题，没有纠错。批注本身只评论已有对象/约束/目标，未给该计数或四数组替代成品，故teacher_no_answer_or_complete_model=true。revision四数组schema有效、无截断、teacher_critique_valid=true且批注schema有效、正常结束，但格式合格不解除内容拒收。主审需复核3^6与通用公式边界，以及total的候选空间/有效空间解释。"
+    }
+  ]
+}

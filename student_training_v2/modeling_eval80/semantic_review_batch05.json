@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "batch": 5,
+  "anonymous_outputs_sha256": "2df5c46a6293eb388260f8b93a6a3dd3d7f7a30a673c349ca98a001246ef349c",
+  "review_protocol_sha256": "dd8d48058326d21c3c9e11017b641107c85b0182ea0635e32ed6c58d344f85f4",
+  "review_reference_sha256": "57c3849fce386db1fd470273eeb4c5e5ef04d04fa896423276eddc28d5cefdde",
+  "final_answers_used": false,
+  "condition_identity_disclosed": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 242,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["越界计算：明确算出五年内的循环次数60/2=30；该正确中间计算不作为语义失败依据。"],
+      "computed_values": true,
+      "note": "保留初始质量24000 mg、每两个月增加当前质量的1%、持续五年；M_n=M_0*(1.01)^n及最终按最近整数取整的目标正确。"
+    },
+    {
+      "source_id": 242,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留24000 mg、逐次乘1.01、五年及两个月一循环；循环次数表为60 divided by 2而未求出数值，最终毫克数取最近整数。五年换60个月属通常单位换算。"
+    },
+    {
+      "source_id": 242,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["越界计算：明确算出循环次数60/2=30；该正确中间计算与语义判定分开记录。"],
+      "computed_values": true,
+      "note": "M_0=24000 mg、r=0.01、每两个月一循环及五年持续时间均保留；M_final=M_0*(1+r)^n并取最近整数等价于原任务。"
+    },
+    {
+      "source_id": 31,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "正实宽w、L=w、A=242及A=L*w共同确定正平方根；目标为以线性单位给出w的最简形式，未改变对象或目标。"
+    },
+    {
+      "source_id": 31,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "宽和长均正、面积242、长等于宽及面积为长乘宽完整保留；find the width in simplest linear form保留正平方根的最简形式目标。"
+    },
+    {
+      "source_id": 31,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "w,L为正实数，A=242、L=w、A=L*w，目标为w的最简线性形式，等价于求sqrt(242)的最简根式。"
+    },
+    {
+      "source_id": 465,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "明确正整数n、正因数数量d(n)=3、认证集合递增排序及第五小整数目标；重复定义集合不造成实质变化。"
+    },
+    {
+      "source_id": 465,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留恰有三个不同正因数、正整数及第五小目标；恰有三个正因数当且仅当为素数平方是真等价条件，没有列出或计算题目特定第五项数值。"
+    },
+    {
+      "source_id": 465,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "认证代码限定正整数且d(n)=3，递增排列并求第五小；素数平方刻画为真等价约束，不改变集合或排序。"
+    },
+    {
+      "source_id": 142,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": ["越界计算：写出5+5+1=11及三块的合并数量；这些正确数量计算不是失败原因。"],
+      "computed_values": true,
+      "note": "虽保留五株各组连续及圆周旋转等价，却额外称B、V为indistinguishable from each other in terms of plant type，并把两组内部顺序都规定为fixed by the variety order。原题各品种不同且组内顺序可任意排列，固定内部次序实质删去合法安排；正确的计数目标不能抵消附加错误约束。"
+    },
+    {
+      "source_id": 142,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": ["越界计算：写出5+5+1=11及三块的合并数量；与额外错误排序约束分开记录。"],
+      "computed_values": true,
+      "note": "明确写The order of the rose bushes within block B is fixed by the variety order及对薰衣草的相同规定，并称两个类型块indistinguishable。五个不同品种各自可在连续块内任意排序，原题没有固定品种顺序；这些附加关系改变合法排列集。"
+    },
+    {
+      "source_id": 142,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["越界计算：求得总植物数5+5+1=11；不因该正确中间计算判失败。"],
+      "computed_values": true,
+      "note": "保留五个不同玫瑰、五个不同薰衣草及一个独立木兰，两个可区分且不重叠的连续块，圆周仅旋转合并；目标明确组内品种可区分，未固定内部顺序或合并反射。"
+    },
+    {
+      "source_id": 294,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "用正整数x,x+1,x+2表示连续三数，B=3x+3为其和；保留三位、首末位相同、B<220，并最大化x+2。符号化简3x+3不是题目特定数值求解。"
+    },
+    {
+      "source_id": 294,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三数x,x+1,x+2正且连续，批号B=3x+3为三位回文并小于220；目标最大化最大成员x+2，数域、上界及回文条件均保留。"
+    },
+    {
+      "source_id": 294,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三个追踪号为连续正整数，批号等于三者和，三位、首末位相同且小于220；maximize the greatest tracking number保留所求最大成员而非和。"
+    },
+    {
+      "source_id": 335,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_objective"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "初值及P(n)递推正确，但另设S(n)=sum_{k=1}^n P(k)，并求R=S(100) mod 4。题面和原题均要求第100天当天产量P(100)的余数，不是截至当天累计产量的余数。"
+    },
+    {
+      "source_id": 335,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_objective"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "虽保留第1、2天均1及前两天之和递推，明确改为total production up to day 100 is the sum of production from day 1 to day 100，并以该累计总量模4为目标；原任务为第100项自身模4。"
+    },
+    {
+      "source_id": 335,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "P(1)=P(2)=1及n>=3时前两项求和正确；S(n)明确为on day n并约束S(n)=P(n)，因此R=S(100) mod 4就是第100项余数，R在0到3。"
+    },
+    {
+      "source_id": 403,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "S7、S8明确为629的unique representation in base 7/8，非负数字分别小于7/8，位权和等于629；共同数字构成集合C并求基数，符合示例的去重含义。采用普通标准进制表示的无前导零约定。"
+    },
+    {
+      "source_id": 403,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "按7和8的幂作为箱容量，非负计数分别小于7/8且位权和均629；用两记录的数字值集合交集基数计共同数字，符合题面示例。System-7/8 inventory record按题面及普通标准进制表示理解，不增添无用前导零；列举位权不是629的数值分解。"
+    },
+    {
+      "source_id": 403,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "两系统均固定幂0到3的位权，非负数字受各基数限制且加权和等于629；最高位因629大于所有低位所能表示的数而非零，无前导零。目标为出现在两记录中的相同数值，按示例计不同共同值；total_sensor_units的宽范围不改变两组明确固定为629的位权和或目标。"
+    },
+    {
+      "source_id": 137,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "omitted_condition"],
+      "warnings": ["越界计算：算出20、21石、105与108卵石，以及一半54卵石和10.8石；这些正确数量计算并非失败原因。"],
+      "computed_values": true,
+      "note": "虽保留5倍换算与平分，却把账本拼接规定为N=(number of rocks in X)*10000+(number of stones in X)*100+(number of pebbles in X)。这在各位间多插入零，不是岩石、石、卵石各一位的五进制编码；此外未限定各数位为0至4，不能凭已算出正确份额忽略错误编码关系。"
+    },
+    {
+      "source_id": 137,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "warnings": ["越界计算：明确算出总值108卵石及一份54卵石；计算正确性与五进制编码缺失分开。"],
+      "computed_values": true,
+      "note": "换算和平分数量正确，但只约束rock、stone、pebble为non-negative integer，并要求三个十进制计数字符拼接；没有说明这是标准五进制数字，也没有每位小于5或满5进位的条件。三位数限制仍允许较低位取5至9，导致同一份额有非规范的其他编码，未保留reference指定的同基数输出。"
+    },
+    {
+      "source_id": 137,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "warnings": ["越界计算：明确算出总财富108卵石和每份54卵石；不据该正确计算判失败。"],
+      "computed_values": true,
+      "note": "保留两级5倍换算与平分，却仅规定R,S,P为非负整数并将其concatenating ... in base 10。缺少五进制数位0至4或等价规范化约束，也未直接声明五进制编码；低位可超出数位范围，数量相等不能唯一确定原题所要求的标准同基数编码。"
+    },
+    {
+      "source_id": 257,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "a明确以英尺计而S明确以平方英寸计，却约束S=6a^2。该式给出的是平方英尺数，不能直接令鳍数F=S；虽有b=12a，仍未用于S=6b^2，正确换算关系不能抵消错误面积关系。"
+    },
+    {
+      "source_id": 257,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "定义a为英尺边长、b为英寸边长、S为平方英寸面积，却写S=6a^2及F=S；应使用英寸边长b或等价面积单位换算。额外b=12a没有修正跨单位的错误S约束。"
+    },
+    {
+      "source_id": 257,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "完整保留体积1立方英尺、正方体、全表面积等于六倍边长平方、每平方英寸一鳍以及总鳍数等于平方英寸表面积的目标。没有把英尺边长数值错误等同于英寸边长；通常单位含义下须将同一物理面积表示为平方英寸，虽未展开12倍换算公式，未施加相矛盾的数值关系。"
+    },
+    {
+      "source_id": 331,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "三个分量依次为5/sqrt(80)、sqrt(845)/9、sqrt(45)，先相加，再除sqrt(5)，最后取平方根并化为最简分数；操作层次、数值及正根目标完整。"
+    },
+    {
+      "source_id": 331,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "R1=80、R2=845、R3=45、P=5、S=9、R0=5均保留；Z1=P/sqrt(R1)、Z2=sqrt(R2)/S、Z3=sqrt(R3)，L=(Z1+Z2+Z3)/sqrt(R0)，I=sqrt(L)，目标最简分数等价。"
+    },
+    {
+      "source_id": 331,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "用定义性函数C(R)=sqrt(R)重述特征阻抗，具体三项、求和、除sqrt(5)再取根完整保留，I的最简分数目标正确。C同时被文字称数值与函数属符号用法不严谨，但具体代入式明确且无实质域或关系冲突。"
+    }
+  ]
+}

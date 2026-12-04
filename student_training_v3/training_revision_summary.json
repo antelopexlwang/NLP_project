@@ -1,0 +1,71 @@
+{
+  "draft_counts": {
+    "pass": 32,
+    "fail": 10,
+    "uncertain": 2
+  },
+  "revision_counts": {
+    "pass": 37,
+    "fail": 5,
+    "uncertain": 2
+  },
+  "fixed_ids": [
+    34,
+    151,
+    165,
+    197,
+    495
+  ],
+  "regressed_ids": [],
+  "accepted_ids": [
+    12,
+    24,
+    34,
+    44,
+    55,
+    62,
+    67,
+    84,
+    85,
+    88,
+    93,
+    103,
+    123,
+    130,
+    136,
+    140,
+    151,
+    152,
+    158,
+    162,
+    165,
+    197,
+    202,
+    213,
+    214,
+    215,
+    216,
+    217,
+    231,
+    241,
+    249,
+    332,
+    346,
+    361,
+    371,
+    380,
+    495
+  ],
+  "rejected_ids": [
+    22,
+    41,
+    50,
+    64,
+    183,
+    251,
+    491
+  ],
+  "training_quality_review_sha256": "703ebe015ef0057e07dd405ff8ec61493288a1b7103b1bf4b60583a0b8f64fd9",
+  "independent_human_gold": false,
+  "not_a_holdout_improvement": true
+}

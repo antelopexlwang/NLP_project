@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "protocol_sha256": "592fb0fee22fb18079282239f8d7cb385257b9e515211fedfc6dd08bb0554007",
+  "scope": "All 100 sealed primary originals and all three once-saved fixed conditions, anonymized per original as A/B/C.",
+  "conditions": ["base", "matched_teacher", "critique_sft"],
+  "primary_comparison": "critique_sft minus matched_teacher, with identical 37 training originals and optimizer settings",
+  "secondary_comparisons": ["critique_sft minus base", "matched_teacher minus base"],
+  "independent_human_gold": false,
+  "source_solution_or_answer_field_used": false,
+  "method_identity_disclosed_to_reviewers": false,
+  "criteria": {
+    "pass": "The output preserves the mathematical objects, necessary domains, given data, relations, quantifiers, operation order and exact target/state, or a provably equivalent target projection. Allow variable renaming, implicit formula domains, ordinary mathematical/units conventions and genuine equivalent elimination. Do not infer correctness from final-answer coincidence.",
+    "fail": "Wrong data/relations/quantifiers, unsupported restrictive or contradictory additional constraints, material omissions, role/state confusion or wrong objectives change the mathematical task. A correct-looking target cannot cancel another conflicting condition. A truncation that omits required content fails.",
+    "uncertain": "If true equivalence cannot be confirmed, retain uncertainty rather than force a pass/fail. A newly discovered source defect must be treated symmetrically for all three conditions; never replace or selectively drop an original after viewing model outputs.",
+    "format": "Strict one-JSON-object, four nonempty string-array fields is a separate technical metric. A format defect alone is not proof of mathematical failure if complete equivalent content is still identifiable.",
+    "computed_values": "Unsolicited task-specific solved intermediate/final values are separate warnings. Correct calculation alone is not semantic success/failure; wrong constraints or target still fail. Given source numbers, standard formula/distribution definitions, necessary coordinate conventions and uncomputed symbolic count expressions are allowed.",
+    "domains": "Do not impose positivity, integer or real-only domains merely from a physical name; use stated conditions, ordinary mathematical definitions, or a valid implication. Do not mistake a redundant restriction for a task change.",
+    "no_gold_answer": "Review only original question and the pre-sealed source-only reference checks. Do not decode the source solution column, consult answer sites or rely on teacher/model explanations of why they are correct.",
+    "identity": "Every condition on an original is assessed with the same rubric. Byte-identical outputs for the same original receive identical semantic judgments; source quality cannot depend on model identity."
+  },
+  "required_sample_fields": ["sample_key", "source_id", "model_label", "source_status", "semantic_status", "error_types", "warnings", "computed_values", "note"],
+  "semantic_status_values": ["pass", "fail", "uncertain"],
+  "source_status_values": ["consistent", "ambiguous", "mismatch"],
+  "sampling_unit": "One independent original problem; aliases, alternate outputs or statements are not additional samples",
+  "statistics": "Report all100 original pass/fail/uncertain counts and paired fixed/regressed IDs. Exact McNemar and paired bootstrap20000 over commonly decidable originals use fixed bootstrap seed20261129, are exploratory, and display excluded uncertain-pair counts. Adjust any significance statements across the three planned comparisons by Holm. Unknown-item bounds are not statistical confidence intervals.",
+  "coverage": "Main results include the complete100. Subject, source Level4/5 and pre-reviewed native prose style are descriptive strata only, never a best-performing subset to choose the method or checkpoint.",
+  "checkpoint_policy": "One seed42 final adapter per trained arm; no checkpoint/seed/prompt/decoder selection on the new outputs",
+  "limits": ["Public MATH pretraining exposure unknown", "Native original prose differs from synthetic SG narratives despite matched type/difficulty metadata", "37 training examples and one preset seed", "Assistant source quality and semantic review, not independent expert gold", "No new downstream-solver accuracy is claimed without a separate fixed comparison"],
+  "new_primary_outputs_never_used_for_training_or_parameter_selection": true,
+  "all_source_solution_fields_physically_excluded_from_model_inputs": true
+}

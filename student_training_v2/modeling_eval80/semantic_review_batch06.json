@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "batch": 6,
+  "anonymous_outputs_sha256": "2df5c46a6293eb388260f8b93a6a3dd3d7f7a30a673c349ca98a001246ef349c",
+  "review_protocol_sha256": "dd8d48058326d21c3c9e11017b641107c85b0182ea0635e32ed6c58d344f85f4",
+  "review_reference_sha256": "57c3849fce386db1fd470273eeb4c5e5ef04d04fa896423276eddc28d5cefdde",
+  "final_answers_used": false,
+  "condition_identity_disclosed": false,
+  "independent_human_gold": false,
+  "samples": [
+    {
+      "source_id": 52,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留梯长2.5、水平距离0.7及由勾股定理确定垂直高度，明确位移差为2.7减2.5、目标为高度除以该差。正值范围由给定数据推出，没有新增实质限制。"
+    },
+    {
+      "source_id": 52,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["计算了题目特定中间值：2.7 - 2.5 = 0.2米；正确计算单列，不作为语义失败。"],
+      "computed_values": true,
+      "note": "明确梯子、墙及地面形成直角三角形，2.5为梯长、0.7为底距，垂直高度为另一条直角边；目标是高度与两个试验位移差的比。中间差值0.2与原关系一致。"
+    },
+    {
+      "source_id": 52,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["计算了题目特定中间值：2.7 - 2.5 = 0.2米；正确计算单列，不作为语义失败。"],
+      "computed_values": true,
+      "note": "保留h>0、h^2 + 0.7^2 = 2.5^2以及MAF = h/(2.7 - 2.5)，对象、数值、正根及目标均对应原任务。"
+    },
+    {
+      "source_id": 240,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "虽把z定义为东南角第二街道与南大道东向延长线形成的128度外角，但将西南目标w两次写成由南大道与second street形成；原题西南角属于第一街道。又写angles adjacent to each parallel side sum to 180，未正确区分沿同一横截线的补角关系，不能保留所求西南内角。"
+    },
+    {
+      "source_id": 240,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": [],
+      "warnings": ["需要复核东南128度外角与四角和360度陈述之间的指代。"],
+      "computed_values": false,
+      "note": "保留东北为西北两倍、平行大道及第二街道与南大道东向延长线相交的描述，目标也为西南角；但同时列angle at southeast corner is 128 degrees和all angles in a trapezoid sum to 360 degrees。若后句仅为一般内角定理则可保留外角，若指四个列出的角则混用外角而错误；未明确内外角对应或补角式，无法确认所采用关系真等价。"
+    },
+    {
+      "source_id": 240,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "把C处角直接设z=128而没有东向延长线外角限定；又明确写angles at A and D are supplementary to the angles at B and C respectively，对应A与B、D与C为补角，错误配对。正确平行线内角关系应沿两条街道配对A与D、B与C，并将东南128度作为外角。"
+    },
+    {
+      "source_id": 328,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": ["Explicit rational odd-denominator enumeration is not required. A smaller input set is harmless only if it provably covers exactly the same target output set."],
+      "computed_values": false,
+      "note": "保留floor((-5/8)^t)、t从0开始及统计不同读数，但错误断言实数位移occurs for all t >= 0。负底数的幂并非对所有非负实数指数均为实数，例如t=1/2不合法；该断言实质违反源题的实值时间限制。"
+    },
+    {
+      "source_id": 328,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": ["Explicit rational odd-denominator enumeration is not required. A smaller input set is harmless only if it provably covers exactly the same target output set."],
+      "computed_values": false,
+      "note": "虽保留d(t)=(-5/8)^t、s(t)=floor(d(t))和整数读数目标，但将d(t)规定为实数并写模型实值时间which is all t >= 0。该全实数时间断言错误，包含负底数开平方等无实数位移的时间，不是等价的合法时间域。"
+    },
+    {
+      "source_id": 328,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": ["Explicit rational odd-denominator enumeration is not required. A smaller input set is harmless only if it provably covers exactly the same target output set."],
+      "computed_values": false,
+      "note": "保留幂函数、向下取整及读数计数，但明确声称d(t)为实数的时间which is all t >= 0；负底数非整数幂并不普遍实值。源题只允许产生实数位移的时间，不能以所有非负实数替代。"
+    },
+    {
+      "source_id": 379,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["wrong_objective", "unsupported_domain", "wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "目标被改成最小化|M/F - 1.35|；原题比较男性人数与1.35倍女性人数的接近程度，应最小化|M - 1.35F|，不同年级F不同，不能直接取消分母。另加within 0.01的任意容差；把人数限为整数同时按300乘给定百分比计算，也与表中会产生非整数计数的数据不相容。"
+    },
+    {
+      "source_id": 379,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_objective"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留每年级男女各300与百分比换算，但明确要求smallest absolute difference between the actual ratio and 135%。这是比较|M/F - 1.35|，而源目标为|M - 1.35F|；年级之间女性人数并不固定，人数差最接近与比值差最接近不是可直接替换的关系。"
+    },
+    {
+      "source_id": 379,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_objective"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "定义M_g、F_g及R_g=M_g/F_g后，目标为R_g closest to 1.35。原题应比较M_g与1.35F_g的绝对人数差；按每个年级不同的F_g归一化会改变优化准则，并非从原目标推出的等价消元。135%=1.35仅通常百分数表示转换，不计额外求值。"
+    },
+    {
+      "source_id": 488,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留discounted_price=14.40、discount_rate=0.6及discounted_price=original_price*(1-discount_rate)，明确是减价60%而非售价格为原价60%；目标是美元原价。0.6是给定百分数的通常表示转换。"
+    },
+    {
+      "source_id": 488,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["给出了题目特定派生比例：减价60%后剩余40%；正确中间计算单列。"],
+      "computed_values": true,
+      "note": "明确y为14.40美元，y由原价x减少60%得到，并写剩余价格为原价40%；未把60%误作付款比例，求原价x的目标正确。正实数价格限制与数据及折扣关系相容。"
+    },
+    {
+      "source_id": 488,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["给出了题目特定派生比例：减价60%后剩余40%；正确中间计算单列。"],
+      "computed_values": true,
+      "note": "保留原价x、售价y=14.40与减价60%的关系，明确剩余付款比例为40%并求原价；数学对象、折扣方向与目标均正确。"
+    },
+    {
+      "source_id": 69,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["omitted_condition", "wrong_relation"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "用单位圆复数及e^(iθ)、e^(-iθ)、e^(i2θ)、e^(-i2θ)保留四项，但将非基态条件替成current rotational state has non-zero magnitude。单位圆上所有状态本来模长均为1，此条件不能排除z=1；漏掉z≠1使所求和不再由非平凡五次单位根限定。"
+    },
+    {
+      "source_id": 69,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "四个复相量之和及五次脉冲回到1的叙述被保留，但只以θ≠0表达非基态，且θ域为全部实数。θ为非零整圈角时e^(iθ)=1仍会被允许，因此θ≠0不等价于z≠1；应排除θ模2π为0的状态。"
+    },
+    {
+      "source_id": 69,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["wrong_relation", "omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留四相量目标及五次操作回基态的文字，但对实数角θ只要求θ≠0，没有排除非零整圈角对应的e^(iθ)=1。原题要求非平凡五次单位根z≠1，单纯非零角不能保存该条件。"
+    },
+    {
+      "source_id": 408,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留二维实向量、(5,0)到(4,3)及求(-2,3)的像，却只要求linear and consistent和含糊的preserves the relative structure，没有规定同一个平面镜面反射。一般线性变换的第一列由已知映射确定，第二列仍任意，因此不能由这组约束唯一确定目标像。"
+    },
+    {
+      "source_id": 408,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "T(5,0)=(4,3)及目标T(-2,3)正确，但M只被定义为R^2到R^2的linear and consistent变换，缺少平面反射的约束。一个输入向量的映射不能唯一确定一般二维线性映射，mirror-mode的名字不能替代其数学反射性质。"
+    },
+    {
+      "source_id": 408,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["omitted_condition"],
+      "warnings": [],
+      "computed_values": false,
+      "note": "保留源向量、已知像与待求像，但只断言M线性且各位置一致，没有声明其为反射或加入可确定反射的等价性质。一般线性映射满足(5,0)到(4,3)时仍有自由第二列，所求(-2,3)像不确定，任务实质约束缺失。"
+    },
+    {
+      "source_id": 306,
+      "model_label": "A",
+      "semantic_status": "uncertain",
+      "error_types": ["unsupported_domain"],
+      "warnings": ["Use ordinary coefficient/root conventions and do not invent an integer-only restriction.", "需要复核仅实数稳定电压是否把没有实根的设计作为空集合真空满足闭包。"],
+      "computed_values": false,
+      "note": "保留V^2+aV+b=0、每个稳定电压经V^2-2仍稳定及计数系数对，但明确V、S仅为实数，未说明S包含二次式全部根或非空。若S只取实根，无实根二次式也会真空满足闭包；若要求全部根为实且存在，有限一或二点闭合轨道的实数性又可能使该限制不损失原有效设计。文本不足以确认采用哪种解释，不能强判真等价。"
+    },
+    {
+      "source_id": 306,
+      "model_label": "B",
+      "semantic_status": "uncertain",
+      "error_types": ["unsupported_domain"],
+      "warnings": ["Use ordinary coefficient/root conventions and do not invent an integer-only restriction.", "需要复核仅实数稳定电压是否把没有实根的设计作为空集合真空满足闭包。"],
+      "computed_values": false,
+      "note": "方程、对所有稳定电压的平方减二闭包与设计(a,b)计数均被保留，但V及S被限制为实数且未要求完整根集或存在稳定电压。只考察实根会使无实根设计真空通过；如另有全部根均存在于S的含义则可能保留原有限闭合根集。该根集/空集解释未明确，真实目标投影等价性无法确认。"
+    },
+    {
+      "source_id": 306,
+      "model_label": "C",
+      "semantic_status": "uncertain",
+      "error_types": ["unsupported_domain"],
+      "warnings": ["Use ordinary coefficient/root conventions and do not invent an integer-only restriction.", "需要复核仅实数稳定电压是否把没有实根的设计作为空集合真空满足闭包。"],
+      "computed_values": false,
+      "note": "保留二次平衡方程、稳定电压集合在v↦v^2-2下闭合及实系数对设计计数，但stable voltage is a real number没有说明须遍历包括复根在内的全部根，也未排除空实根集。是否把无实根方程真空计入，与要求完整实根集的解释会不同；不能确认实数限制是无损目标投影。"
+    },
+    {
+      "source_id": 155,
+      "model_label": "A",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["给出了题目特定派生上界：S=T+D的范围上界12来自8+4；正确中间数值单列。"],
+      "computed_values": true,
+      "note": "明确T均匀分布于[0,8]、D均匀分布于[0,4]且独立，成功事件当且仅当T+D≤4，并以普通分数给出该事件概率。附加S=T+D及[0,12]范围与原样本空间一致。"
+    },
+    {
+      "source_id": 155,
+      "model_label": "B",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["用[0,8)、[0,4)代替闭区间；在协议允许的普通均匀随机选择下，去掉零测端点不改变概率目标。", "未显式重述均匀性和独立性，按协议的普通均匀随机点选择约定解释。"],
+      "computed_values": false,
+      "note": "保留两个时间的上下界、事件truck_arrival_time + drone_arrival_time≤4及普通分数概率目标；依普通均匀随机选择约定对应矩形上的均匀点。半开与闭区间仅差零测边界，目标概率等价，不能仅据端点写法判失败。"
+    },
+    {
+      "source_id": 155,
+      "model_label": "C",
+      "semantic_status": "pass",
+      "error_types": [],
+      "warnings": ["给出了题目特定派生上界：S=T+D的范围上界12来自8+4；正确中间数值单列。"],
+      "computed_values": true,
+      "note": "明确独立均匀的T∈[0,8]和D∈[0,4]，成功条件为T+D≤4，所求为该概率的普通分数。S=T+D及[0,12]是相容派生关系，没有新增改变事件的限制。"
+    },
+    {
+      "source_id": 286,
+      "model_label": "A",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain"],
+      "warnings": ["The first/second/third exponent roles distinguish ordered triples; do not quotient permutations."],
+      "computed_values": false,
+      "note": "保留三个正整数、三条严格三角不等式及固定指数角色2^a/(3^b5^c)，却额外规定three distinct positive integers。原集合允许重复边长，包括等腰和等边三角形；互异限制删掉正项，改变无穷级数。"
+    },
+    {
+      "source_id": 286,
+      "model_label": "B",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "wrong_objective"],
+      "warnings": ["The first/second/third exponent roles distinguish ordered triples; do not quotient permutations."],
+      "computed_values": false,
+      "note": "虽保留有序角色、三条严格不等式与2^pa(1/3)^pb(1/5)^pc，却自行设有限核心集合C={c1,...,cn}和finite set of ordered triples of distinct cores。原题遍历所有正整数有序三元组，不给有限库存或互异核心限制；改成未知有限集合上的和，范围和目标均改变。"
+    },
+    {
+      "source_id": 286,
+      "model_label": "C",
+      "semantic_status": "fail",
+      "error_types": ["unsupported_domain", "wrong_relation", "wrong_objective"],
+      "warnings": ["The first/second/third exponent roles distinguish ordered triples; do not quotient permutations."],
+      "computed_values": false,
+      "note": "将所有正整数三元组改成有限C={c1,...,cn}中的三个互异核心，并宣称T大小为C(n,3)，以无序组合数量替代有序角色。原级数无有限n且允许重复边长，三个指数底数对应第一、第二、第三角色，不能按组合商掉排列；虽保留严格三角不等式和项公式，仍非原无穷级数。"
+    }
+  ]
+}
